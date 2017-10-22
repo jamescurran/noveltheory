@@ -1,0 +1,251 @@
+<html>
+
+<head>
+	<link rel="stylesheet" type="text/css" href="../content/bootstrap-readable.min.css">
+	<title>Iterator of the Week</title>
+</head>
+
+<body>
+	<div id="NavBar" style="height: 56px;"></div>
+
+	<div class="container-fluid">
+		<div class="row">
+			<div class="col-sm-4 col-sm-offset-4">
+				<h1>Iterator of the Week</h1>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-sm-8 col-sm-offset-2">
+				<p>
+					This is on going series of articles showcasing
+different uses for STL style iterators in C++. All source code presented here
+is copyright 1998-2002 James M. Curran, but may be used freely. All comment and suggestion are welcome.
+				</p>
+
+
+				<pre>
+=================================================
+#3 - A serial string Iterator 
+=================================================
+
+//
+//	#3 - SerialString -- An STL-style container adapter (with iterator) 
+//  to retrieve the items from a list of variable length string.
+//
+// Copyright 2002, James M. Curran   jamescurran@mvps.org
+//
+// May be used freely.
+//
+// Comments, suggestions, modifications, improvements welcome....
+// 
+	</pre>
+
+				<p>
+					Some Win32 APIs, such as PdhEnumObjects, return a collection of text
+ as a series of NUL terminated string (with the complete list terminated
+ by a second NUL.  For example:<br />
+					<code>"hello world\0greetings earthling\0\0"</code>
+				</p>
+
+				<p>These classes are designed for easily handling of such collections.</p>
+
+				<pre>
+#if !defined(SERIALSTRING_H_INCLUDED)
+#define SERIALSTRING_H_INCLUDED
+
+#include &lt;string.h>
+#include &lt;string>
+#include &lt;memory>
+#include &lt;iterator>
+	</pre>
+
+				<p>
+					Now, before we can define the iterator, we must define the container 
+  that we will be iterating through.
+  It was pointed out to me (by Craig Powers) that instead of using MFC's
+  TCHARS, it would be better (and more Standard) to use a template.
+				</p>
+				<pre>
+template &lt;typename CHAR>
+class SerialString
+{	</pre>
+				<p>
+					Note we only care about reading items out of this container, so
+ all we're going to need it a pointer to the first item.
+  &mdash;Revising this to allow writing such containers is left as an 
+  exercise for the student.
+				</p>
+				<pre>
+	const CHAR*	pBegin;
+	bool		self_delete;
+
+public:	</pre>
+
+				<p>
+					I had to revise the ctor a bit here. 
+  Originally, I had a ctor which took an auto_ptr.  The problem is that 
+  auto_ptr can't be used with an array. (I'd forgotten about that).
+  But I still want to be able to use this with a dynamically allocated
+  character buffer &mdash; and without worrying about calling delete myself.
+  So, I replace the auto_ptr ctor, with one &mdash; declared explicit &mdash; which
+  takes an integer, allocates a buffer that size, and later deletes it.
+  The self_delete boolean differentiates between internally and 
+  externally allocated buffers.
+				</p>
+				<pre>
+	SerialString( const CHAR* p) : pBegin(p), self_delete(false)  {}
+	explicit SerialString(int n) : pBegin(new CHAR[n] ), self_delete(true) {}
+					</pre>
+				<p>
+					Since this is useless unless filled, and it, by it's current design, 
+  must be filled externally, but the buffer needing to be filled may be
+  created internally, we gonna need a way to access that internal 
+  buffer.  This is not the slickest way of dealing with the problem 
+  but it'll work for now.  Unfortunately, this is (nearly) the only
+  spot where we'd need non-const access.  ("Only" is a bit on a misnomer
+  as this function drives a truck through const-correctness)
+				</p>
+				<pre>	CHAR*	data()			{ return const_cast<CHAR*>(pBegin);	}</pre>
+
+				<p>
+					On the dtor, we delete the buffer only if we allocated it.
+  VC6 insisted on a non-const buffer here, although I'm not sure
+  if that is per the Standard.
+				</p>
+				<pre>	~SerialString() { if (self_delete)  delete[] data();  }</pre>
+
+				<p>
+					Now, before we can continue defining the container (we're pretty
+  much done with it anyway), we have to start on the iterator 
+  (this is where all the flashy parts are anyway)
+				</p>
+
+				<p>
+					Our goal here is to make the SerialString look as if it were an
+  array of char*s, so when derefenced, an iterator should return a 
+  char* pointing to the start of a string. After incrementing, it should
+  return a char* pointing to the start of the next string.
+				</p>
+				<pre>
+	class iterator : public std::iterator<std::forward_iterator_tag, const CHAR*>
+	{</pre>
+
+				<p>Like the container, we'll only need a simple char* for our data member.</p>
+				<pre>		 const CHAR*	ptr;
+	public:
+		iterator( const CHAR* p) : ptr(p) {}
+</pre>
+				<p>
+					First, let's look at derefenceing &mdash; nothing fancy here. 
+  I've included a member function function version in addition to 
+  the standard oper*
+				</p>
+				<pre>		const  CHAR* operator*() const 
+				{ return ptr; }
+		const CHAR* Ptr() const 
+				{return ptr; }
+</pre>
+				<p>
+					When increamenting, you want to move the internal pointer to the
+  start of the next string, which means we want to move it by the
+  number of characters in the current string. 
+  NOTE: std::char_traits<char>::length is the ISO Standard C++
+  way of saying either strlen() or wcslen() depending on the type
+  of CHAR  (Thanks to Igor Tandetnik for that).
+				</p>
+				<pre>		iterator operator++()   
+		{ ptr +=std::char_traits<CHAR>::length(ptr) + 1; return *this; }
+
+		iterator operator++(int) 
+		{ iterator t(ptr); ptr += std::char_traits<CHAR>::length(ptr) + 1; return t; }
+</pre>
+				<p>
+					The next tricky item is the defining Equality between two 
+	SerialString::iterators.  Naturally, they are equal if their internal
+  pointers are equal, but as we'll see in a moments, we're defining
+  a generic "end" iterator as having a NULL internal pointer, so we'll
+  need to return True, if one iterator is an End and the other really
+  is at the end.
+				</p>
+				<pre>
+		static bool Equal(const iterator& lhs,  const iterator& rhs)
+		{ 
+			return	lhs.ptr==rhs.ptr  || 
+				(lhs.ptr==0 && *rhs.ptr==CHAR('\0') ) || 
+				(rhs.ptr==0 && *lhs.ptr == CHAR('\0') ); 
+		}
+	};
+</pre>
+				<p>OK,  we're done defining the iterator class, now back to the container class</p>
+
+				<p>
+					Here, we define a begin() & end() just like the standard STL
+  containers.   begin() just creates an iterator at of it's internal
+  pointer, while end() creates a NULL iterator.  Why NULL and not the
+  real end of the container?  Because we don't know where it is, and 
+  finding it would be a lot of work (O(n)).  Basically, we'd have to 
+	scan through the whole text block (with nested loops, due to the
+  internal NULs), looking for the repeated 00s.  Then, after we found 
+  it, more than likely, the user's code would scan through the text
+  again, doing the real work.  So, I've basically just move the act of 
+  looking for the double 00s to the users loop.
+				</p>
+				<pre>
+	iterator begin() const { return iterator(pBegin); }
+	iterator end()    const { return iterator(0);   }
+};
+</pre>
+				<p>
+					OK, almost done &mdash; now two quickie global inline 
+  functions for == and !=
+				</p>
+				<pre>
+template&lt;typename CHAR>
+inline bool operator==(const SerialString<CHAR>::iterator& lhs,  const SerialString<CHAR>::iterator& rhs)
+{	
+	return  SerialString<CHAR>::iterator::Equal(lhs, rhs);
+}
+
+template&lt;typename CHAR>
+inline bool operator!=(const SerialString<CHAR>::iterator& lhs,  const SerialString<CHAR>::iterator& rhs)
+{
+	return ! SerialString<CHAR>::iterator::Equal(lhs,rhs); 
+}
+</pre>
+				<p>
+					And finally, we'll tack on a output formatter, that makes printing an 
+  iterator equivalent to printing what it points to.
+				</p>
+				<pre>
+#include &lt;ostream>
+template&lt;typename CHAR>
+inline std::ostream& operator<<(std::ostream& os, SerialString<CHAR>::iterator it)
+{	
+	os << it.Ptr();   
+	return os;
+}
+
+#endif // defined(SERIALSTRING_H_INCLUDED)
+</pre>
+
+
+				<hr>
+			</div>
+		</div>
+	</div>
+	<p>
+		Copyright &copy; 2000 <span title="james-dot-curran-at-gmail-dot-com" style="color: #2a9fd6">James M. Curran</span>.
+					
+	All rights reserved.<br>
+		Revised: 14-Apr-2014.
+	</p>
+	<script type="text/javascript" src="../scripts/jquery-3.1.1.min.js"></script>
+	<script type="text/javascript" src="../scripts/bootstrap.min.js"></script>
+	<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+	<script type="text/javascript">
+		$("#NavBar").load("../NavBar.html");
+		_uacct = "UA-1066116-2";
+		urchinTracker();
+	</script>
+</body>
+</html>

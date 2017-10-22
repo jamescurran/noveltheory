@@ -1,0 +1,28 @@
+*Method:destroy
+*Desc:Remove the wizard functionality completely. This will return the element back to its pre-init state.
+*Method:disable
+*Desc:Disable the wizard.
+*Method:enable
+*Desc:Enable the wizard.
+*Method:option
+*Desc:Get or set any wizard option. If no value is specified, will act as a getter.
+*Desc-Code:.wizard( 'option', optionName , [value])
+*Method:activate
+*Desc-Code:.wizard( 'activate', index)
+*Desc:An alias for gotoStep method.
+*Method:gotoStep
+*Desc-Code:.wizard( 'gotoStep', index)
+*Desc:Moves flow of wizard to a panel of the Wizard programmatically. The index can be a zero-indexed number to match the position of the div to open or a Selector matching an element.
+*Method:enableNext
+*Desc: Enables the 'Next' button.  
+*Method:disableNext
+*Desc: Disables the 'Next' button.  
+*Method:enableBack
+*Desc: Enables the 'Back' button.  
+*Method:disableBack
+*Desc: Disables the 'Back' button.  
+
+
+
+
+

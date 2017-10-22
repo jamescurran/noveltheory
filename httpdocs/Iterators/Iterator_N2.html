@@ -1,0 +1,307 @@
+<html>
+
+<head>
+	<link rel="stylesheet" type="text/css" href="../content/bootstrap-readable.min.css">
+<title>Iterator of the Week</title>
+</head>
+
+<body>
+	<div id="NavBar" style="height: 56px;"></div>
+
+	<div class="container-fluid">
+		<div class="row">
+			<div class="col-sm-4 col-sm-offset-4">
+				<h1>Iterator of the Week</h1>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-sm-8 col-sm-offset-2">
+				<p>This is on going series of articles showcasing
+different uses for STL style iterators in C++. All source code presented here
+is copyright 1998-2002 James M. Curran, but may be used freely. All comment and suggestion are welcome.</p>
+
+<pre>
+=================================================
+#2 - A POSITION Iterator template
+=================================================
+
+// POSITIONiterator -- An STL-style iterator templated to handle
+// any MFC container that uses a POSITION object.
+//
+// Copyright 2002, James M. Curran
+//
+// May be used freely.
+//
+// Comments, suggestions, modifications, improvements welcome....
+//
+</pre>
+
+<p>
+Also, while this was independently created, it trots over similar ground as earlier works by
+<ul>
+  <li>
+    David Lorde (<a href="http://www.codeguru.com/cpp_mfc/MFCIterator.shtml">http://www.codeguru.com/cpp_mfc/MFCIterator.shtml</a>),
+and</li>
+  <li>
+    Kevin Kostrzewa (C/C++ User Journal Sep 1999:&quot;STL-Style Iterators for
+MFC&quot;)</li>
+</ul>
+so you may want to compare this with those.</p>
+
+<p>This is largely based on last week's (OK, it was actually more like two+ weeks ago) iterator, ViewIter. I'm just going to comment on the bits that are different, so you may want to review that one. (It's
+also available here on the newsgroup)</p>
+
+<p>One of the things you'll note about ViewIter if you were to try to templatize it, is that it calls two functions that are specific to the
+task of getting a CView* out of a CDocument*, namely
+GetFirstViewPosition() and GetNextView(). Every POSITION-based MFC collection has two similar,
+but nevertheless unique, functions. To turn ViewIter into a template,
+we need a way of getting these function names into the template.</p>
+
+<p>The first thought you might have is to try to pass pointers to these functions in as template parameters (it was the first thought I had).
+Even had the result worked (which it didn't), it would have been too messy to be practical.</p>
+
+<p>A better method is to create a class for each collection, which gives
+these functions common names. Ideally, that would follow the pattern:</p>
+<pre>template&lt;typename out, typename in&gt;
+class Helper
+{
+static POSITION first(const in* app)
+{ .... }
+
+ static out next(const in* app, POSITION&amp; pos)
+{ .... }
+};</pre>
+
+<p>
+Of course, as we'll have to define each such class manually, there's not much use in that template, but it helps to visualize the interface.
+The implementations of each of these functions is just a single functions call.
+For example:</p>
+<pre>
+#include &lt;iterator&gt;
+#include &lt;utility&gt;
+#include &lt;afxwin.h&gt;
+#include &lt;afxtempl.h&gt;
+
+struct ViewHelper
+{
+static POSITION first(const CDocument* app)
+{ return app-&gt;GetFirstViewPosition(); }
+
+static CView* next(const CDocument* app, POSITION&amp; pos)
+{ return app-&gt;GetNextView(pos); }
+
+};
+</pre>
+
+<p>Here is the actual template. It's basically the ViewIter from last time
+converted into a template, with some additions/correction provided by Igor Tandetnik and Werner Salomon.
+</p>
+<pre>
+template &lt;typename out, typename in, typename helper&gt;
+class POSITIONiterator : public std::iterator&lt;std::forward_iterator_tag,
+out&gt;
+{</pre>
+
+<p>Here I'm sticking with it being a forward_iterator. ViewIter was also
+declared as a forward_iterator, although it was really closer to being the less flexible input_iterator. I decided to scale it up to be a real
+forward_iterator, but I not really sure if those changes are safe. We
+may have to revisit this point again.</p>
+<pre>
+private:
+const in* m_src;
+POSITION m_pos;
+POSITION m_lastpos;
+out m_item;
+</pre>
+
+<p>First thing you should note is that I've added a new data member. Yep,
+there was a bug in ViewIter. The POSITION goes to NULL when it <em>reaches</em> the final item. We need it to be NULL when it <em>passes</em> the final item.
+Hence, lastpos which holds the previous m_pos value. When it goes to null, we're done.
+</p>
+<p>A more subtle point to note, is the types of the source and item members.
+m_src is held as a pointer to the container, and m_item is the actual item that it contains. This is a slight change to the interface of ViewIter
+where the container (a CDocuement) was passed to the ctor as a pointer (because you were more likely to have a CDocument* than a CDocument
+obj). However, for CLists and CMaps, you're more likely to have an object.
+Further, the fact that the objects contained in a CDocument were pointers to CView object is incidental. CLists and CMaps can hold object as well
+as pointers, so we'll have to adapt.
+</p>
+<pre>
+public:
+POSITIONiterator(const in&amp; src)
+ : m_src(&amp;src),
+ m_pos(helper::first(&amp;src)),
+  m_lastpos(NULL),
+    m_item(0)
+ {
+  if (m_pos)
+   operator++();
+ }
+</pre>
+<p>Things to note here:</p>
+<ul>
+  <li>
+    We pass the src container in by const reference, but store it as a pointer.</li>
+  <li>We call the static first() function from our helper class to initialize the m_pos member,</li>
+  <li>We initialize the m_item to 0.  I'm a bit torn about this. Half of me says we should explicitly initialize each member, and Half says, since we
+don't know exact what type it is, we should let it just default initialize.</li>
+  <li>Finally, we only move to the first item, if m_pos is not NULL (ie, there is a first item). (Thanks, Igor)
+  </li>
+</ul>
+<pre>
+ POSITIONiterator(): m_src(NULL), m_pos(NULL), m_lastpos(NULL), m_item(0)
+ { }
+
+ bool operator==(const POSITIONiterator&amp; rhs) const
+ { return m_lastpos == rhs.m_lastpos; }
+</pre>
+
+<p>As I mentioned before, we hadn't reached the end until the lastpos is
+NULL.</p>
+
+<pre>
+ bool operator!=(const POSITIONiterator&amp; rhs) const
+ { return !operator==(rhs); }
+ out operator*()
+ { return m_item;  }
+
+ out* operator-&gt;()
+ { return &amp;m_item;  }
+
+ POSITIONiterator&amp; operator++()
+ {
+  m_lastpos = m_pos;
+  if (m_pos)
+   m_item = helper::next(m_src, m_pos);
+
+  return *this;
+ }
+</pre>
+
+<p>This is a bit more complicated than before, because now we realize we
+have to step passed that last item.   But here, as in the ctor, calling
+the correct next() function via the helper class is simple.
+</p>
+<pre>
+ POSITIONiterator operator++( int )  // postfix ++
+ {
+  POSITIONiterator old( *this );
+  operator++();
+  return( old );
+ }
+};
+</pre>
+<p>OK, that's it.  To create the ViewIter class we had last week (with the
+bugs fixed), all we need is the helper class we defined above as this typedef:</p>
+<pre>
+typedef POSITIONiterator&lt;CView*, CDocument, ViewHelper&gt; ViewIter;</pre>
+
+<p>
+ From there extending it to, say, get a list of CDocuments* from a CDocTemplate; or a list of CDocTemplates* from a CWinApp, is just a
+matter of a simple helper class, and a typedef.</p>
+<pre>
+
+struct DocHelper
+{
+ static POSITION first(const CDocTemplate* app)
+ { return app-&gt;GetFirstDocPosition(); }
+
+ static CDocument* next(const CDocTemplate* app, POSITION&amp; pos)
+ { return app-&gt;GetNextDoc(pos); }
+};
+
+typedef POSITIONiterator&lt;CDocument*, CDocTemplate, DocHelper&gt;
+   DocIter;
+
+//
+//
+//
+struct DocTemplateHelper
+{
+ static POSITION first(const CWinApp* app)
+ { return app-&gt;GetFirstDocTemplatePosition(); }
+
+ static CDocTemplate* next(const CWinApp* app, POSITION&amp; pos)
+ { return app-&gt;GetNextDocTemplate(pos); }
+};
+
+
+typedef POSITIONiterator&lt;CDocTemplate*, CWinApp, DocTemplateHelper&gt;
+   DocTemplateIter;
+</pre>
+<p>The general purpose container classes are just as easy, as with this
+set to get a list of voids* from a CPtrList
+</p>
+<pre>
+struct PtrListHelper
+{
+ static POSITION first(const CPtrList* lst)
+ { return lst-&gt;GetHeadPosition(); }
+
+ static void* next(const CPtrList* lst, POSITION&amp; pos)
+ { return lst-&gt;GetNext(pos);  }
+};
+
+typedef POSITIONiterator&lt;void*, CPtrList, PtrListHelper&gt;
+  PtrListIter;
+</pre>
+
+<p>Similarly, the templated MFC containers can be done; we'll just need a
+templated helper function.
+</p>
+<pre>
+template &lt;typename TYPE, typename TYPE_ARG = TYPE&gt;
+struct ListHelper
+{
+ static POSITION first(const CList&lt;TYPE, TYPE_ARG&gt;* app)
+ { return app-&gt;GetHeadPosition(); }
+
+ static TYPE next(const CList&lt;TYPE, TYPE_ARG&gt;* app, POSITION&amp;
+pos)
+ { return app-&gt;GetNext(pos); }
+
+};
+</pre>
+<p>Unfortunately, we cannot create a templated typedef (yet...), so we must
+write a typedef for each container instantiation we will be using.
+</p>
+<pre>
+typedef POSITIONiterator&lt;int, CList&lt;int, int&gt;, ListHelper&lt;int&gt; &gt; LintIter;
+</pre>
+
+<p>Should a future C++ Standard allow templated typedef, here's the
+definition we'd need..
+<pre>
+template &lt;typename out, typename out_arg = out&gt;
+ typedef POSITIONiterator&lt;out, CList&lt;out, out_arg&gt;, ListHelper&lt;out,
+out_arg&gt; &gt;
+    ListIter;
+</pre>
+<p>
+ Suggestion for Reader Involvement (!!)
+ Post the helper class needed for other POSITION-based MFC collections.
+</p>
+
+
+<hr>
+
+<p>You can download the full source code from here. <a href="PositionIter.h">PositionIter.h (3KB)</a></p>
+
+<hr>
+
+</div>
+	</div>
+	Copyright &copy; 2000 <span title="james-dot-curran-at-gmail-dot-com" style="color: #2a9fd6">James M. Curran</span>.
+					
+	All rights reserved.<br>
+	Revised: 14-Apr-2014.
+				</p>
+				<script type="text/javascript" src="../scripts/jquery-3.1.1.min.js"></script>
+	<script type="text/javascript" src="../scripts/bootstrap.min.js"></script>
+	<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+<script type="text/javascript">
+		$("#NavBar").load("../NavBar.html");
+_uacct = "UA-1066116-2";
+urchinTracker();
+</script>
+</body>
+</html>

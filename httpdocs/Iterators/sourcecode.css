@@ -1,0 +1,30 @@
+.sourcecode
+{
+	font-family: Courier New;
+	font-size: 9pt;
+	color: Black;
+}
+.comment
+{
+	font-weight: bolder;
+	color: #339933;
+	font-style: italic;
+}
+.keyword
+{
+	font-weight: bold;
+	color: #330099;
+}
+.number
+{
+	color: Navy;
+}
+.literal
+{
+	color: #FF0033;
+}
+
+.preprosessor
+{
+	color: Brown;
+}

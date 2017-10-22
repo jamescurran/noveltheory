@@ -1,0 +1,133 @@
+The wizard widget is a plugin based on jQuery UI framework which can be used to simulate wizard like page flows for forms without having to navigate between different pages. 
+
+The plugin is very unobtrusive and gives the developer great freedom on how they set up the flow of the different steps in their wizards, as the plugin supports creating specific routes in the form depending on the user input. 
+
+Features
+<ul>
+<li>Divides a single form into different steps to simulate a flow of steps rather than one big form.</li>
+<li>Supports different routes to be taken in the form</li>
+<li>Submits only the input fields in steps that are visited in the form</li>
+<li>Supports multiple "submit"-steps</li>
+<li>Supports both back and forward navigation</li>
+<li>Supports the usage of browser back- and forward-buttons through integration with the jQuery.history plugin</li>
+<li>Supports client-side validation through integration with the jQuery validation plugin</li>
+<li>Supports posting the form using AJAX through integration with the jQuery.form plugin</li>
+<li>Integrated plugins are fully configurable, providing e.g. possibility for localization and extra validation rules</li>
+</ul>
+
+How to get started using the plugin
+Step 1:
+<p>Create a form on your page and add some spans or divs with the class <code>step</code> around the elements that should be considered a step in the wizard. </p>
+<p>By default, click "Next" will display each <code>step</code> panel sequencially. However, there are several way to reroute flow through the wizard.  </p>
+<ul>
+<li>If a panel contains an input element with a class of <code>link</code>, the value of that element is used to indicate the id of the next panel.</li>
+<li>The "gotoStep" method can also be used to programmatically redirect flow to a different panel.</li>
+</ul>
+
+The form below should create a 5-step wizard which branches at step 2 and submits the form on step 3 and 5. 
+The form also have validation for the bottom input fields in step 3 and 4 just show how easy it is to add validation. 
+
+Note the text in red in the form
+
+不tep: defines that this div should considered a step in the wizard
+浜ink: this class defines that the select is a link to a new page (in this case it can branch off to two places)
+不tep3 (#1): the value step3 is a "link" to the step with id="step3", this defines that the wizard should show that step
+不tep3 (#2): this is the id of the step which (#1) points to
+付he hidden input: it has a link class and therefore acts as a link
+付he last marked input: it has the classes required and email, which is used by the validate plugin to define that it should validate to an email.
+						
+             <form id="theForm" method="post" action="#">
+               <div class="step">
+                 <h1>step 1 - falls through to step 2 on next</h1>
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+               </div>
+               <div class="step">
+                 <h1>step 2 - branch step</h1>
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+                 <select class="link" >
+                   <option value="" >Choose the step to go to...</option>
+                   <option value="step3" >Go to Step3</option>
+                   <option value="step4" >Go to Step4</option>
+                 </select><br />
+               </div>
+               <div id="step3" class="step">
+                 <h1>step 3 - submit step</h1>
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" class="required"/><br />
+                 <input type="hidden" class="link" value="submit_step" />
+               </div>
+               <div id="step4" class="step">
+                 <h1>step 4</h1>
+                 <input type="text" value="" /><br />
+                 <input type="text" name="email" class="required email" /><br />
+               </div>
+               <div id="step5" class="step">
+                 <h1>step 5 - last step</h1>
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+               </div>
+               <input type="reset" value="Reset" />
+               <input type="submit" value="Submit" />
+             </form>
+						
+					Step 2:
+add the following to the head part of your html.
+
+            <script type="text/javascript">
+              $(function(){
+                $("#theForm").formwizard({ 
+                  //form wizard settings
+                  historyEnabled : true, 
+                  formPluginEnabled: true, 
+                  validationEnabled : true},
+                 {
+                   //validation settings
+                 },
+                 {
+                   // form plugin settings
+                 }
+                );
+              });
+            </script>
+						
+					...and your DONE!
+
+To add localized validation on the fields please review the documentation for the validation plugin! See link in the text above.
+
+
+linkClass: ".link",
+submitStepClass: ".submit_step",
+back: ".wizard_back",
+next: ".wizard_next",
+autoNextDisabled: true,
+show: undefined,
+textSubmit: 'Submit',
+textNext: 'Next',
+textBack: 'Back',
+afterNext: undefined,
+afterBack: undefined,
+serverSideValidationUrls: undefined,
+validationOptions: {}
+validationEnabled: undefined,
+formOptions: undefined,
+formPluginEnabled: undefined,
+historyEnabled: undefined,
+
+========================================================
+Events
+
+show
+
+afterNext
+afterBack
+
+
+
+
+
+
+

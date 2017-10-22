@@ -1,0 +1,256 @@
+<script language="Javascript">
+function makeArray(n) 
+{
+	this.length = n;
+	return this;
+}
+//
+// global declarations and initialization
+//
+function init ()
+{
+	theDate         = new Date();
+	today           = new Date();
+	currMonth       = today.getMonth();
+	msPerDay        = 24*60*60*1000;
+	cookieString    = "dispMonth="+currMonth+";";
+	document.cookie = cookieString;
+	startOfString   = document.cookie.indexOf("dispMonth");
+	countbegin      = document.cookie.indexOf("=",startOfString) + 1;
+	countend        = document.cookie.indexOf(";",countbegin);
+	if (countend == -1) 
+	{
+		countend = document.cookie.length;
+	}
+	dispMonth     = eval ("document.cookie.substring(countbegin,countend)");
+	firstOfMonth  = new Date(today.getYear(),dispMonth,1);
+	monthName     = new makeArray(12);
+	monthName[1]  = "January";
+	monthName[2]  = "February";
+	monthName[3]  = "March";
+	monthName[4]  = "April";
+	monthName[5]  = "May";
+	monthName[6]  = "June";
+	monthName[7]  = "July";
+	monthName[8]  = "August";
+	monthName[9]  = "September";
+	monthName[10] = "October";
+	monthName[11] = "November";
+	monthName[12] = "December";
+
+}
+//
+// entry point
+//
+function openCalendar (monthFldName, dateFldname, yearFldName, formNumber)
+{
+	init();
+	formNum  = formNumber;
+	//NQF: begin 
+	//added to accept LHS variable of this type : arr(x)
+	for (var j=0; j< document.forms[formNum].length ; j++) 
+	{
+		if ( document.forms[formNum].elements[j].name.toLowerCase() == monthFldName.toLowerCase()) 
+		{
+			monthFld = "elements["+j+"]";
+		} 
+		if ( document.forms[formNum].elements[j].name.toLowerCase() == dateFldname.toLowerCase() ) 
+		{
+			dateFld = "elements["+j+"]";
+		}
+		if ( document.forms[formNum].elements[j].name.toLowerCase() == yearFldName.toLowerCase() ) 
+		{
+			yearFld = "elements["+j+"]";
+		}
+	}
+	//NQF: end
+	
+	var monthNum, yearNum, dateNum
+	eval("monthNum = document.forms[" + formNum + "]." + monthFld + ".value");
+	eval("dateNum  = document.forms[" + formNum + "]." + dateFld + ".value");
+	eval("yearNum  = document.forms[" + formNum + "]." + yearFld  + ".value");
+	
+	markDate = new Date(yearNum, monthNum-1, dateNum);
+	today = markDate;
+	dispMonth = markDate.getMonth();
+	document.cookie="dispMonth=" + dispMonth;
+	
+	
+	windowOptions  = "toolbar=no,location=no,directories=no,status=no,menubar=no,resizable=yes,copyhistory=yes,width=275,height=290";
+	// calendarWindow = this.open("","calendarWindow",windowOptions);
+	calendarWindow = this.open("calendar.html","calendarWindow",windowOptions);
+	calendarWindow.callingForm = this;
+	redraw();
+}
+//
+// repaint the calendar
+//
+function redraw() 
+{
+	calendarWindow.callingForm = this;
+	//Y2K Browser compatibility issues. getYear() function works for IE.. but had to be
+	//altered to appear correctly for Netscape. 
+	if (navigator.appName =='Netscape' ) 
+	{
+		newYear = today.getYear();
+		newYear = 1900 + newYear;
+	}
+	else 
+	{
+		newYear = today.getYear();
+	}
+	firstOfMonth = new Date(newYear,dispMonth,1);
+	//End Y2K Browser fix. 
+	calendarWindow.document.open();
+	calTitle = "<TITLE>Transfer Calendar</TITLE>";
+	calendarWindow.document.write(calTitle);
+	drawCalendar(firstOfMonth);
+	calendarWindow.document.write(htmlBuffer);
+	calendarWindow.document.close();
+	calendarWindow.callingForm = this;
+	calendarWindow.focus();
+}
+//
+// fill the calling forms date and month
+//
+function fillDate(filler, filler1) 
+{
+	var m = monthNum;
+	var d = filler;
+	var y = filler1;
+	
+	eval("document.forms[" + formNum + "]." + monthFld + ".value=" + m);
+	eval("document.forms[" + formNum + "]." + dateFld  + ".value=" + d);
+	eval("document.forms[" + formNum + "]." + yearFld  + ".value=" + filler1);
+	
+	calendarWindow.close();
+}
+//
+// set the month
+//
+function changeMonth (increment) 
+{
+	nextMonth = dispMonth;
+	if (increment == 1) 
+	{
+		nextMonth++ ;
+	} 
+	else 
+	{
+		nextMonth-- ;
+	}
+	//if ((nextMonth-currMonth >= 13) || (currMonth > nextMonth)) { 
+	if ((nextMonth-currMonth >= 13) || (currMonth-nextMonth >= 13)) 
+	{ 
+		nextMonth = currMonth;
+	}
+	dispMonth = nextMonth;
+	document.cookie="dispMonth="+nextMonth;
+	redraw();
+}
+//
+// generate the calendar document
+//
+function drawCalendar (theDate) 
+{
+	monthNum = theDate.getMonth() + 1;
+
+	// getYear returns the year in year - 1900
+	// this causes ugly display
+	var tempYear = theDate.getYear()
+		if ( tempYear <= 1900 ) 
+		{
+			tempYear += 1900;
+		}
+
+	htmlBuffer  = "<HTML>";
+	htmlBuffer += "<BODY BGCOLOR=#FFFFFF>";
+//htmlBuffer += markDate.toString();
+//htmlBuffer += today.toString();
+	htmlBuffer += "<FORM>";
+	htmlBuffer += "<CENTER><TABLE BORDER WIDTH=50%>";
+	htmlBuffer += "<TH COLSPAN=2><INPUT TYPE=BUTTON NAME=monthDn VALUE=\"<<\" onClick=callingForm.changeMonth(-1)>";
+	htmlBuffer += "<TH COLSPAN=3> ";
+	htmlBuffer += monthName[monthNum];
+	
+
+		htmlBuffer += " " + tempYear;
+		htmlBuffer += "<TH COLSPAN=2><INPUT TYPE=BUTTON NAME=monthUp VALUE=\">>\" onClick=callingForm.changeMonth(1)>";
+		htmlBuffer += "<TR>";
+		htmlBuffer += "<TH>S<TH>M<TH>T<TH>W<TH>T<TH>F<TH>S<TR>";
+		drawBody(theDate);
+		htmlBuffer += "</TABLE>";
+		htmlBuffer += "</BODY></HTML>";
+}
+//
+// generate the calendar body
+//
+function drawBody (theDate) 
+{
+	thisMonth = theDate.getMonth();
+	thisDate  = theDate.getDate();
+	thisYear  = theDate.getYear();
+	if ( thisYear <= 1900 ) 
+	{
+		thisYear += 1900;
+	}
+	firstSunday(theDate);
+	for (w=0; w<6; w++) 
+	{
+		for (d=0; d<7; d++) 
+		{
+			date = theDate.getDate();
+			if (theDate.valueOf() == markDate.valueOf())
+				htmlBuffer   += "<TD ALIGN=CENTER BGCOLOR=BLUE>";
+			else
+				htmlBuffer   += "<TD ALIGN=CENTER>";
+			
+			// skip previous month
+			if (theDate.getMonth() != thisMonth) 
+			{
+				htmlBuffer += "<BR>";
+			} 
+			else 
+			{
+				htmlBuffer += "<INPUT TYPE=BUTTON NAME=";
+				htmlBuffer += date;
+				htmlBuffer += " VALUE=";
+				if ( date < 10 ) 
+				{
+					htmlBuffer += "0";
+				}
+				htmlBuffer += date;
+				htmlBuffer += " other=\"" + theDate.toString() + "\" ";
+				htmlBuffer += " onClick=callingForm.fillDate(" + date + "," + thisYear + ")>";
+				// htmlBuffer += " onClick=callingForm.fillDate(" + date + ")>";
+			htmlBuffer += " \r\n";
+			}
+			// increment the date
+			newTime = theDate.getTime() + msPerDay;
+			theDate.setTime(newTime);
+			// check for DST 
+			if (theDate.getHours() == 23) 
+			{
+				theDate.setTime(newTime + 3600000);
+			} 
+			else
+				theDate.setHours(0);
+		}
+		htmlBuffer += "<TR>";
+	}
+	htmlBuffer += "</FORM>";
+}
+//
+// reset the startdate to get the
+// previous sunday before the current date
+// so that the drawing can begin from a sunday
+//
+function firstSunday (fromDate) 
+{
+	while (fromDate.getDay() != 0) 
+	{
+		newTime = fromDate.getTime() - msPerDay;
+		fromDate.setTime(newTime);
+	}
+}
+</script>

@@ -1,0 +1,374 @@
+<h1>C Programming Skills&nbsp;#2</h1>
+<p>
+	<em>[Note: This was originally written for &quot;FYI&quot;, the internal
+newsletter for the worldwide software engineering departments of Dendrite International]</em>
+</p>
+
+<p>
+	Here again we have an example of a simple function, made much more
+complicated in an attempt to be &quot;generic&quot; by having it &quot;make no
+assumptions&quot; about the input. So what's wrong with it ?
+</p>
+
+<pre>#include &lt;ctype.h&gt;
+/*
+* Copy a database time into a target string 
+* (i.e. &quot;16.02.00.000000&quot; -&gt; &quot;16:02&quot;)
+*/
+static void	CopyTime(char *pTarget, char *pSource)
+{
+	int	I;
+	char	Tmp[6];  	Tmp[sizeof(Tmp) - 1] = '\0';
+	for (I = 0; I &lt; sizeof(Tmp) - 1; I++)
+	{
+		if (isdigit(pSource[I]))
+			Tmp[I] = pSource[I];
+		else
+			Tmp[I] = ':';
+	}
+	strcat(pTarget, Tmp);  
+}  </pre>
+
+<p>
+	This function is <i>intended </i>to take an input string in the form
+&quot;HH.MM.SS.etc&quot;, but it goes to some length as to not <i>assume</i> the string is
+in that form. But it makes that assumption anyway -- it's just a little more hidden in the
+code. Try it with any form of bad input, and compare its results to those from this
+simplified version:
+</p>
+
+<pre>static char *CopyTime(char *pTarget, const char *pSource)
+{
+	memcpy(pTarget, pSource,5);
+	pTarget[2] = ':';
+	pTarget[5] = END_OF_STRING;
+	return(pTarget);
+}  </pre>
+<table border="1" cellpadding="7" width="356" bordercolordark="#003399" bordercolorlight="#3366FF">
+	<tr>
+		<td width="33%">Input</td>
+		<td width="20%">
+			<p align="center">
+				Output
+				<br>
+				Orig. Method</td>
+		<td width="24%">
+			<p align="center">
+				Output
+				<br>
+				New Method</td>
+		<td width="23%">
+			<p align="center">
+				Comparison</td>
+	</tr>
+	<tr>
+		<td width="33%">16.20.33.12345</td>
+		<td width="20%">
+			<p align="center">
+				16:20</td>
+		<td width="24%">
+			<p align="center">
+				16:20</td>
+		<td width="23%">
+			<p align="center">
+				Both OK</td>
+	</tr>
+	<tr>
+		<td width="33%">09H45M59S999T</td>
+		<td width="20%">
+			<p align="center">
+				09:45</td>
+		<td width="24%">
+			<p align="center">
+				09:45</td>
+		<td width="23%">
+			<p align="center">
+				Both OK</td>
+	</tr>
+	<tr>
+		<td width="33%">4.20.33.12345</td>
+		<td width="20%">
+			<p align="center">
+				4:20:</td>
+		<td width="24%">
+			<p align="center">
+				4.:0.</td>
+		<td width="23%">
+			<p align="center">
+				Both Bad</td>
+	</tr>
+	<tr>
+		<td width="33%">16.2.33.5555</td>
+		<td width="20%">
+			<p align="center">
+				16:2:</td>
+		<td width="24%">
+			<p align="center">
+				16:2.</td>
+		<td width="23%">
+			<p align="center">
+				Both Bad</td>
+	</tr>
+	<tr>
+		<td width="33%">GO4IT</td>
+		<td width="20%">
+			<p align="center">
+				::4::</td>
+		<td width="24%">
+			<p align="center">
+				GO:IT</td>
+		<td width="23%">
+			<p align="center">
+				Both Bad</td>
+	</tr>
+	<tr>
+		<td width="33%">HAPPYHAPPYJOYJOY</td>
+		<td width="20%">
+			<p align="center">
+				:::::</td>
+		<td width="24%">
+			<p align="center">
+				HA:PY</td>
+		<td width="23%">
+			<p align="center">
+				Both Bad</td>
+	</tr>
+</table>
+
+<p>
+	As you can see, the &quot;robust&quot; original version is no better at
+producing a correct string than is my simplified version, which will run faster, require
+less code space, and is more obvious in what it's doing. So what's the point of doing the
+long version ?
+</p>
+
+<p>
+	Of course, you might say there's not much virtue in being &quot;equally
+bad&quot;. So, if we're going to doing extra work on the assumption that the input may be
+bad, why not do something useful. How about if we verified the input, and &quot;corrected
+&quot; it -- make sure we have a number before the punctuation, a number after the
+punctuation, and on output they both have two digits. If we can't, how about returning an
+error condition, so that we know we've got a problem.
+</p>
+
+<p>
+	As a side note, I've made two minor changes to the programming interface
+to the function. In my new version, the function declares the source string as
+&quot;constant&quot;, and returns a character pointer. I've always felt that since we have
+the ability to return a value from a function, we might as well use it as much as we can.
+Here, the return value is the destination string, as per the C library standard. This
+allows the programmer to do such wild things as:
+</p>
+
+<pre>char buf[100];
+strcat(strcat(strcat(strcpy(buf,FirstName),&quot; &quot;),MiddleInit),&quot;. &quot;), LastName);  </pre>
+
+<p>
+	if you're into that kind of thing. An alternate use for the return value
+would be to offer a success or failure code.
+</p>
+
+<p>
+	A common misconception is that if a function parameter is declared as
+being a const char pointer, the actual value passed has to point to a const character
+array. In fact, the reverse is true. The &quot;const&quot; only says that this function
+won't change the contents where it's pointing, and that a constant character array <i>can</i>
+	be used. However, if the &quot;const&quot; is omitted from the declaration, the compiler
+will have to assume that the function will change the contents, and therefore, it will
+have to reject any attempt to pass a const object. With the &quot;const&quot; is the
+declaration, const arrays can be used. The use of const arrays can be very handy, as they
+can be placed into read-only blocks of the program. This is helpful in Windows, where it
+allows any number of read-only segments, but prefers each program use only one 64K
+read-write segment. Also, on the Newton, where programs are distributed on FlashMemory
+cards, and potentially in ROM, the ability to position as much as possible in read-only
+memory could be important.
+</p>
+
+<p>
+	One other issue to deal with in the original listing is the array
+indexing. Treating a pointer as an array is very useful for random access in a table.
+However, here, all we need is linear access to the data, and for that, pointers are more
+efficient. By using array indexing, the compiler must calculate an offset into the buffer
+-- by multiplying if this is anything other than a character array -- and add it to the
+start of the buffer. By stepping through an array with a pointer, the compiler can use the
+register increment instruction-- usually the fastest instruction on the machine.
+</p>
+
+<p>
+	Putting together everything given above, we get the following. It's now
+larger &amp; slower than the original (but not as bad as it could have been), but is
+genuinely more robust and bullet-proof than the first version.
+</p>
+
+<pre>static char *CopyTime(char *pTarget, const char *pSource)
+{
+	int	hours;
+	int	mins;
+	char	*pTmp;  
+	hours = atoi(pSource); /* Everything before 1st nondigit */
+	while (isdigit(pTmp))
+	{
+		if (*pTmp == END_OF_STRING)
+			return(NULL);	/* all digits == ERROR */
+		pTmp++;
+	}
+
+	/* Check here for specific character after digits ?*/
+	pTmp++;
+
+	if (isdigit(pTmp) == FALSE)
+		return(NULL);	/* error is digit doesn't follow ':' */
+
+	mins = atoi(pTmp);
+	sprintf(pTarget, &quot;%02d:%02d&quot;,hours, min);
+
+	return(pTarget);
+}  </pre>
+
+
+<table border="1" cellpadding="7" width="362" bordercolordark="#003399" bordercolorlight="#3366FF">
+	<tr>
+		<td width="33%">Input</td>
+		<td width="21%">
+			<p align="center">
+				Output
+				<br>
+				Orig. Method</td>
+		<td width="22%">
+			<p align="center">
+				Output
+				<br>
+				New Method</td>
+		<td width="24%">
+			<p align="center">
+				Comparison</td>
+	</tr>
+	<tr>
+		<td width="33%">16.20.33.12345</td>
+		<td width="21%">
+			<p align="center">
+				16:20</td>
+		<td width="22%">
+			<p align="center">
+				16:20</td>
+		<td width="24%">
+			<p align="center">
+				Both OK</td>
+	</tr>
+	<tr>
+		<td width="33%">09H45M59S999T</td>
+		<td width="21%">
+			<p align="center">
+				09:45</td>
+		<td width="22%">
+			<p align="center">
+				09:45</td>
+		<td width="24%">
+			<p align="center">
+				Both OK</td>
+	</tr>
+	<tr>
+		<td width="33%">4.20.33.12345</td>
+		<td width="21%">
+			<p align="center">
+				4:20:</td>
+		<td width="22%">
+			<p align="center">
+				04:20</td>
+		<td width="24%">
+			<p align="center">
+				NOW OK!</td>
+	</tr>
+	<tr>
+		<td width="33%">16.2.33.5555</td>
+		<td width="21%">
+			<p align="center">
+				16:2:</td>
+		<td width="22%">
+			<p align="center">
+				16:02</td>
+		<td width="24%">
+			<p align="center">
+				NOW OK!</td>
+	</tr>
+	<tr>
+		<td width="33%">GO4IT</td>
+		<td width="21%">
+			<p align="center">
+				::4::</td>
+		<td width="22%">
+			<p align="center">
+				NULL</td>
+		<td width="24%">
+			<p align="center">
+				Error Noted!</td>
+	</tr>
+	<tr>
+		<td width="33%">HAPPYHAPPYJOYJOY</td>
+		<td width="21%">
+			<p align="center">
+				:::::</td>
+		<td width="22%">
+			<p align="center">
+				NULL</td>
+		<td width="24%">
+			<p align="center">
+				Error Noted!</td>
+	</tr>
+</table>
+
+<p>
+	But, we're not quite done yet. Let us consider the stability of our
+input. If we are going to be getting these initial strings from user input, then the above
+routine would probably be the best, because we could get bad input at any time. But what
+if the input string came from another routine, which gets it values from the system clock.
+In this case, the input will either be good; or it will be bad, in which case, we'll fix
+the other routine and then it'll be good. However, the important point is, once it's
+&quot;fixed&quot;, our input will be stable and reliable. So, what we really want is
+strong error checking while we are testing the program, and then, when everything is
+working, a fast and efficient version for when we release it to our customers. This
+reveals the beauty of the &quot;assert&quot; macro, of the standard C library.
+</p>
+
+<p>
+	&quot;Assert()&quot; tests for a condition, and if it's not met, lets
+you know there's trouble in no uncertain terms -- it gives you a message and kicks you out
+of the program. It's not very pretty. But the truly wondrous aspect of it, is that if you
+include the #define NDEBUG (&quot;no
+debug&quot;), all of the assert()s are magically removed from your program. (Actually, the
+preprocessor replaces them with &quot;(void)
+NULL;&quot; which the compiler then removes). Which means we can now
+use the following:
+</p>
+
+<pre>#include &lt;assert.h&gt;
+static char *CopyTime(char *pTarget, const char *pSource)
+{
+	assert(pSource[0] &gt;= '0' &amp;&amp; pSource[0] &lt;= '2');
+	assert(pSource[1] &gt;= '0' &amp;&amp; pSource[1] &lt;= '9');
+	assert(pSource[2] == '.');
+	assert(pSource[3] &gt;= '0' &amp;&amp; pSource[3] &lt;= '5');
+	assert(pSource[4] &gt;= '0' &amp;&amp; pSource[4] &lt;= '9');
+
+	memcpy(pTarget, pSource,5);
+
+	pTarget[2] = ':';
+	pTarget[5] = END_OF_STRING;
+
+	return(pTarget);
+}  </pre>
+
+<p>
+	Now, if at any point during testing, some part of the input string is
+bad, we'll get a message similar to the following:
+</p>
+
+<pre>Assertion failed: pSource[2] == '.', file testi.c, line 8
+Abnormal program termination  </pre>
+
+<p>
+	But when we deliver it to a customer, all that runs is the fast short
+version.
+</p>
+
+

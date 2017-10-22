@@ -1,0 +1,94 @@
+*Option:autoNextDisabled
+*Type:Boolean
+*default: false,
+*Desc: Forces the Next button for each step to be automatically disabled, until manually reenabled 
+(see: "enableNext" method").  Useful when wizard requires more complex validation than provided by the 
+validate plugin.
+
+*Option:back
+*Type: Selector
+*default: ".wizard_back" 
+*Desc: Selector which identifies button for returning to previous step.
+
+*Option:formOptions
+*Type: Object
+*default: undefined,
+*Description: Options passed to jquery.form.js plugin.  See the form plugin for details.  Specifying 
+this option automatically enables the form plugin for the wizard.  If you need to temporarily disable the plugin (say,
+for debugging), set the formPluginEnabled option to false.
+
+*Option:formPluginEnabled
+*Type:Boolean
+*default: true, if formOptions loaded; false, otherwise
+*Desc: Enables form plugin.  Normally set automatically based on presence of formOptions, so the is rarely cause
+to set it manually.
+
+
+*Option:historyEnabled
+*Type:Boolean
+*default: true, if history plugin loaded; false, otherwise
+*Description: Enables the jquery.history.js plugin.  If unspecified, it will be set based on the presence of the plugin,
+so it should only need to be set, if you need to override that behavior.
+
+*Option:linkClass
+*Type: Selector
+*default: ".link"
+*Desc: Selector which identifies a element which indicates which step to go to next.
+*Example:Depending on the user choice, control will flow to either step3 or step 4
+ <select id="select34" class="link" >
+   <option value="" >Choose the step to go to...</option>
+   <option value="step3" >Go to Step3</option>
+   <option value="step4" >Go to Step4</option>
+ </select><br />
+
+*Option:next
+*Type: Selector
+*default: ".wizard_next" 
+*Desc: Selector which identifies button for continuing to the next step.
+
+*Option:serverSideValidationUrls
+*type: array
+*Default: undefined,
+*Desc:  ??????????
+
+*Option:submitStepClass
+*Type:Selector
+*Desc: Selector which identifies elements which are submit steps.  When a submit step is reached, it is treated as 
+the last step in the wizard: The form data is sent to the server, and upon success, the wizard ends.
+*default: ".submit_step",
+
+
+
+
+
+
+
+*Option:textBack
+*Type:String
+*Default: 'Back',
+*Desc: Text used on [back] button on the all steps.
+
+*Option:textNext
+*Type:String
+*default: 'Next'
+*Desc: Text used on [next] button on the steps before the last.
+
+*Option:textSubmit
+*Type:String
+*Default: 'Submit',
+*Desc: Text used on the [next] button for the final step of the Wizard.
+
+*Option:validationEnabled
+*Type:Boolean
+*default: true, if validationOptions loaded; false, otherwise
+*Desc: Enables validation.  Normally set automatically based on presence of validationOptions, so the is rarely cause
+to set it manually.
+
+*Option:validationOptions
+*Type:Object
+*Default: undefined
+*Description: Options passed to jquery.validate.js plugin.  See the validation plugin for details. Specifying 
+this option automatically enables validation for the wizard.  If you need to temporarily disable the plugin (say,
+for debugging), set the validationEnabled option to false.
+
+

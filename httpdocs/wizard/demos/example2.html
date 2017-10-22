@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>jQuery UI Wizard - Using validation plug-in</title>
+	<link type="text/css" href="ui.all.css" rel="stylesheet" />
+	<script type="text/javascript" src="jquery.js"></script>
+	<script type="text/javascript" src="ui.core.js"></script>
+	<script type="text/javascript" src="ui.wizard.js"></script>
+	<link type="text/css" href="demos.css" rel="stylesheet" />
+	
+	<script type="text/javascript">
+	    jQuery(function($)
+	    {
+	        $("#theForm").wizard({
+	            historyEnabled: false,
+	            formPluginEnabled: false,
+	            validationEnabled: true,
+	            autoNextDisabled: false,
+	        });
+	    });
+	</script>
+</head>
+<body>
+
+<div class="demo">
+
+<div id="wizard">
+           <form id="theForm" method="post" action="example1.htm">
+               <div class="step">
+                 <h3>step 1 - falls through to step 2 on next</h3>
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" class="required" /> (required) <br />
+                 <input type="text" value="" /><br />
+               </div>
+               <div class="step">
+                 <h3>step 2 - branch step</h3>
+                 <input type="text" name="email" value="" class="required email" /> (email required) <br />
+                 <input type="text" value=""  class="url" /> (optional url) <br />
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+                <br />
+               </div>
+               <button  type="button" value="Reset" class="wizard_back">Reset</button>
+               <button value="Submit" class="wizard_next" >next</button>
+             </form>
+</div>
+</div><!-- End demo -->
+
+<div class="demo-description">
+<p>
+Click Different HEADERS to expand/collapse content that is broken into logical sections, much like tabs.
+Optionally, toggle sections open/closed on mouseover.
+</p>
+<p>
+The underlying HTML markup is a series of headers (H3 tags) and content divs so the content is
+usable without JavaScript.
+</p>
+</div><!-- End demo-description -->
+
+</body>
+</html>

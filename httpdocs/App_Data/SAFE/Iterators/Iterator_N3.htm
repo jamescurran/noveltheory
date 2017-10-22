@@ -1,0 +1,197 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<HTML>
+	<HEAD>
+		<meta content="Microsoft FrontPage 6.0" name="GENERATOR">
+		<meta content="C#" name="CODE_LANGUAGE">
+		<meta content="JavaScript (ECMAScript)" name="vs_defaultClientScript">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<LINK href="sourcecode.css" type="text/css" rel="stylesheet">
+	</HEAD>
+	<body bgColor="#ffffff">
+		<form name="sourceview" method="post" action="sourceview.aspx?source_id=2642" id="sourceview">
+<input type="hidden" name="__VIEWSTATE" value="dDwxMDAyODE4NTA1O3Q8O2w8aTwxPjs+O2w8dDw7bDxpPDE+Oz47bDx0PHA8cDxsPE5hdmlnYXRlVXJsOz47bDxzb3VyY2Vkb3dubG9hZC5hc3B4P3NvdXJjZV9pZD0yNjQyOz4+Oz47Oz47Pj47Pj47PlU6j6Kue9IdNww94Cgc3/6sWrfe" />
+
+				<span id="lblSource" style="height:299px;width:781px;Z-INDEX: 101"><pre class='sourcecode'>         <span class='comment'>//</span>
+         <span class='comment'>//  Iterator of the Week  (26-Nov-2002)</span>
+         <span class='comment'>//</span>
+         <span class='comment'>// A regular (if not actually weekly) series of Open-source discussion </span>
+         <span class='comment'>// projects.</span>
+         <span class='comment'>//</span>
+         <span class='comment'>//  If this gets mangled by your newsreader, a clean</span>
+         <span class='comment'>// copy get by found at:</span>
+         <span class='comment'>// <a href="http://www.noveltheory.com/Iterators/serialstring.h">http://www.noveltheory.com/Iterators/serialstring.h</a></span>
+00010:   <span class='comment'>//</span>
+         <span class='comment'>//    #3 - SerialString -- An STL-style container adapter (with iterator) </span>
+         <span class='comment'>//  to retrieve the items from a list of variable length string.</span>
+         <span class='comment'>//</span>
+         <span class='comment'>// Copyright 2002, James M. Curran   jamescurran@mvps.org</span>
+         <span class='comment'>//</span>
+         <span class='comment'>// May be used freely.</span>
+         <span class='comment'>//</span>
+         <span class='comment'>// Comments, suggestions, modifications, improvements welcome....</span>
+         <span class='comment'>// </span>
+00020:   <span class='comment'>// Some Win32 APIs, such as PdhEnumObjects, return a collection of text</span>
+         <span class='comment'>// as a series of NUL terminated string (with the complete list terminated</span>
+         <span class='comment'>// by a second NUL.  For example:</span>
+         <span class='comment'>//  &quot;hello world\0greetings earthling\0\0&quot;</span>
+         <span class='comment'>//</span>
+         <span class='comment'>//  These classes are designed for easily handling of such collections.</span>
+         
+         <span class='preprosessor'>#if !defined(SERIALSTRING_H_INCLUDED)</span>
+         <span class='preprosessor'>#define SERIALSTRING_H_INCLUDED</span>
+         
+00030:   <span class='preprosessor'>#include &lt;string.h&gt;</span>
+         <span class='preprosessor'>#include &lt;string&gt;</span>
+         <span class='preprosessor'>#include &lt;memory&gt;</span>
+         <span class='preprosessor'>#include &lt;iterator&gt;</span>
+         
+         <span class='comment'>// Now, before we can define the iterator, we must define the container </span>
+         <span class='comment'>// that we will be iterator through.</span>
+         <span class='comment'>// It was pointed out to me (by Craig Powers) that instead of using MFC's</span>
+         <span class='comment'>// TCHARS, it would be better (and more Standard) to use a template.</span>
+         <span class='keyword'>template</span>&lt;typename CHAR&gt;
+00040:   <span class='keyword'>class</span> SerialString
+         {
+         <span class='comment'>// Note they only care about reading items out of this container, so</span>
+         <span class='comment'>//all we're going to need it a pointer to the first item.</span>
+         <span class='comment'>// -- revising this to allow writing such containers is left as an </span>
+         <span class='comment'>// exercise for the student.</span>
+             <span class='keyword'>const</span> CHAR*    pBegin;
+              <span class='keyword'>bool</span>        self_delete;
+         
+         <span class='keyword'>public</span>:
+00050:   <span class='comment'>// I had to revise the ctor a bit here. </span>
+         <span class='comment'>// Originally, I had a ctor which took an auto_ptr.  The problem is that </span>
+         <span class='comment'>// auto_ptr can't be used with an array. (I'd forgotten about that).</span>
+         <span class='comment'>// But I still want to be able to use this with a dynamically allocated</span>
+         <span class='comment'>// character buffer -- and without worrying about calling delete myself.</span>
+         <span class='comment'>// So, I replace the auto_ptr ctor, with one -- declared explicit --- which</span>
+         <span class='comment'>// takes an integer, allocates a buffer that size, and later deletes it.</span>
+         <span class='comment'>// The self_delete boolean differentiates between internally and </span>
+         <span class='comment'>// externally allocated buffers.</span>
+             SerialString( <span class='keyword'>const</span> CHAR* p) : pBegin(p), self_delete(<span class='keyword'>false</span>)  {}
+00060:       explicit SerialString(<span class='keyword'>int</span> n) : pBegin(<span class='keyword'>new</span> CHAR[n] ), self_delete(<span class='keyword'>true</span>) {}
+         
+         <span class='comment'>// Since this is useless unless filled, and it, by it's current design, </span>
+         <span class='comment'>// must be filled externally, but the buffer needing to be filled may be</span>
+         <span class='comment'>// created internally, we gonna need a way to access that internal </span>
+         <span class='comment'>// buffer.  This is not the slickest way of dealing with the problem </span>
+         <span class='comment'>// but it'll work for now.  Unfortunately, this is (nearly) the only</span>
+         <span class='comment'>// spot where we'd need non-const access.  (&quot;Only&quot; is a bit on a misnomer</span>
+         <span class='comment'>// as this function drives a truck through const-correctness)</span>
+             CHAR*    data()            { <span class='keyword'>return</span> <span class='keyword'>const_cast</span>&lt;CHAR*&gt;(pBegin);    }
+00070:       
+         <span class='comment'>// On the dtor, we delete the buffer only if we allocated it.</span>
+         <span class='comment'>// VC6 insisted on a non-const buffer here, although I'm not sure</span>
+         <span class='comment'>// if that is per the Standard.</span>
+             ~SerialString() { <span class='keyword'>if</span> (self_delete)  <span class='keyword'>delete</span>[] data();  }
+         
+         <span class='comment'>// Now, before we can continue defining the container (we're pretty</span>
+         <span class='comment'>// much done with it anyway), we have to start on the iterator </span>
+         <span class='comment'>// (this is where all the flashy parts are anyway)</span>
+         
+00080:   <span class='comment'>// Our goal here is to make the SerialString look as if it were an</span>
+         <span class='comment'>// array of char*s, so when derefenced, an iterator should return a </span>
+         <span class='comment'>// char* pointing to the start of a string. After incrementing, it should</span>
+         <span class='comment'>// return a char* pointing to the start of the next string.</span>
+         
+             <span class='keyword'>class</span> iterator : <span class='keyword'>public</span> std::iterator&lt;std::forward_iterator_tag, <span class='keyword'>const</span> CHAR*&gt;
+             {
+         <span class='comment'>// Like the container, we'll only need a simple char* for our data member.</span>
+                  <span class='keyword'>const</span> CHAR*    ptr;
+             <span class='keyword'>public</span>:
+00090:           iterator( <span class='keyword'>const</span> CHAR* p) : ptr(p) {}
+         
+         <span class='comment'>// First, let's look at derefenceing -- nothing fancy here. </span>
+         <span class='comment'>// I've included a member function function version in addition to </span>
+         <span class='comment'>// the standard oper*</span>
+                 <span class='keyword'>const</span>  CHAR* <span class='keyword'>operator</span>*() <span class='keyword'>const</span> 
+                         { <span class='keyword'>return</span> ptr; }
+                 <span class='keyword'>const</span> CHAR* Ptr() <span class='keyword'>const</span> 
+                         {<span class='keyword'>return</span> ptr; }
+         
+00100:   <span class='comment'>// When increamenting, you want to move the internal pointer to the</span>
+         <span class='comment'>// start of the next string, which means we want to move it by the</span>
+         <span class='comment'>// number of characters in the current string. </span>
+         <span class='comment'>// NOTE: std::char_traits&lt;CHAR&gt;::length is the ISO Standard C++</span>
+         <span class='comment'>// way of saying either strlen() or wcslen() depending on the type</span>
+         <span class='comment'>// of CHAR  (Thanks to Igor Tandetnik for that).</span>
+                 iterator <span class='keyword'>operator</span>++()   
+                 { ptr +=std::char_traits&lt;CHAR&gt;::length(ptr) + <span class='number'>1</span>; <span class='keyword'>return</span> *<span class='keyword'>this</span>; }
+         
+                 iterator <span class='keyword'>operator</span>++(<span class='keyword'>int</span>) 
+00110:           { iterator t(ptr); ptr += std::char_traits&lt;CHAR&gt;::length(ptr) + <span class='number'>1</span>; <span class='keyword'>return</span> t; }
+         
+         <span class='comment'>// The next tricky item is the defining Equality between two </span>
+         <span class='comment'>//    SerialString::iterators.  Naturally, they are equal if their internal</span>
+         <span class='comment'>// pointers are equal, but as we'll see in a moments, we're defining</span>
+         <span class='comment'>// a generic &quot;end&quot; iterator as having a NULL internal pointer, so we'll</span>
+         <span class='comment'>// need to return True, if one iterator is an End and the other really</span>
+         <span class='comment'>// is at the end.</span>
+                 <span class='keyword'>static</span> <span class='keyword'>bool</span> Equal(<span class='keyword'>const</span> iterator&amp; lhs,  <span class='keyword'>const</span> iterator&amp; rhs)
+                         { 
+00120:                       <span class='keyword'>return</span>    lhs.ptr==rhs.ptr  || 
+                                         (lhs.ptr==<span class='number'>0</span> &amp;&amp; *rhs.ptr==CHAR(<span class='literal'>'\0'</span>) ) || 
+                                         (rhs.ptr==<span class='number'>0</span> &amp;&amp; *lhs.ptr == CHAR(<span class='literal'>'\0'</span>) ); 
+                         }
+             };
+         
+         <span class='comment'>// OK,  we're done defining the iterator class, </span>
+         <span class='comment'>// now back to the container class</span>
+         
+         <span class='comment'>// Here, we define a begin() &amp; end() just like the standard STL</span>
+00130:   <span class='comment'>// containers.   begin() just creates an iterator at of it's internal</span>
+         <span class='comment'>// pointer, while end() creates a NULL iterator.  Why NULL and not the</span>
+         <span class='comment'>// real end of the container?  Because we don't know where it is, and </span>
+         <span class='comment'>// finding it would be a lot of work (O(n)).  Basically, we'd have to </span>
+         <span class='comment'>//    scan through the whole text block (with nexted loops, due to the</span>
+         <span class='comment'>// internal NULs), looking for the repeated 00s.  Then, after we found </span>
+         <span class='comment'>// it, more than likely, the user's code would scan through the text</span>
+         <span class='comment'>// again, doing the real work.  So, I've basically just move the act of </span>
+         <span class='comment'>// looking for the double 00s to the users loop.</span>
+         <span class='comment'>//</span>
+00140:       iterator begin() <span class='keyword'>const</span> { <span class='keyword'>return</span> iterator(pBegin); }
+             iterator end()    <span class='keyword'>const</span> { <span class='keyword'>return</span> iterator(<span class='number'>0</span>);   }
+         };
+         
+         <span class='comment'>// OK, almost done --- now two quickie global inline </span>
+         <span class='comment'>// functions for == and !=</span>
+         <span class='keyword'>template</span>&lt;typename CHAR&gt;
+         <span class='keyword'>inline</span> <span class='keyword'>bool</span> <span class='keyword'>operator</span>==(<span class='keyword'>const</span> SerialString&lt;CHAR&gt;::iterator&amp; lhs,  
+                                            <span class='keyword'>const</span> SerialString&lt;CHAR&gt;::iterator&amp; rhs)
+         {    
+00150:       <span class='keyword'>return</span>  SerialString&lt;CHAR&gt;::iterator::Equal(lhs, rhs);
+         }
+         
+         <span class='keyword'>template</span>&lt;typename CHAR&gt;
+         <span class='keyword'>inline</span> <span class='keyword'>bool</span> <span class='keyword'>operator</span>!=(<span class='keyword'>const</span> SerialString&lt;CHAR&gt;::iterator&amp; lhs,  
+                                          <span class='keyword'>const</span> SerialString&lt;CHAR&gt;::iterator&amp; rhs)
+         {
+             <span class='keyword'>return</span> ! SerialString&lt;CHAR&gt;::iterator::Equal(lhs,rhs); 
+         }
+         
+00160:   <span class='comment'>// And finally, we'll tack on a output formatter, that makes printing an </span>
+         <span class='comment'>// iterator equivalent to printing what it points to.</span>
+         <span class='preprosessor'>#include &lt;ostream&gt;</span>
+         <span class='keyword'>template</span>&lt;typename CHAR&gt;
+         <span class='keyword'>inline</span> std::ostream&amp; <span class='keyword'>operator</span>&lt;&lt;(std::ostream&amp; os, 
+                                                         SerialString&lt;CHAR&gt;::iterator it)
+         {    
+             os &lt;&lt; it.Ptr();   
+             <span class='keyword'>return</span> os;
+         }
+00170:   
+         <span class='preprosessor'>#endif <span class='comment'>// defined(SERIALSTRING_H_INCLUDED)</span></span>
+         </pre>
+</span>
+		</form>
+        <p><span style="z-index: 101" id="lblSource">Formatting by <a href="http://sourcepost.sytes.net/">http://sourcepost.sytes.net/</a></span></p>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1066116-2";
+urchinTracker();
+</script>
+	</body>
+</HTML>

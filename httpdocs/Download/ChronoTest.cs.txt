@@ -1,0 +1,101 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+namespace ChronoTest
+{
+class Program
+{
+	static void Main(string[] args)
+	{
+		Random rnd = new Random();
+		DateTime?[] random = new DateTime?[500000];
+		for (int i = 0; i < random.Length; ++i)
+			random[i] = DateTime.Now.AddSeconds(rnd.Next(1000000) - 500000);
+		DateTime?[] ordered = random.Clone() as DateTime?[];
+		Array.Sort(ordered);
+		DateTime?[] reversed = ordered.Clone() as DateTime?[];
+		Array.Reverse(reversed);
+
+		Console.WriteLine("JIT function & cache");
+		Console.WriteLine(ordered.AreChronological_Imp());
+		Console.WriteLine(ordered.AreChronological_Func1());
+		Console.WriteLine(ordered.AreChronological_Func2());
+		Console.WriteLine(ordered.AreChronological_Seq());
+
+		const int reps = 10;
+		Console.WriteLine("\nOrdered:");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Imp(); }, ordered, "Imperative ");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Func1(); }, ordered,"Bart's Functional");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Func2(); }, ordered, "My Functional");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Seq(); }, ordered, "SequentialEquals");
+
+		Console.WriteLine("\nReversed:");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Imp(); }, reversed, "Imperative ");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Func1(); }, reversed, "Bart's Functional");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Func2(); }, reversed, "My Functional");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Seq(); }, reversed, "SequentialEquals");
+
+		Console.WriteLine("\nRandom:");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Imp(); }, random, "Imperative ");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Func1(); }, random, "Bart's Functional");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Func2(); }, random, "My Functional");
+		Benchmark<IEnumerable<DateTime?>>(reps, s => { s.AreChronological_Seq(); }, random, "SequentialEquals");
+
+	}
+	public static TimeSpan Benchmark<T>(int repitions, Action<T> action, T data, string msg)
+	{
+		var sw = new System.Diagnostics.Stopwatch();
+		sw.Start();
+		for (int i = 0; i < repitions; ++i)
+			action(data);
+		sw.Stop();
+
+		Console.WriteLine("{1} : {0}", msg, sw.Elapsed);
+		return sw.Elapsed;
+	}
+}
+
+public static class DateTimeExtensions
+{
+	public static bool AreChronological_Imp(this IEnumerable<DateTime?> dateTimes)
+	{
+		var prev = (DateTime?)DateTime.MinValue;
+
+		foreach (var dateTime in dateTimes)
+		{
+			if (dateTime != null)
+			{
+				if (prev > dateTime)
+				{
+					return false;
+				}
+				prev = dateTime;
+			}
+		}
+		return true;
+	}
+
+public static bool AreChronological_Func1(this IEnumerable<DateTime?> dateTimes)   
+{   
+	return dateTimes.Where(d => d != null)   
+		.Aggregate(new { c = (DateTime?)DateTime.MinValue, b = true },   
+		(a, d) => new { c = d, b = a.b && a.c <= d }).b;
+}
+
+public static bool AreChronological_Func2(this IEnumerable<DateTime?> dateTimes)
+{
+	var prev = DateTime.MinValue;
+	return dateTimes.Where(d => d != null)
+		.All(d => { var b = prev <= d.Value; prev = d.Value; return b; });
+}
+
+
+	public static bool AreChronological_Seq(this IEnumerable<DateTime?> dateTimes)
+	{
+		return dateTimes.SequenceEqual(dateTimes.OrderBy(d => d));
+	}
+
+}
+}

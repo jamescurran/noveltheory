@@ -1,0 +1,51 @@
+*Event:afterBack
+*Desc: This event is triggered every time the Back button is clicked, after the new
+panel is rendered.  It's use is depreciated in favor of the Show event.
+*Desc-Code
+$('.ui-wizard').bind('wizardafterback', function(event, ui) {
+				// no members in ui
+                });
+*Example1:Supply a callback function to handle the <code>afterBack</code> event as an init option.
+$('.selector').wizard({
+                   afterBack: function(event, ui) { ... }
+                });
+                
+*Example2:Bind to the change event by type: <code>wizardafterback</code>.
+$('.selector').bind('wizardafterback', function(event, ui) {
+                  ...
+                });
+                
+*Event:afterNext
+*Desc: This event is triggered every time the Next button is clicked, after the new
+panel is rendered.  It's use is depreciated in favor of the Show event.
+*Desc-Code
+$('.ui-wizard').bind('wizardafternext', function(event, ui) {
+				// no members in ui
+                });
+*Example1:Supply a callback function to handle the <code>afterNext</code> event as an init option.
+$('.selector').wizard({
+                   afterNext: function(event, ui) { ... }
+                });
+*Example2:Bind to the change event by type: <code>wizardafternext</code>.
+$('.selector').bind('wizardafternext', function(event, ui) {
+                  ...
+                });
+                
+*Event:Show
+*Desc: This event is triggered every time a new panel is displayed, just after it is rendered.
+*Desc-Code
+$('.ui-wizard').bind('wizardshow', function(event, ui) {
+ *                 ui.step // jQuery object,  the element being displayed.
+ *                 ui.stepInx  // int,  0-based index of the DIV.
+ *                 ui.backwards// boolean - true if reached by clicking "back", false otherwise.
+                });
+*Example1:Supply a callback function to handle the <code>afterNext</code> event as an init option.
+$('.selector').wizard({
+                   afterNext: function(event, ui) { ... }
+                });
+*Example2:Bind to the change event by type: <code>wizardafternext</code>.
+$('.selector').bind('wizardafternext', function(event, ui) {
+                  ...
+                });
+
+

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>jQuery UI Wizard - Using the History plugin</title>
+	<link type="text/css" href="ui.all.css" rel="stylesheet" />
+	<script type="text/javascript" src="jquery.js"></script>
+	<script type="text/javascript" src="ui.core.js"></script>
+	<script type="text/javascript" src="ui.wizard.js"></script>
+	<link type="text/css" href="demos.css" rel="stylesheet" />
+	
+	<script type="text/javascript">
+	    jQuery(function($)
+	    {
+	        $("#theForm").wizard({
+	            historyEnabled: true,
+	            formPluginEnabled: false,
+	            validationEnabled: false,
+	            autoNextDisabled: false,
+	            formOptions: {}
+	        });
+	    });
+	</script>
+</head>
+<body>
+
+<div class="demo">
+
+<div id="wizard">
+           <form id="theForm" method="post" action="example1.htm">
+               <div class="step">
+                 <h3>step 1 - falls through to step 2 on next</h3>
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+               </div>
+               <div class="step">
+                 <h3>step 2 -</h3>
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+               </div>
+               <div id="step3" class="step">
+                 <h3>step 3 - another step</h3>
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+               </div>
+               <div id="step4" class="step">
+                 <h3>step 4</h3>
+                 <input type="text" value="" /><br />
+                 <input type="text" name="email" value=""  /><br />
+               </div>
+               <div id="step5" class="step">
+                 <h3>step 5 - last step</h3>
+                 <input type="text" value="" /><br />
+                 <input type="text" value="" /><br />
+                 <button type="button" id="goto3" >Go to step 3</button>
+                 <button type="button" id="goto4" >Go to step 4</button>
+               </div>
+               <button  type="button" value="Reset" class="wizard_back">Reset</button>
+               <button value="Submit" class="wizard_next" >next</button>
+             </form>
+</div>
+</div><!-- End demo -->
+
+<div class="demo-description">
+<p>
+Click HEADERS to expand/collapse content that is broken into logical sections, much like tabs.
+Optionally, toggle sections open/closed on mouseover.
+</p>
+<p>
+The underlying HTML markup is a series of headers (H3 tags) and content divs so the content is
+usable without JavaScript.
+</p>
+</div><!-- End demo-description -->
+
+</body>
+</html>

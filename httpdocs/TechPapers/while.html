@@ -1,0 +1,123 @@
+<h1>Fun With <code>do {} while(FALSE);</code></h1>
+
+<p><em>[Note: This was originally written for &quot;FYI&quot;, the internal
+newsletter for the worldwide software engineering departments of Dendrite International]</em></p>
+
+<p>Due to the overwhelming demand (i.e., Rob asked me), it has come time
+for me to share the cute <b>do {} while(FALSE)</b> trick I mentioned in a past issue.
+Consider how you would attempt to write a macro that called two functions. For example,
+you might try something like this:</p>
+
+<pre>#define SetSize(x,h,w)	SetHeight(x,h);\
+			SetWidth(x,w) 
+</pre>
+	
+<p>However, if you tried using that in an <b>if() </b>statement, such as:<code>if (x !=0)
+	SetSize(x,h,w);</code></p>
+
+<p>it would expand to:</p>
+
+<pre>if (x !=0)
+	SetHeight(x,h);
+
+SetWidth(x,w);</pre>
+
+<p>with the second half outside the <b>if() </b>statement &mdash; not at all
+what you'd want. OK, strike one -- Next pitch, we try wrapping the two lines in the <b>#define</b>
+in curly braces:</p>
+
+<pre>#define SetSize(x,h,w)	{	SetHeight(x,h);\
+				SetWidth(x,w); }</pre>
+
+<p>Now, this time when we expand the <b>if() </b>it becomes:</p>
+
+<pre>if (x !=0)
+{
+	SetHeight(x,h);
+	SetWidth(x,w);
+}
+;</pre>
+
+<p>Now everythings cool, right? But--what about that semi-colon at the end?
+It doesn't belong there, now does it? But, since it evaluates to just a null statement, it
+won't hurt anything-- Right? Think so? Well, consider the following:</p>
+
+<pre>if (h !=0)
+	SetSize(x,h,w);
+else
+	SetSize(x,h1, w1);</pre>
+
+<p>Now when we expand that, it becomes :</p>
+
+<pre>if (h !=0)
+{
+	SetHeight(x,h);
+	SetWidth(x,w);
+}
+;
+else
+{
+	SetHeight(x,h1);
+	SetWidth(x,w1);
+}
+;</pre>
+
+<p>and we have the pesky semi-colon/null statement in the middle -- which
+will cause compiler errors, since the <b>else</b> doesn't immediately follow an <b>if.</b>
+Strike Two. OK, now to get around that problem, we have to remember when using the macro,
+to leave off the final semi colon:</p>
+
+<pre>if (x !=0)
+	SetSize(x,h,w)
+else
+	SetSize(x,h1,w1)
+</pre>
+
+<p>But, this is easily forgotten, and <i>very</i> confusing for others who
+will have to eventually maintain your code, or even use that macro in their own code. Even
+if the restriction were well documented, it still requires the user of the function to
+know far too much about the implementation of the function. The function should be a black
+box &mdash; Other programmers have their own problems to worry about, and shouldn't have to
+think about your problems as well.</p>
+
+<p>Which brings us to <b>do {} while (FALSE):</b>. Now, if we were to
+defined the original macro as:</p>
+
+<pre>#define SetSize(x,h,w)	do { \
+			SetHeight(x,h);\
+			SetWidth(x,w); \
+			} while (FALSE)</pre>
+
+<p>our <b>if()...else </b>will now expand to:</p>
+
+<pre>if (x !=0)
+	do {
+		SetHeight(x,h);
+		SetWidth(x,w);
+	   } while(FALSE);
+else
+	do { ....</pre>
+
+<p>which is a completely proper syntax. Now, consider what it's saying: <b>Do</b>
+these statements once, then test to see if we should do them again. The test is FALSE, so
+we stop there. Of course, the optimizer will detect the constant in the comparison, and
+remove the test, so we're left just the two calls we wanted in the first place. So, the
+fact that our function SetSize() is in reality a macro is completely hidden from those
+future programmers who will be using it, since it performs exactly like a function.</p>
+
+<p>Oh, by the way, if we were using C++, we could have just written the
+original macro as:</p>
+
+<pre>inline void SetSize(int x,int h,int w)
+{
+	SetHeight(x,h);
+	SetWidth(x,w); 
+}</pre>
+
+<p>and have been done with it. This would have accomplished the same
+effect, of making the two calls without the additional overhead of the extra function
+call, plus added type checking and avoided the side effects possibly caused by using
+&quot;x&quot; twice......</p>
+
+<p>Copyright &copy; 1994, James M. Curran </p>
+

@@ -1,0 +1,399 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 6.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>Iterator of the Week</title>
+<style>
+<!--
+ /* Font Definitions */
+@font-face
+	{font-family:Verdana;
+	panose-1:2 11 6 4 3 5 4 4 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:536871559 0 0 0 415 0;}
+ /* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+a:link, span.MsoHyperlink
+	{color:blue;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:purple;
+	text-decoration:underline;
+	text-underline:single;}
+p.Code, li.Code, div.Code
+	{mso-style-name:Code;
+	margin:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	tab-stops:.5in 1.0in 1.5in 2.0in 2.5in 3.0in 3.5in 4.0in 4.5in;
+	font-size:9.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Courier New";
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	font-weight:bold;
+	mso-bidi-font-weight:normal;}
+p.Commentary, li.Commentary, div.Commentary
+	{mso-style-name:Commentary;
+	mso-style-next:Code;
+	margin-top:6.0pt;
+	margin-right:0in;
+	margin-bottom:6.0pt;
+	margin-left:.5in;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:Verdana;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";}
+@page Section1
+	{size:8.5in 11.0in;
+	margin:1.0in .25in 1.0in .25in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-paper-source:0;}
+div.Section1
+	{page:Section1;}
+-->
+</style>
+</head>
+
+<body>
+
+<p class=MsoNormal>Iterator of the Week</p>
+
+<p class=MsoNormal>=====================<o:p></o:p></p>
+
+<p class=MsoNormal><u2:p></u2:p>This is on going series of articles showcasing
+different uses for STL style iterators in C++. All source code presented here
+is copyright 1998-2002 James M. Curran, but may be used freely.<span
+style="mso-spacerun: yes">  </span>All comment and suggestion are welcome.</p>
+
+<p class=MsoNormal>Discussion for this can be found on <a href="news://news.microsoft.com/microsoft.public.vc.stl">news://news.microsoft.com/microsoft.public.vc.stl</a></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>=================================================</p>
+
+<p class=MsoNormal>#2 - A POSITION Iterator template</p>
+
+<p class=MsoNormal>=================================================</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class="Code">// POSITIONiterator -- An STL-style iterator templated to handle<br>
+//&nbsp; any MFC container that uses a POSITION object.<br>
+//<br>
+// Copyright 2002, James M. Curran&nbsp;&nbsp; <a href="mailto:jamescurran@mvps.org">jamescurran@mvps.org</a><br>
+//<br>
+// May be used freely.<br>
+//<br>
+// Comments, suggestions, modifications, improvements welcome....<br>
+//
+</p>
+
+<p class="Commentary"><br>
+Also, while this was independently created, it trots over similar ground as earlier works by</p>
+<ul>
+  <li>
+    <p class="Commentary">David Lorde (<a href="http://www.codeguru.com/cpp_mfc/MFCIterator.shtml">http://www.codeguru.com/cpp_mfc/MFCIterator.shtml</a>),
+and</li>
+  <li>
+    <p class="Commentary">Kevin Kostrzewa (C/C++ User Journal Sep 1999:&quot;STL-Style Iterators for<br>
+MFC&quot;)</li>
+</ul>
+<p class="Commentary">so you may want to compare this with those.<br>
+<br>
+<br>
+<br>
+This is largely based on last week's (OK, it was actually more like two+ weeks
+ago) iterator, ViewIter.&nbsp; I'm just going to comment on the bits that are different, so you may want to review that one. (It's
+also available here on the newsgroup)<br>
+<br>
+One of the things you'll note about ViewIter if you were to try to templatize it, is that it calls two functions that are specific to the
+task of getting a CView* out of a CDocument*, namely<br>
+GetFirstViewPosition() and GetNextView().&nbsp; Every POSITION-based MFC collection has two similar,
+but nevertheless unique, functions.&nbsp; To turn ViewIter into a template,
+we need a way of getting these function names into the template.&nbsp;<br>
+<br>
+The first thought you might have is to try to pass pointers to these functions in as template parameters (it was the first thought I had).&nbsp;
+Even had the result worked (which it didn't), it would have been too messy to be practical.</p>
+<p class="Commentary">A better method is to create a class for each collection, which gives
+these functions common names.&nbsp; Ideally, that would follow the pattern:</p>
+<p class="Commentary">template&lt;typename out, typename in&gt;<br>
+class Helper<br>
+{<br>
+&nbsp;static POSITION first(const in* app)<br>
+&nbsp;{ .... }<br>
+<br>
+&nbsp; static out next(const in* app, POSITION&amp; pos)<br>
+&nbsp;{ .... }<br>
+};</p>
+<p class="Commentary"><br>
+Of course, as we'll have to define each such class manually, there's not much use in that template, but it helps to visualize the interface.
+The implementations of each of these functions is just a single functions call.<br>
+For example:</p>
+<p class="Code">
+#include &lt;iterator&gt;<br>
+#include &lt;utility&gt;<br>
+#include &lt;afxwin.h&gt;<br>
+#include &lt;afxtempl.h&gt;<br>
+<br>
+struct ViewHelper<br>
+{<br>
+&nbsp;static POSITION first(const CDocument* app)<br>
+&nbsp;{ return app-&gt;GetFirstViewPosition(); }<br>
+<br>
+&nbsp;static CView* next(const CDocument* app, POSITION&amp; pos)<br>
+&nbsp;{ return app-&gt;GetNextView(pos); }<br>
+<br>
+};<br>
+</p>
+<p class="Commentary">Here is the actual template.&nbsp; It's basically the ViewIter from last time
+converted into a template, with some additions/correction provided by Igor Tandetnik and Werner Salomon.<br>
+</p>
+<p class="Code">
+template &lt;typename out, typename in, typename helper&gt;<br>
+class POSITIONiterator : public std::iterator&lt;std::forward_iterator_tag,<br>
+out&gt;<br>
+{</p>
+<p class="Commentary">Here's I'm sticking with it being a forward_iterator. ViewIter was also
+declared as a forward_iterator, although it was really closer to being the less flexible input_iterator.&nbsp; I decided to scale it up to be a real
+forward_iterator, but I not really sure if those changes are safe.&nbsp; We<br>
+may have to revisit this point again.</p>
+<p class="Code">
+private:<br>
+&nbsp;const in* m_src;<br>
+&nbsp;POSITION m_pos;<br>
+&nbsp;POSITION m_lastpos;<br>
+&nbsp;out&nbsp;&nbsp; m_item;<br>
+</p>
+<p class="Commentary">First thing you should note is that I've added a new data member.&nbsp; Yep,
+there was a bug in ViewIter. The POSITION goes to NULL when it *reaches* the final item.&nbsp; We need it to be NULL when it *passes* the final item.
+Hence, lastpos which holds the previous m_pos value. When it goes to
+null,&nbsp; we're done.<br>
+</p>
+<p class="Commentary">A more subtle point to note, is the types of the source and item members.
+m_src is held as a pointer to the container, and m_item is the actual item that it contains.&nbsp; This is a slight change to the interface of ViewIter
+where the container (a CDocuement) was passed to the ctor as a pointer (because you were more likely to have a CDocument* than a CDocument
+obj).&nbsp; However, for CLists and CMaps, you're more likely to have an object.
+Further, the fact that the objects contained in a CDocument were pointers to CView object is incidental.&nbsp; CLists and CMaps can hold object as well
+as pointers, so we'll have to adapt.<br>
+</p>
+<p class="Code">
+public:<br>
+&nbsp;POSITIONiterator(const in&amp; src)<br>
+&nbsp; : m_src(&amp;src),<br>
+&nbsp;&nbsp;&nbsp; m_pos(helper::first(&amp;src)),<br>
+&nbsp;&nbsp;&nbsp; m_lastpos(NULL),<br>
+&nbsp;&nbsp;&nbsp; m_item(0)<br>
+&nbsp;{<br>
+&nbsp; if (m_pos)<br>
+&nbsp;&nbsp; operator++();<br>
+&nbsp;}<br>
+</p>
+<p class="Commentary">Things to note here:</p>
+<ul>
+  <li>
+    <p class="Commentary">We pass the src container in by const reference, but store it as a<br>
+pointer.</li>
+  <li>
+    <p class="Commentary">We call the static first() function from our helper class to initialize
+    the m_pos member,</li>
+  <li>
+    <p class="Commentary">We initialize the m_item to 0.&nbsp; I'm a bit torn about this. Half of me
+says we should explicitly initialize each member, and Half says, since we
+don't know exact what type it is, we should let it just default initialize.</li>
+  <li>
+    <p class="Commentary">Finally, we only move to the first item, if m_pos is not NULL (ie, there
+    is a first item). (Thanks, Igor)<br>
+  </li>
+</ul>
+<p class="Code">
+&nbsp;POSITIONiterator(): m_src(NULL), m_pos(NULL), m_lastpos(NULL), m_item(0)<br>
+&nbsp;{ }<br>
+</p>
+<p class="Code">
+&nbsp;bool operator==(const POSITIONiterator&amp; rhs) const<br>
+&nbsp;{ return m_lastpos == rhs.m_lastpos; }<br>
+</p>
+<p class="Commentary">As I mentioned before, we hadn't reached the end until the lastpos is
+NULL.</p>
+<p class="Code">
+<br>
+&nbsp;bool operator!=(const POSITIONiterator&amp; rhs) const<br>
+&nbsp;{ return !operator==(rhs); }<br>
+</p>
+<p class="Code">
+&nbsp;out operator*()<br>
+&nbsp;{ return m_item;&nbsp; }<br>
+<br>
+&nbsp;out* operator-&gt;()<br>
+&nbsp;{ return &amp;m_item;&nbsp; }<br>
+<br>
+&nbsp;POSITIONiterator&amp; operator++()<br>
+&nbsp;{<br>
+&nbsp; m_lastpos = m_pos;<br>
+&nbsp; if (m_pos)<br>
+&nbsp;&nbsp; m_item = helper::next(m_src, m_pos);<br>
+<br>
+&nbsp; return *this;<br>
+&nbsp;}<br>
+</p>
+<p class="Commentary">This is a bit more complicated than before, because now we realize we
+have to step passed that last item.&nbsp;&nbsp; But here, as in the ctor, calling
+the correct next() function via the helper class is simple.<br>
+</p>
+<p class="Code">
+&nbsp;POSITIONiterator operator++( int )&nbsp; // postfix ++<br>
+&nbsp;{<br>
+&nbsp; POSITIONiterator old( *this );<br>
+&nbsp; operator++();<br>
+&nbsp; return( old );<br>
+&nbsp;}<br>
+};<br>
+</p>
+<p class="Commentary">OK, that's it.&nbsp; To create the ViewIter class we had last week (with the
+bugs fixed), all we need is the helper class we defined above as this typedef:</p>
+<p class="Code">&nbsp;</p>
+<p class="Code">
+typedef POSITIONiterator&lt;CView*, CDocument, ViewHelper&gt;<br>
+&nbsp;&nbsp; ViewIter;</p>
+<p class="Commentary"><br>
+&nbsp;From there extending it to, say, get a list of CDocuments* from a CDocTemplate; or a list of CDocTemplates* from a CWinApp, is just a
+matter of a simple helper class, and a typedef.</p>
+<p class="Code">
+<br>
+struct DocHelper<br>
+{<br>
+&nbsp;static POSITION first(const CDocTemplate* app)<br>
+&nbsp;{ return app-&gt;GetFirstDocPosition(); }<br>
+<br>
+&nbsp;static CDocument* next(const CDocTemplate* app, POSITION&amp; pos)<br>
+&nbsp;{ return app-&gt;GetNextDoc(pos); }<br>
+};<br>
+<br>
+typedef POSITIONiterator&lt;CDocument*, CDocTemplate, DocHelper&gt;<br>
+&nbsp;&nbsp; DocIter;<br>
+</p>
+<p class="Code">
+//<br>
+//<br>
+//</p>
+<p class="Code"><br>
+struct DocTemplateHelper<br>
+{<br>
+&nbsp;static POSITION first(const CWinApp* app)<br>
+&nbsp;{ return app-&gt;GetFirstDocTemplatePosition(); }<br>
+<br>
+&nbsp;static CDocTemplate* next(const CWinApp* app, POSITION&amp; pos)<br>
+&nbsp;{ return app-&gt;GetNextDocTemplate(pos); }<br>
+};<br>
+<br>
+<br>
+typedef POSITIONiterator&lt;CDocTemplate*, CWinApp, DocTemplateHelper&gt;<br>
+&nbsp;&nbsp; DocTemplateIter;<br>
+<br>
+</p>
+<p class="Commentary">The general purpose container classes are just as easy, as with this
+set to get a list of voids* from a CPtrList<br>
+</p>
+<p class="Code">
+struct PtrListHelper<br>
+{<br>
+&nbsp;static POSITION first(const CPtrList* lst)<br>
+&nbsp;{ return lst-&gt;GetHeadPosition(); }<br>
+<br>
+&nbsp;static void* next(const CPtrList* lst, POSITION&amp; pos)<br>
+&nbsp;{ return lst-&gt;GetNext(pos);&nbsp; }<br>
+};<br>
+<br>
+typedef POSITIONiterator&lt;void*, CPtrList, PtrListHelper&gt;<br>
+&nbsp; PtrListIter;<br>
+<br>
+</p>
+<p class="Commentary">Similarly, the templated MFC containers can be done; we'll just need a
+templated helper function.<br>
+</p>
+<p class="Code">
+template &lt;typename TYPE, typename TYPE_ARG = TYPE&gt;<br>
+struct ListHelper<br>
+{<br>
+&nbsp;static POSITION first(const CList&lt;TYPE, TYPE_ARG&gt;* app)<br>
+&nbsp;{ return app-&gt;GetHeadPosition(); }<br>
+<br>
+&nbsp;static TYPE next(const CList&lt;TYPE, TYPE_ARG&gt;* app, POSITION&amp;
+pos)<br>
+&nbsp;{ return app-&gt;GetNext(pos); }<br>
+<br>
+};<br>
+</p>
+<p class="Commentary">Unfortunately, we cannot create a templated typedef (yet...), so we must
+write a typedef for each container instantiation we will be using.<br>
+</p>
+<p class="Code">
+typedef POSITIONiterator&lt;int, CList&lt;int, int&gt;, ListHelper&lt;int&gt;
+&gt;<br>
+&nbsp; LintIter;<br>
+</p>
+<p class="Commentary">Should a future C++ Standard allow templated typedef, here's the
+definition we'd need..<br>
+<br>
+template &lt;typename out, typename out_arg = out&gt;<br>
+&nbsp;typedef POSITIONiterator&lt;out, CList&lt;out, out_arg&gt;, ListHelper&lt;out,
+out_arg&gt; &gt;<br>
+&nbsp;&nbsp;&nbsp; ListIter;<br>
+<br>
+&nbsp;Suggestion for Reader Involvement (!!)<br>
+&nbsp;Post the helper class needed for other POSITION-based MFC collections.<br>
+</p>
+
+<div class=Section1>
+
+<hr>
+
+<p class=MsoNormal><span style='mso-tab-count:1'>            </span>You can
+download the full source code from here.<span style="mso-spacerun: yes">  
+</span><a href="PositionIter.h">PositionIter.h (3KB)</a></p>
+
+<hr>
+
+<p class=MsoNormal>James M. Curran is a Senior Software Engineer for Aurora
+Software, Inc. in New York City.<span style="mso-spacerun: yes">  </span>He can be
+reached at JamesCurran@mvps.org</p>
+
+<p class=MsoNormal>=================================================</p>
+
+<p class=MsoNormal>NOTE: This is part of a work-in-progress.<span
+style="mso-spacerun: yes">  </span>It may eventually lead to a print article, a
+series of print articles, and/or a book. Or, it may not.<span
+style="mso-spacerun: yes">  </span>By participating in the public discussion of
+these articles, you consent to allowing you contribution to be used in any
+subsequent work derived from this without compensation.<span
+style="mso-spacerun: yes">  </span>I will make a good-faith effort to acknowledge
+those that have contributed.</p>
+
+</div>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1066116-2";
+urchinTracker();
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,344 @@
+<html>
+
+<head>
+<meta HTTP-EQUIV="Content-Type" CONTENT="text/html; iso-8859-1">
+<meta name="GENERATOR" content="Microsoft FrontPage 6.0">
+<script language="VBScript">
+Option EXPLICIT
+
+Dim  M1							' Mass of target galaxy
+Dim  X1,  Y1,  Z1				' Location of target galaxy core
+Dim VX1, VY1, VZ1				' Velocity of target galaxy core
+
+Dim  X(1000), Y(1000), Z(1000)	' The locations of the individual stars in target galaxy
+Dim VX(1000),VY(1000),VZ(1000)	' The velocities of the individual stars in target galaxy
+Dim NS							' Total number of stars
+
+Dim  M2							' Mass of intruder galaxy
+Dim  X2,  Y2,  Z2				' Location of intruder galaxy
+Dim VX2, VY2, VZ2				' Velocity of the intruder galaxy
+
+Dim Time
+Dim SF2							' "Soften factor" used to prevent overflows.
+dim Paused
+
+Sub Window_OnLoad
+	'MC.EZPlaySection "http://www.microsoft.com/music/styles/DEBUSSY.STY", "http://www.microsoft.com/music/styles/MIPEDPT.PER", 80, MC.C_Break, "Dream Sleep", MC.S_Song, 1	
+	Seq("Galaxy").At 1.00,"TimeGoesOn",1
+	call PauseGalaxy
+	call ResetGalaxy
+End Sub
+Sub StartGalaxy
+	Seq("Galaxy").Play
+	MC.PlayMotif("Fauns")
+	paused = false
+	Call UpdateTime
+end Sub
+
+Sub PauseGalaxy
+	Seq("Galaxy").Stop
+	MC.PlayMotif("English Bell")
+	paused = true
+	Call UpdateTime
+end Sub
+Sub ResetGalaxy
+' Initialize target galaxy mass, position & velocity
+	NS = (Parms.iNRR.Value) * (Parms.iNRS.Value)
+	if NS > 1000 then
+		MsgBox "Total number of Stars cannot exceed 1,000"
+		exit sub
+	end if
+	M1=5
+	X1=150
+	Y1=100
+	Z1=0
+	VX1=0
+	VY1=0
+	VZ1=0
+' Scale the intruder galaxy mass, position and velocity
+' "i" prefixed variables refer to input form fields
+	M2 = Parms.iM2.Value
+	if M2 > 5 then			' "25%" may be given as either "25" or ".25"
+		M2 = M2/100
+	end if
+	M2 = M2 * M1
+	X2 = Parms.iX2.Value + X1
+	Y2 = Parms.iY2.Value + Y1
+	Z2 = Parms.iZ2.Value + Z1
+	
+' Setup initial load.  Place stars in concentric rings
+	Dim IR	
+	Dim DR
+	Dim R
+	Dim V
+	Dim TH
+	Dim K
+	Dim I
+	K = (90/3.14159)
+	DR = 20/(Parms.iNRR.Value-1)
+	I = 0
+	NS = (Parms.iNRS.Value) * (Parms.iNRS.Value)
+	for IR = 0 to Parms.iNRR.Value-1
+		R = 10 + IR * DR
+		V = SQR(M1/R)
+		TH = (V/R)*K
+		if IR = 0 then 
+			V = V *.9 
+		end if
+		Dim IT
+		Dim T
+		Dim T1
+		DIM K2
+		Dim K3
+		Dim rad
+		K2 = 360 /Parms.iNRS.Value
+		K3 = 3.14159/180
+		Rad = 57.2958
+		For IT = 0 to Parms.iNRS.Value -1
+			T = IT * K2
+			X(I) = R * Sin(T/Rad) + X1
+			Y(I) = R * Cos(T/Rad) + Y1
+			Z(I) = 0              + Z1
+			
+			T1 = (T-TH) * K3
+			VX(I) = -V * Sin(T1)
+			VY(I) =  V * Cos(T1)
+			VZ(I) = 0
+			I = I + 1
+		Next			
+	Next
+
+	VX2 = Parms.iVX2.Value
+	VY2 = Parms.iVY2.Value
+	VZ2 = Parms.iVZ2.Value
+	
+	SF2 = 2
+	TIME = 0
+	MC.PlayMotif("The Wave")
+	Call UpdateDisplay
+End Sub
+
+Sub PushParticles
+	Dim I
+	Dim R1, R2
+	Dim	TX1, TY1, TZ1
+	Dim TX2, TY2, TZ2
+	Dim AX,  AY,  AZ
+	Dim Denom
+
+	For	I = 0 to NS-1
+		TX1 = X(I)-X1
+		TY1 = Y(I)-Y1
+		TZ1 = Z(I)-Z1
+		Denom = ( (TX1*TX1) + (TY1*TY1) + (TZ1*TZ1) ) + SF2
+		Denom = SQR(Denom * Denom * Denom)		' X^1.5 == (X^3)^.5
+		R1 = M1 / Denom
+
+		TX2 = X(I)-X2
+		TY2 = Y(I)-Y2
+		TZ2 = Z(I)-Z2
+		Denom = ( (TX2*TX2) + (TY2*TY2) + (TZ2*TZ2) ) + SF2
+		Denom = SQR(Denom * Denom * Denom)		
+		R2 = M2 /Denom
+		
+		AX = R1 * TX1 + R2 * TX2
+		AY = R1 * TY1 + R2 * TY2
+		AZ = R1 * TZ1 + R2 * TZ2
+		
+		VX(I) = VX(I) + AX
+		VY(I) = VY(I) + AY
+		VZ(I) = VZ(I) + AZ
+		
+		X(I) = X(I) + VX(I)
+		Y(I) = Y(I) + VY(I)
+		Z(I) = Z(I) + VZ(I)
+	Next
+	
+	TX1 = X2 - X1
+	TY1 = Y2 - Y1
+	TZ1 = Z2 - Z1
+	Denom = ( (TX1*TX1) + (TY1*TY1) + (TZ1*TZ1) ) + SF2
+	Denom = SQR(Denom * Denom * Denom)		' X^1.5 == (X^3)^.5
+	
+	AX = TX1 / Denom
+	AY = TY1 / Denom
+	AZ = TZ1 / Denom
+	
+	VX1 = VX1 + M2 * AX
+	VY1 = VY1 + M2 * AY
+	VZ1 = VZ1 + M2 * AZ
+	
+	VX2 = VX2 - M1 * AX
+	VY2 = VY2 - M1 * AY
+	VZ2 = VZ2 - M1 * AZ
+	
+	X1 = X1 + VX1
+	Y1 = Y1 + VY1
+	Z1 = Z1 + VZ1
+	
+	X2 = X2 + VX2
+	Y2 = Y2 + VY2
+	Z2 = Z2 + VZ2
+	
+	Time = Time + 1
+End Sub
+
+Sub UpdateDisplay
+	Dim	XC,YC,ZC	' Calculate center of Mass of system
+	
+	Polar.Clear
+	Edge.Clear
+
+	XC = (M1*X1 + M2*X2) / (M1+M2)
+	YC = (M1*Y1 + M2*Y2) / (M1+M2)
+	ZC = (M1*Z1 + M2*Z2) / (M1+M2)
+
+	Dim XX1, YY1, ZZ1
+	XX1 = (X1-XC)
+	YY1 = (Y1-YC)
+	ZZ1 = (Z1-ZC) * 2
+	
+	call Edge.SetLineColor(255,255,0)
+	call Polar.SetLineColor(255,255,0)
+
+	Polar.SetFillColor 255,255,0
+	Edge.SetFillColor 255,255,0
+
+	Polar.Oval XX1, YY1, 3,3, 0
+	Edge.Oval  XX1, ZZ1, 3,3, 0
+
+	Dim XX2, YY2, ZZ2
+	XX2 = (X2-XC)
+	YY2 = (Y2-YC)
+	ZZ2 = (Z2-ZC) * 2 
+	
+	Polar.SetLineColor 0,255,255
+	Edge.SetLineColor 0,255,255
+
+	Polar.SetFillColor 0,255,255
+	Edge.SetFillColor 0,255,255
+
+	Polar.Oval XX2, YY2, 2,2, 0
+	Edge.Oval  XX2, ZZ2, 2,2, 0
+	
+	Polar.SetLineColor 255,255,255
+	Polar.SetFillColor 255,255,255
+
+	Edge.SetLineColor 255,255,255
+	Edge.SetFillColor 255,255,255
+	Dim XP, YP, ZP
+	Dim I
+
+'	call Edge.PolyLine( 11, X(0),Z(0), X(1),Z(1), X(2),Z(2), X(3),Z(3), X(4),Z(4), _
+'	 				   X(5),Z(5), X(6),Z(6), X(7),Z(7), X(8),Z(8), X(9),Z(9), X(0),Z(0), 0, 0)
+
+'	Polar.PolyLine 11, X(0),Y(0), X(1),Y(1), X(2),Y(2), X(3),Y(3), X(4),Y(4), _
+'					   X(5),Y(5), X(6),Y(6), X(7),Y(7), X(8),Y(8), X(9),Y(9), X(0),Y(0), 0
+					   
+
+	For I = 0 to NS -1
+		XP = (X(I)-XC)
+		YP = (Y(I)-YC)
+		ZP = (Z(I)-ZC) * 2
+		Polar.Oval XP,YP, 1,1, 0
+		Edge.Oval  Xp,ZP, 1,1, 0
+	Next
+
+	Call UpdateTime
+End Sub
+
+sub UpdateTime
+	if Paused then 
+		Time_Cell.innerHTML = "Time:<BR>" &Time & "<BR>PAUSED"
+	else
+		Time_Cell.innerHTML = "Time:<BR>" &Time & "<BR>Running&nbsp;&nbsp;"
+	end if
+End Sub
+
+Sub TimeGoesOn
+	Seq("Galaxy").Stop
+	Call PushParticles
+	Call UpdateDisplay
+	if not Paused then
+		Seq("Galaxy").Play
+	end if
+
+	
+End Sub	
+
+</script>
+
+<object CLASSID="clsid:D2377D41-E6FD-11cf-8DCF-00AA00C01802" ID="MC">
+</object>
+<object CLASSID="CLSID:B0A6BAE2-AAF0-11d0-A152-00A0C908DB96" ID="Seq">
+</object>
+<title>Galaxy Collisions (VBScript &amp; DHTML)</title>
+
+<meta name="Microsoft Border" content="none">
+</head>
+
+<body BGCOLOR="#000000" Text="#00FFFF"><font size="6">
+
+<p><b>Galaxy Collisions&nbsp; </b></font><b><font size="3">By James Curran, after Michael C.
+Schroeder and Neil F. Comins</font></b></p>
+<div align="center"><center>
+
+<table Border="2">
+  <tr>
+    <td>
+    <object ID="Polar" STYLE="HEIGHT:300;WIDTH:300" CLASSID2="CLSID:5FD6A143-372A-11D0-A521-0080C78FEE85" CLASSID="CLSID:369303C2-D7AC-11D0-89D5-00A0C90833E6" width="300" height="300">
+      <param name="ExtentLeft" value="-75">
+      <param name="ExtentTop" value="-75">
+      <param name="ExtentHeight" value="150">
+      <param name="ExtentWidth" value="150">
+      <param name="Line0001" value="SetLineStyle(1)">
+      <param name="Line0002" value="SetFillStyle(1)">
+    </object>
+    </td>
+    <td>
+    <object ID="Edge" STYLE="HEIGHT:300;WIDTH:300" CLASSID="CLSID:369303C2-D7AC-11D0-89D5-00A0C90833E6" CLASSID2="CLSID:5FD6A143-372A-11D0-A521-0080C78FEE85" width="300" height="300">
+      <param name="ExtentLeft" value="-75">
+      <param name="ExtentTop" value="-75">
+      <param name="ExtentHeight" value="150">
+      <param name="ExtentWidth" value="150">
+      <param name="Line0001" value="SetLineStyle(1)">
+      <param name="Line0002" value="SetFillStyle(1)">
+    </object>
+    </td>
+    <td WIDTH="60" align="right" valign="top" <Div id="TIME_CELL">Time:<br>
+    0</td>
+  </tr>
+</table>
+</center></div>
+
+<form Name="Parms">
+  <p><big><big>Target Galaxy:&nbsp;&nbsp;&nbsp;&nbsp; </big></big>How many rings of stars ? <input TYPE="TEXT" NAME="iNRR" SIZE="2" MAXLENGTH="2" value="5"> How many stars in each ring ?<input TYPE="TEXT" NAME="iNRS" SIZE="2" MAXLENGTH="2" Value="10"> </p>
+  <p><big><big>Intruder Galaxy:</big></big>What percentage of the mass of the Target galaxy
+  is the Intruder galaxy? <input TYPE="TEXT" ID="iM2" SIZE="3" MAXLENGTH="3" VALUE="1.0"> <br>
+  What is the initial position ? X: <input TYPE="TEXT" NAME="iX2" SIZE="2" MAXLENGTH="2" Value="7.5"> Y: <input TYPE="TEXT" NAME="iY2" SIZE="2" MAXLENGTH="2" Value="0"> Z: <input TYPE="TEXT" NAME="iZ2" SIZE="2" MAXLENGTH="2" Value="35"> &nbsp;&nbsp;&nbsp;&nbsp; What
+  are the initial velocities? X: <input TYPE="TEXT" NAME="iVX2" SIZE="4" MAXLENGTH="4" Value="0"> Y: <input TYPE="TEXT" NAME="iVY2" SIZE="4" MAXLENGTH="4" Value="0"> Z: <input TYPE="TEXT" NAME="iVZ2" SIZE="4" MAXLENGTH="4" Value="-1.0"> </p>
+</form>
+
+<hr>
+<div align="center"><center>
+
+<table border="0">
+  <tr>
+    <td><img src="start.gif" alt="start" onclick="StartGalaxy" WIDTH="131" HEIGHT="96"></td>
+    <td><img src="pause.gif" alt="pause" onclick="PauseGalaxy" WIDTH="156" HEIGHT="96"></td>
+    <td><img src="reset.gif" alt="reset" onclick="ResetGalaxy" WIDTH="150" HEIGHT="96"></td>
+  </tr>
+</table>
+</center></div>
+
+<h5>Copyright &copy; 1998 <span title="james-dot-curran-at-gmail-dot-com" style="color:#2a9fd6">James M. Curran</span>. <br>
+All rights reserved.<br>
+Revised: <!--webbot bot="TimeStamp" s-type="EDITED" s-format="%B %d, %Y" startspan -->December 23, 2006<!--webbot bot="TimeStamp" i-checksum="39480" endspan -->.</h5>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1066116-2";
+urchinTracker();
+</script>
+</body>
+</html>

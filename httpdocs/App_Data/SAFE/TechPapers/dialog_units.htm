@@ -1,0 +1,155 @@
+<html>
+
+<head>
+<meta name="GENERATOR" content="Microsoft FrontPage 6.0">
+
+
+<title>A Dialog Units Conversion Class</title>
+<meta name="Microsoft Theme" content="blueprnt 111">
+<meta name="Microsoft Border" content="none">
+</head>
+
+<body background="../_themes/blueprnt/blutextb.gif" bgcolor="#FFFFCC" text="#003366" link="#9900FF" vlink="#3366FF" alink="#99CCFF"><!--mstheme--><font face="century gothic,arial,helvetica">
+<div align="center"><center>
+
+<!--mstheme--></font><table border="0" width="80%">
+  <tr>
+    <td align="center" colspan="2"><!--mstheme--><font face="century gothic,arial,helvetica">
+	<!--webbot bot="Navigation" S-Type="banner" S-Rendering S-Orientation B-Include-Home B-Include-Up U-Page S-Target startspan --><img src="_derived/dialog_units.htm_cmp_blueprnt110_bnr.gif" width="600" height="60" border="0" alt="A Dialog Units Conversion Class"><!--webbot bot="Navigation" i-checksum="28871" endspan --><p>
+	<!--webbot bot="Navigation" S-Type="arrows" S-Orientation="horizontal" S-Rendering="graphics" B-Include-Home="TRUE" B-Include-Up="TRUE" U-Page S-Target startspan --><script language="JavaScript"><!--
+MSFPhover = 
+  (((navigator.appName == "Netscape") && 
+  (parseInt(navigator.appVersion) >= 3 )) || 
+  ((navigator.appName == "Microsoft Internet Explorer") && 
+  (parseInt(navigator.appVersion) >= 4 ))); 
+function MSFPpreload(img) 
+{
+  var a=new Image(); a.src=img; return a; 
+}
+// --></script><script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav1n=MSFPpreload("../_derived/back_cmp_blueprnt110_back.gif"); MSFPnav1h=MSFPpreload("../_derived/back_cmp_blueprnt110_back_a.gif"); }
+// --></script><a href="cprog_5.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav1'].src=MSFPnav1h.src" onmouseout="if(MSFPhover) document['MSFPnav1'].src=MSFPnav1n.src"><img src="../_derived/back_cmp_blueprnt110_back.gif" width="100" height="20" border="0" alt="Back" align="middle" name="MSFPnav1"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav2n=MSFPpreload("../_derived/home_cmp_blueprnt110_home.gif"); MSFPnav2h=MSFPpreload("../_derived/home_cmp_blueprnt110_home_a.gif"); }
+// --></script><a href="../" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav2'].src=MSFPnav2h.src" onmouseout="if(MSFPhover) document['MSFPnav2'].src=MSFPnav2n.src"><img src="../_derived/home_cmp_blueprnt110_home.gif" width="100" height="20" border="0" alt="Home" align="middle" name="MSFPnav2"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav3n=MSFPpreload("../_derived/up_cmp_blueprnt110_up.gif"); MSFPnav3h=MSFPpreload("../_derived/up_cmp_blueprnt110_up_a.gif"); }
+// --></script><a href="default.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav3'].src=MSFPnav3h.src" onmouseout="if(MSFPhover) document['MSFPnav3'].src=MSFPnav3n.src"><img src="../_derived/up_cmp_blueprnt110_up.gif" width="100" height="20" border="0" alt="Up" align="middle" name="MSFPnav3"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav4n=MSFPpreload("../_derived/next_cmp_blueprnt110_next.gif"); MSFPnav4h=MSFPpreload("../_derived/next_cmp_blueprnt110_next_a.gif"); }
+// --></script><a href="endian.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav4'].src=MSFPnav4h.src" onmouseout="if(MSFPhover) document['MSFPnav4'].src=MSFPnav4n.src"><img src="../_derived/next_cmp_blueprnt110_next.gif" width="100" height="20" border="0" alt="Next" align="middle" name="MSFPnav4"></a><!--webbot bot="Navigation" i-checksum="33358" endspan --><!--mstheme--></font></td>
+  </tr>
+  <tr>
+    <td colspan="2"><!--mstheme--><font face="century gothic,arial,helvetica">(This was originally on the February 1998 issue of <a href="http://www.wdj.com">&quot;Windows Developers' Journal&quot;</a>, p 51. It appears
+    below in it's original form (that is, as I submitted it; it was changed slightly on it's
+    way to publication)<!--mstheme--></font></td>
+  </tr>
+  <tr>
+    <td colspan="2"><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font></td>
+  </tr>
+  <tr>
+    <td width="5%"><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font></td>
+    <td width="60%"><!--mstheme--><font face="century gothic,arial,helvetica">Frequently, when I create dialog boxes, I like giving the user the ability
+    to resize them. This requires implementing the OnSize() function, and repositioning the
+    various controls based on the new size. However, this gets a bit tricky, since the
+    original locations of the controls (as reported in the dialog editor), is given in Dialog
+    Units, while the new size is passed to OnSize in pixels, which is also what we need to
+    passed to MoveWindow, to move the controls.<p>For example, you may know that 
+	a button wants to be 38 dialog units from the bottom, and 9 d.u. from the left. But, OnSize() only
+    tells you how big the dialogs is, after the resize, in pixels. To get the position right,
+    the values need to be scaled. The scaling factor themselves --- there are two different
+    numbers for vertical and horizontal &#150; come from Windows, but in a form which is
+    cumbersome to use. The two values are stuffed into a single 32-bit DWORD, and they
+    aren&#146;t even the actual values, which would have required floating point to properly
+    state, but multiples of them.</p>
+    <p>Putting all that together, the canonical way to scale the values would be:</p>
+    <!--mstheme--></font><pre>DWORD	DlgUnits = GetDialogBaseUnits();
+<font FACE="Courier New" SIZE="3">int	</font><font FACE="Courier New">top = cy - (38 * HIWORD(DlgUnits)) /8;
+int	left </font><font FACE="Courier New" SIZE="3">	</font><font FACE="Courier New">= ( 9 * LOWORD(DlgUnits)) /4;</font></pre><!--mstheme--><font face="century gothic,arial,helvetica"><p>Th<font SIZE="3">is</font> seemed to me to be overly complicated and ugly, and
+    whenever I am confronted with a programming problem that&#146;s overly complicated and
+    ugly, I immediately think &#150; Hide it in a class. MSKDialogUnits is the result of that.
+    (The prefix are the initials of my employer<font SIZE="3">, on whose time I wrote this</font>)
+    To use, just declare an object of than type, and use it&#146;s member functions X() and
+    Y() to do the actually scaling:</p>
+    <font FACE="Courier New"><p>MSKDialogUnits du;<br>
+    int top = cy - du.Y(38);<br>
+    int left = du.X( 9);<br>
+    </font><!--mstheme--></font></td>
+  </tr>
+  <tr>
+    <td colspan="2"><!--mstheme--><font face="century gothic,arial,helvetica"><font size="4">The Code</font><!--mstheme--></font></td>
+  </tr>
+  <tr>
+    <td><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font></td>
+    <td width="60%"><!--mstheme--><font face="century gothic,arial,helvetica"><font FACE="Courier New" SIZE="2">/////////////////////////////////////////////////////////////////////////
+    DlgUnits.h: interface for the MSKDialogUnits class.<br>
+    /////////////////////////////////////////////////////////////////////////<br>
+    // Copyright (C) 1997 Memorial Sloan-Kettering Cancer Center.<br>
+    // All rights reserved. <br>
+    // <br>
+    ///////////////////////////////////////////////////////////////////////<br>
+    #if !defined(DLGUNITS_H_INCLUDED_)<br>
+    #define DLGUNITS_H_INCLUDED_<br>
+    class MSKDialogUnits <br>
+    {<br>
+    <dl>
+      <dt>private:</dt>
+      <dd>WORD m_duXx4; // Dialog Units, on the X axis, times 4<br>
+        WORD m_duYx8; // Dialog Units, on the Y axis, times 8<br>
+      </dd>
+      <dt>public:</dt>
+      <dd><dl>
+          <dt>MSKDialogUnits() <br>
+            {</dt>
+          <dd>DWORD dw = GetDialogBaseUnits();<br>
+            m_duXx4 = LOWORD(dw);<br>
+            m_duYx8 = HIWORD(dw);</dd>
+        </dl>
+        <p>}</p>
+        <p>~MSKDialogUnits() {};<br>
+        int X(int x) {return ((x * m_duXx4) /4);}<br>
+        int Y(int y) {return ((y * m_duYx8) /8);}</p>
+      </dd>
+      </font>
+    </dl>
+    <font FACE="Courier New" SIZE="2"><p>};<br>
+    #endif // !defined(DLGUNITS_H_INCLUDED__)</font><!--mstheme--></font></td>
+  </tr>
+  <tr>
+    <td colspan="2"><!--mstheme--><font face="century gothic,arial,helvetica"><font size="4">Author bio</font><!--mstheme--></font></td>
+  </tr>
+  <tr>
+    <td><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font></td>
+    <td width="60%"><!--mstheme--><font face="century gothic,arial,helvetica"><font SIZE="3">James M. Curran is a Programmer/Analyst, Senior at Memorial
+    Sloan-Kettering Cancer Center in New York. He can be reached at </font><big><a HREF="mailto:James@NovelTheory.com">James@NovelTheory.com</a></big><font SIZE="3">, </font><big><a HREF="http://ourworld.compuserve.com/homepages/JamesCurran">http://www.NJTheater.Com/JamesCurran</a></big><!--mstheme--></font></td>
+  </tr>
+  <tr>
+    <td colspan="2"><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font></td>
+  </tr>
+  <tr>
+    <td><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font></td>
+    <td width="60%"><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font></td>
+  </tr>
+</table><!--mstheme--><font face="century gothic,arial,helvetica">
+</center></div>
+
+<p>
+<!--webbot bot="Navigation" S-Type="arrows" S-Orientation="horizontal" S-Rendering="graphics" B-Include-Home="TRUE" B-Include-Up="TRUE" U-Page S-Target startspan --><script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav5n=MSFPpreload("../_derived/back_cmp_blueprnt110_back.gif"); MSFPnav5h=MSFPpreload("../_derived/back_cmp_blueprnt110_back_a.gif"); }
+// --></script><a href="cprog_5.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav5'].src=MSFPnav5h.src" onmouseout="if(MSFPhover) document['MSFPnav5'].src=MSFPnav5n.src"><img src="../_derived/back_cmp_blueprnt110_back.gif" width="100" height="20" border="0" alt="Back" align="middle" name="MSFPnav5"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav6n=MSFPpreload("../_derived/home_cmp_blueprnt110_home.gif"); MSFPnav6h=MSFPpreload("../_derived/home_cmp_blueprnt110_home_a.gif"); }
+// --></script><a href="../" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav6'].src=MSFPnav6h.src" onmouseout="if(MSFPhover) document['MSFPnav6'].src=MSFPnav6n.src"><img src="../_derived/home_cmp_blueprnt110_home.gif" width="100" height="20" border="0" alt="Home" align="middle" name="MSFPnav6"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav7n=MSFPpreload("../_derived/up_cmp_blueprnt110_up.gif"); MSFPnav7h=MSFPpreload("../_derived/up_cmp_blueprnt110_up_a.gif"); }
+// --></script><a href="default.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav7'].src=MSFPnav7h.src" onmouseout="if(MSFPhover) document['MSFPnav7'].src=MSFPnav7n.src"><img src="../_derived/up_cmp_blueprnt110_up.gif" width="100" height="20" border="0" alt="Up" align="middle" name="MSFPnav7"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav8n=MSFPpreload("../_derived/next_cmp_blueprnt110_next.gif"); MSFPnav8h=MSFPpreload("../_derived/next_cmp_blueprnt110_next_a.gif"); }
+// --></script><a href="endian.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav8'].src=MSFPnav8h.src" onmouseout="if(MSFPhover) document['MSFPnav8'].src=MSFPnav8n.src"><img src="../_derived/next_cmp_blueprnt110_next.gif" width="100" height="20" border="0" alt="Next" align="middle" name="MSFPnav8"></a><!--webbot bot="Navigation" i-checksum="38258" endspan --></p>
+
+<p>Copyright &copy; 1997 <span title="james-dot-curran-at-gmail-dot-com" style="color:#2a9fd6">James M. Curran</span>. <br>
+All rights reserved.<br>
+Revised: <!--webbot bot="TimeStamp" s-type="EDITED" s-format="%B %d, %Y" startspan -->December 27, 2006<!--webbot bot="TimeStamp" i-checksum="39496" endspan -->.</p>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1066116-2";
+urchinTracker();
+</script>
+
+<!--mstheme--></font></body>
+</html>

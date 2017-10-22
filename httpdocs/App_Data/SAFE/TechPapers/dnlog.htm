@@ -1,0 +1,223 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+
+<head>
+<meta name="GENERATOR" content="Microsoft FrontPage 6.0">
+<title>DnLog Debugging Function</title>
+
+<meta name="Microsoft Theme" content="blueprnt 111">
+</head>
+
+<body background="../_themes/blueprnt/blutextb.gif" bgcolor="#FFFFCC" text="#003366" link="#9900FF" vlink="#3366FF" alink="#99CCFF"><!--mstheme--><font face="century gothic,arial,helvetica">
+
+<p align="center"><font size="3"><em>
+<!--webbot bot="Navigation" S-Type="banner" S-Rendering S-Orientation B-Include-Home B-Include-Up U-Page S-Target startspan --><img src="_derived/dnlog.htm_cmp_blueprnt110_bnr.gif" width="600" height="60" border="0" alt="DnLog Debugging Function"><!--webbot bot="Navigation" i-checksum="24013" endspan --></em></font></p>
+
+<p align="center">
+<!--webbot bot="Navigation" S-Type="arrows" S-Orientation="horizontal" S-Rendering="graphics" B-Include-Home="TRUE" B-Include-Up="TRUE" U-Page S-Target startspan --><script language="JavaScript"><!--
+MSFPhover = 
+  (((navigator.appName == "Netscape") && 
+  (parseInt(navigator.appVersion) >= 3 )) || 
+  ((navigator.appName == "Microsoft Internet Explorer") && 
+  (parseInt(navigator.appVersion) >= 4 ))); 
+function MSFPpreload(img) 
+{
+  var a=new Image(); a.src=img; return a; 
+}
+// --></script><script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav1n=MSFPpreload("../_derived/back_cmp_blueprnt110_back.gif"); MSFPnav1h=MSFPpreload("../_derived/back_cmp_blueprnt110_back_a.gif"); }
+// --></script><a href="endian.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav1'].src=MSFPnav1h.src" onmouseout="if(MSFPhover) document['MSFPnav1'].src=MSFPnav1n.src"><img src="../_derived/back_cmp_blueprnt110_back.gif" width="100" height="20" border="0" alt="Back" align="middle" name="MSFPnav1"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav2n=MSFPpreload("../_derived/home_cmp_blueprnt110_home.gif"); MSFPnav2h=MSFPpreload("../_derived/home_cmp_blueprnt110_home_a.gif"); }
+// --></script><a href="../" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav2'].src=MSFPnav2h.src" onmouseout="if(MSFPhover) document['MSFPnav2'].src=MSFPnav2n.src"><img src="../_derived/home_cmp_blueprnt110_home.gif" width="100" height="20" border="0" alt="Home" align="middle" name="MSFPnav2"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav3n=MSFPpreload("../_derived/up_cmp_blueprnt110_up.gif"); MSFPnav3h=MSFPpreload("../_derived/up_cmp_blueprnt110_up_a.gif"); }
+// --></script><a href="default.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav3'].src=MSFPnav3h.src" onmouseout="if(MSFPhover) document['MSFPnav3'].src=MSFPnav3n.src"><img src="../_derived/up_cmp_blueprnt110_up.gif" width="100" height="20" border="0" alt="Up" align="middle" name="MSFPnav3"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav4n=MSFPpreload("../_derived/next_cmp_blueprnt110_next.gif"); MSFPnav4h=MSFPpreload("../_derived/next_cmp_blueprnt110_next_a.gif"); }
+// --></script><a href="how_to_do_math_in_your_head.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav4'].src=MSFPnav4h.src" onmouseout="if(MSFPhover) document['MSFPnav4'].src=MSFPnav4n.src"><img src="../_derived/next_cmp_blueprnt110_next.gif" width="100" height="20" border="0" alt="Next" align="middle" name="MSFPnav4"></a><!--webbot bot="Navigation" i-checksum="55695" endspan --></p>
+
+<p><font size="3"><em>[Note: This was originally written for &quot;FYI&quot;, the internal
+newsletter for the worldwide software engineering departments of Dendrite International]</em></font></p>
+
+<p><font size="3">The 5.0 DLL DnLog includes several little known functions that you can
+use to help monitor, or otherwise debug Windows C code. The most basic is DebugMessage,
+which will send a printf style formatted message out to DBWin, much like the Windows
+internal function, DebugOutput(). (DBWin.exe is a program provided by Microsoft in the
+Windows SDK) Now, you may be asking, &quot;Why do we need DebugMessage if we already have
+DebugOutput?&quot; Glad you asked. DebugOutput will only work when you are running the
+Windows debugging binaries, which make some programs, particularly Borland's IDE, run
+unacceptably slowly. DebugMessage works with the retail binaries. </font></p>
+
+<p><font size="3">Also, DebugOutput and well as its cousin OutputDebugString, have this
+very annoying habit of assuming that if DBWin is not running, that you want the messages
+displayed on a dumb terminal you just happen to have connect to COM1. Unfortunately, since
+nearly all Dendrite machines, and, for that matter, most PCs in the world, have either a
+mouse or modem on COM1, sending ASCII text to that port at random times can cause trouble.
+To deal with this problem, Microsoft added a System.Ini switch (</font><font size="3" face="Courier New">[debug] OutputTo=NUL</font><font size="3">), to prevent the output from
+going where it doesn't belong if DBWin isn't there to take control. So, we'd like to make
+sure that command is in effect before we try displaying anything with OutputDebugString.
+Since DebugMessage ultimately uses OutputDebugString, on initialization it looks for the
+System.Ini setting, and if it's not found, will refuse to output anything.</font></p>
+
+<p><font size="3">However, the feature of DebugMessage that could be most important, is
+that, like the standard library function assert(), DebugMessage is actually a macro that
+can be effectively removed from the code by the preprocessor during a compile. In fact,
+calls to DebugMessage are always effectively voided, <i>unless</i> the constant </font><font size="3" face="Courier New">DENDEBUG</font><font size="3"> is #defined. Listing 1, below,
+shows how this is accomplished.</font></p>
+
+<p><font size="3">Two other macros in that listing don't do much by themselves, but help
+make other tasks easier. SZFUNCNAME() should be placed inside every function in the DLL.
+With debugging on, it declares a character array called szFuncName holding the name of the
+function, in the most space efficient way possible, making it available, using a
+standardized name, to any macro that may need it. But, with debugging off, it's translated
+as just </font><font size="3" face="Courier New">((void)(NULL))</font><font size="3">.
+This will have the effect of removing it from the code, saving the space used by the
+string. (As an unfortunate side effect, since it is sometimes a declaration and sometimes
+an executable statement, you must place it between the function's last normal local
+variable declaration, and it's first actual executable line.)</font></p>
+
+<p><font size="3">SOURCEFILE, with debugging on, puts the name of the file into character
+array with a standard name, szFileName. What's wrong with using &quot;__FILE__&quot; every
+place you need the name of the source file? Most of the time, nothing. Technically, every
+time you use __FILE__ the compiler creates a separate string, and then later, depending on
+its mood and switch settings, usually combines them to have all references use the same
+string. In which case, using szFileName &amp; __FILE__ are exactly the same. However, if
+the compiler chooses not to combine them, you could have dozens of copies of the same
+string littering up your data segment. Using SOURCEFILE merely gives you tighter reign
+over this.</font></p>
+
+<p><font size="3">With debugging off, SOURCEFILE defines the same string, but also defines
+a dummy global szFuncName, since the other ones aren't being defined now. This protects
+against an undefined variable error should we want to use szFileName in some way that
+remains with debugging off. (Since szFuncName could be defined to this dummy value, always
+be sure to use __LINE__ as well, should you ever specifically refer to szFuncName. That
+way, an error can always be traced back to the line of code that caused it, even if the
+function name isn't made immediately known. Since __LINE__ produces a numeric value
+instead of a string, it doesn't face the same problems as __FILE__)</font></p>
+
+<p><font size="3">The non-debug definition of DebugMessage may be a bit confusing. It is
+intended to remove the function call from the source file, much the way that the non-debug
+definition of SZFUNCNAME does. But, simply #defining it to NULL won't work. Since
+DebugMessage takes variable number of arguments, which macros don't allow, we have to keep
+the arguments out of the #define for DebugMessage. In other words, we must use #define
+DebugMessage instead of #define DebugMessage(a,b,c). So, if &quot;DebugMessage&quot; was
+just &quot;(void) (NULL)&quot;, then the statement: </font></p>
+
+<!--mstheme--></font><pre><font size="4">DebugMessage(&quot;The Value is %d\n&quot;, val); </font></pre><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font><pre><font size="3">would be rendered as:</font></pre><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font><pre><font size="2" face="Courier New">(void) (NULL) (&quot;The Value is %d\n&quot;,val);</font></pre><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font><pre><font size="3">which is a syntax error. But, as defined above, it expands to:</font></pre><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font><pre><font size="2" face="Courier New">TRUE ?((void)(NULL)) :DEBUGMESSAGE(&quot;The Value is %d\n&quot;,val);</font></pre><!--mstheme--><font face="century gothic,arial,helvetica">
+
+<p><font size="3">which is syntactically correct, and, since the value of TRUE is a
+constant, the compiler will automatically perform the operation, and optimize it down to
+just &quot;(void) (NULL)&quot; which is what we wanted all along. After the colon, I could
+have used any function which took variable parameters; DEBUGMESSAGE was just conventient.
+(If you liked that cute trick, just ask me about the fun stuff you can do with &quot;</font><font size="3" face="Courier New">do {} while (FALSE)&quot;</font><font size="3"> !)</font></p>
+
+<p><font size="3">The next macro is </font><font size="3" face="Courier New">LANDMARK</font><font size="3">. It's very handy if your program is getting lost or locking up. Just librally
+sprinkle them throughout the troublesome area, and DBWin will keep you updated as to which
+parts of you code have been executed, by displaying messages in the form </font><font size="3" face="Courier New">&quot;---(Function Name) @ (line number</font><font size="3">)&quot;
+</font></p>
+
+<p><font size="3" face="Courier New">LOADINGSTAMP</font><font size="3"> is intended to be
+placed in the LibMain function of each DLL, and displays the date and time the file was
+last compiled as the DLL is loaded into memory. It is helpful when you have several
+versions of a DLL in different directories, and need to make sure that the latest is being
+used. Unfortunately, it only gives the date that the source file containing LibMain was
+last compiled, instead the date the entire DLL was last created. This is not a severe
+limitation, since most of our DLLs have only one source file each, so these two dates
+would be the same. (However, I am working on the problem...)</font></p>
+
+<p><font size="3">LOG_ID can be used in calls to the logging functions, eg </font></p>
+
+<!--mstheme--></font><pre><font size="2" face="Courier New">lg_LogMess(LOG_ID, &quot;Message %s blah blah&quot;, szWhatever);</font></pre><!--mstheme--><font face="century gothic,arial,helvetica">
+
+<p><font size="3">It uses the file &amp; function name strings described above, but
+mainly, it replaces three long parameters with one short one, to make the source code
+easier to read.</font></p>
+
+<!--mstheme--></font><pre><font size="3">void _cdecl DEBUGMESSAGE(LPCSTR format,...);
+#if defined(DENDEBUG)
+#define DebugMessage	DEBUGMESSAGE
+#define SZFUNCNAME(name)	static const char szFuncName[]=#name
+#define LANDMARK	DebugMessage(&quot;---%s @ %d\n&quot;, szFuncName, __LINE__)
+#define LOADINGSTAMP	DebugMessage(&quot;Loading &quot; __FILE__ &quot; created on &quot; __DATE__ &quot; &quot; __TIME__);
+#define SOURCEFILE	static const char szFileName[] = __FILE__
+#else
+#define DebugMessage	TRUE ? (void) (NULL) : DEBUGMESSAGE
+#define SZFUNCNAME(name)	((void)(NULL))
+#define LANDMARK	((void)(NULL))
+#define LOADINGSTAMP	((void)(NULL)) 
+#define SOURCEFILE	static const char szFileName[] =__FILE__; \
+static const char szFuncName[] =&quot;---&quot;
+#endif
+#define LOG_ID szFuncName, szFileName, __LINE__
+</font></pre><!--mstheme--><font face="century gothic,arial,helvetica"><!--msthemeseparator--><p align="center"><img src="../_themes/blueprnt/bluhorsa.gif" width="600" height="10"></p><!--mstheme--></font><pre><font size="3">#include &lt;DnLog.h&gt;
+SOURCEFILE;
+
+#pragma argsused
+int WINAPI LibMain(HINSTANCE hInst, WORD wDSeg, WORD cbHeapSize, LPSTR lpCmdLine)
+{
+	LOADINGSTAMP;
+	return(TRUE);
+}
+
+void _MyTestFunc(void)
+{	
+	int	x;
+	int	n;
+	int	retv;
+	SZFUNCNAME(MyTestFunc);
+	LANDMARK;
+	SomePotentiallyDangerousFunction();
+	LANDMARK;
+	x = 5;
+	for (n=0; n &lt; 7; n++)
+	{
+		DebugMessage(&quot;Divisor = %d&quot;, x-n);
+		retv = SomeOtherFunc(100 / (x-n));
+		DebugMessage(&quot;Retv = %d&quot;, retv);
+	}
+	LANDMARK;
+	return;
+}	
+</font></pre><!--mstheme--><font face="century gothic,arial,helvetica"><!--msthemeseparator--><p align="center"><img src="../_themes/blueprnt/bluhorsa.gif" width="600" height="10"></p>
+
+<h1><!--mstheme--><b><font size="3" face="Courier New">Sample Output</font><!--mstheme--></b></h1>
+
+<!--mstheme--></font><pre><font size="3">Loading MYTEST.C created on 05 January 94 13:15:23
+---MyTestFunc @ 16
+---MyTestFunc @ 18
+Divisor = 5
+Retv = 0
+Divisor = 4
+Retv = 0
+Divisor = 3
+Retv = 0
+Divisor = 2
+Retv = 0
+Divisor = 1
+Retv = 0
+Divisor = 0
+(GPF Error)</font></pre><!--mstheme--><font face="century gothic,arial,helvetica"><!--msthemeseparator--><p align="center"><img src="../_themes/blueprnt/bluhorsa.gif" width="600" height="10"></p>
+
+<p><font size="4">Copyright &copy; 1994, James M. Curran </font></p>
+
+<h5>
+<!--webbot bot="Navigation" S-Type="arrows" S-Orientation="horizontal" S-Rendering="graphics" B-Include-Home="TRUE" B-Include-Up="TRUE" U-Page S-Target startspan --><script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav5n=MSFPpreload("../_derived/back_cmp_blueprnt110_back.gif"); MSFPnav5h=MSFPpreload("../_derived/back_cmp_blueprnt110_back_a.gif"); }
+// --></script><a href="endian.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav5'].src=MSFPnav5h.src" onmouseout="if(MSFPhover) document['MSFPnav5'].src=MSFPnav5n.src"><img src="../_derived/back_cmp_blueprnt110_back.gif" width="100" height="20" border="0" alt="Back" align="middle" name="MSFPnav5"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav6n=MSFPpreload("../_derived/home_cmp_blueprnt110_home.gif"); MSFPnav6h=MSFPpreload("../_derived/home_cmp_blueprnt110_home_a.gif"); }
+// --></script><a href="../" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav6'].src=MSFPnav6h.src" onmouseout="if(MSFPhover) document['MSFPnav6'].src=MSFPnav6n.src"><img src="../_derived/home_cmp_blueprnt110_home.gif" width="100" height="20" border="0" alt="Home" align="middle" name="MSFPnav6"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav7n=MSFPpreload("../_derived/up_cmp_blueprnt110_up.gif"); MSFPnav7h=MSFPpreload("../_derived/up_cmp_blueprnt110_up_a.gif"); }
+// --></script><a href="default.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav7'].src=MSFPnav7h.src" onmouseout="if(MSFPhover) document['MSFPnav7'].src=MSFPnav7n.src"><img src="../_derived/up_cmp_blueprnt110_up.gif" width="100" height="20" border="0" alt="Up" align="middle" name="MSFPnav7"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav8n=MSFPpreload("../_derived/next_cmp_blueprnt110_next.gif"); MSFPnav8h=MSFPpreload("../_derived/next_cmp_blueprnt110_next_a.gif"); }
+// --></script><a href="how_to_do_math_in_your_head.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav8'].src=MSFPnav8h.src" onmouseout="if(MSFPhover) document['MSFPnav8'].src=MSFPnav8n.src"><img src="../_derived/next_cmp_blueprnt110_next.gif" width="100" height="20" border="0" alt="Next" align="middle" name="MSFPnav8"></a><!--webbot bot="Navigation" i-checksum="7091" endspan --></h5>
+
+<h5>Copyright &copy; 1997 <span title="james-dot-curran-at-gmail-dot-com" style="color:#2a9fd6">James M. Curran</span>. <br>
+All rights reserved.<br>
+Revised: <!--webbot bot="TimeStamp" s-type="EDITED" s-format="%B %d, %Y" startspan -->December 23, 2006<!--webbot bot="TimeStamp" i-checksum="39480" endspan -->.</h5>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1066116-2";
+urchinTracker();
+</script>
+
+<!--mstheme--></font></body>
+</html>

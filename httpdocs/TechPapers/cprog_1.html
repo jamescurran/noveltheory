@@ -1,0 +1,104 @@
+<h1>C Programming Skills&nbsp;#1</h1>
+
+
+<em>[Note: This was originally written for &quot;FYI&quot;, the internal
+newsletter for the worldwide software engineering departments of Dendrite International]</em></p>
+
+<p>Since we're made up of an amalgam of DOS and UNIX programmers, the
+source code found at Dendrite is a odd combination of conflicting styles. An example is
+how each deals with the possibility of errors. UNIX programmers rarely check if an malloc
+succeeds (&quot;Hey, it's all virtual. man!&quot;), but will be fastidious about checking
+any file operation (&quot;The 'change directory' could fail, even though it immediately
+follows a successful 'create directory', because between the two, <i>another</i> process <i>could</i>
+remove the directory&quot;). MSDOS programmers, who only have the possibility of a single
+process, but the reality of the 640K memory limit, are just the reverse. The funny thing
+is that both groups are sure that the checks they skip are unnecessary, and the ones they
+do perform are needed for &quot;robustness&quot;. </p>
+
+<p>In the following samples (drawn from actual Dendrite code), the
+programmer has seemingly gone out of his way to guard against some problem. Can you
+identify what it is? And can you spot the subtle problem that the &quot;fix&quot; is
+causing ?</p>
+<pre><strong><code>#define MAX_BUFFER_LEN 4096
+char *buffer=malloc(MAX_BUFFER_LEN);
+char *GetAString(); /* Returns a ptr to an ASCIIZ string */
+memcpy (buffer, GetAString(), MAX_BUFFER_LEN);</code></strong></pre>
+
+<p>1) Why use a memcpy() instead of a strcpy(). What should they have used
+instead? Why.</p>
+
+<pre><strong><code>#define LOGOUT_STRING &quot;logout&quot;
+if (strncmp(command, LOGOUT_STRING, strlen(LOGOUT_STRING)) == 0)</code></strong></pre>
+
+
+<p>2) Why use a strncmp here instead of a strcmp? (Wouldn't it do the same
+thing?) And how could we make this more efficient?</p>
+
+<hr />
+<p>Answers:</p>
+
+<p>1) The memcpy was used because the programmer didn't trust GetAString()
+to actually return a proper ASCIIZ string. If it had not, strcpy() would have kept copying
+bytes until a 0x00 byte was reached. If a zero was not reached in MAX_BUFFER_LEN bytes,
+the copy would have overflowed buffer, and started overwriting memory it didn't own.</p>
+
+<p><b>So, what's wrong with all this ?</b> Well, while we are so concerned
+about not <i>writing</i> to memory we don't own, we completely disregard the problem of <i>reading</i>
+memory we don't own either. GetAString() is defined as returning an ASCIIZ string, which
+means we only know for sure that it owns the memory up to the first 0x00 byte.
+Nevertheless, the statement above would attempt to read the next 4K starting at the
+address return by GetAString(). If that happens to be near the end of the program's
+allocation, it could cause a memory protection violation. </p>
+
+<p><b>What else is wrong with this ?</b> In general, functions like
+GetAString would return a string of about 100 characters, or less. (In the actual function
+used in the code I took this from, the string returned was normally about 10 characters).
+Nevertheless, in that example, we are always copying 4K of data, requiring in general <i>40
+times </i>the amount of time actually needed.</p>
+
+<p><b>So, what can we do about it?</b> In place of the memcpy(), use a
+strncpy(). It will copy either MAX_BUFFER_LEN, or until the first 0x00 byte, whichever
+comes first, protecting against memory errors on both the source and the destination, and
+will only do the work that is actually needed.</p>
+
+<p><b>Some more to think about: </b>Under what conditions would GetAString
+return a bad value? Would it require a bad memory chip? A corrupt database? A bug in
+GetAString()? Not much sense going out of your way to prevent an error from causing more
+damage, and <i>then</i> pretending the error never occurred and proceeding as if nothing
+happened, when the error itself indicates that damage done already would prevent any real
+work from being performed. </p>
+
+<p>2) strcmp() would compare each string, byte for byte, up to <i>and
+including</i> the end of string 0x00. But strlen() will tell you the number of characters
+in a string <i>not</i> including the null, so while strcmp(&quot;ABCD&quot;,&quot;ABC&quot;) would
+fail, strncmp(&quot;ABCD&quot;,&quot;ABC&quot;,3) would say they match. Since it can be assumed from the context that command
+contains the last thing sent before a modem dropped carrier, there's a good change that
+the command is followed by line noise, so we'd have to consider just the first part of it.</p>
+
+<p><b>So, what's wrong with all this ?</b> The #defines in the function
+expand to </p>
+
+<p><strong><code>strncmp(command, &quot;logout&quot;,
+strlen(&quot;logout&quot;))</code></strong></p>
+
+<p>-- two separate copies of the string. Some compilers are bright enough
+to combined them, but not all are, and with those, you're wasting a bit of memory. Even if
+the compiler does generate references to a single string, it's still wasting time.
+&quot;logout&quot; is a constant, and therefore, so is it's length. So, why are we going
+to the trouble of calling a function every time the program is run to count the character
+in the string, when it will always be the same number? What about out old friend sizeof()?
+It works for strings as well, and does all it's work as compile time, so the calculation
+only has to be done once:</p>
+
+<p><strong><code>strncmp(command,
+LOGOUT_STRING, sizeof(LOGOUT_STRING))</code></strong></p>
+
+<p><b>Wait - Hold the phone central ! </b>There's a problem with that last
+line. sizeof() returns the size of the string <i>including</i> the null at the end. Which
+makes that statement work <i>exactly</i> the same as strcmp(). Oops, back to where we
+started from -- not a problem, just remember to subtract 1 from sizeof() (unless you're
+really meticulous, in which case, you'll subtract &quot;sizeof(char)&quot;)</p>
+</blockquote>
+
+
+<p>Copyright &copy; 1994, James M. Curran </p>

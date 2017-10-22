@@ -1,0 +1,102 @@
+<h1>Little Endian vs. Big Endian</h1>
+<p><em>[Note: This was originally written for &quot;FYI&quot;, the internal
+newsletter for the worldwide software engineering departments of Dendrite International]</em></p>
+
+<p>Usually, the first thing a programmer who is used to larger machines
+says when encountering a Intel-based system is, &quot;Why do they store their numbers
+backwards?&quot; The answer is, of course, that they don&rsquo;t. The technical phrasing of
+the question is &quot;Why does Intel uses &#145;Little Endian&rsquo; addressing as supposed
+to &#145;Big Endian&rsquo; ?&quot;, which is somewhat less judgmental on which is the
+&quot;correct&quot; way of doing it. For good reason&#151;there are strong arguments that
+Little Endian is the &quot;logical&quot; way to do it. </p>
+
+<p>Computer memory is a rather nebulous thing. How can you say that one
+byte is to the &quot;left&quot; or the &quot;right&quot; of another byte in memory. You
+can point to a hex dump, but that&rsquo;s merely one particular graphic representation of
+the computer memory. And it&rsquo;s not the only one, nor is it necessarily the
+&quot;best&quot; or &quot;correct&quot; one. </p>
+
+<p>Consider for a moment how we number the bits in a byte. Most sensible
+programmers would number the rightmost bit &quot;0&quot;, the bit to the left of that
+&quot;1&quot;, the next &quot;2&quot; and so on, with each label corresponding to the
+power of two it represents. (Note: In IBM 370 assembler, bits are numbered 1 to 32, left
+to right, which is why I started that last sentence &quot;Most <i>sensible </i>programmers...
+&quot;)</p>
+
+<p>So, let us ponder a number made up of just one bit&#151;that bit is
+placed in address 0. If we wished to expand it to two bits, the original bit stays where
+it is at address 0, and the new bit is added to the left, at address 1. You will notice
+that we can make this number any size, simply by adding digits to the left. </p>
+
+<p>Now, we extend this idea to bytes. A number made up of just one byte
+would have that byte placed at address 0. </p>
+
+<pre><b>      0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
+0000 21 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</b></pre>
+
+<p>But now, how do we expand this number to two bytes? We have two options
+here. We could allow it to grow towards the right - the Intel (little endian form).</p>
+
+<pre><b>      0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
+0000 21 43 00 00 00 00 00 00 00 00 00 00 00 00 00 00</b></pre>
+
+<p>This puts the numbers &quot;backwards&quot;, but allows us to extend the
+size of number to the limits of memory without actually changing it&rsquo;s values (i.e.
+&quot;21 43&quot;, &quot;21 43 00&quot;, and &quot;21 43 00 00&quot; are all the same
+number).</p>
+
+<p>Alternately, we could slide the first byte to the right, changing
+it&rsquo;s address, and then extend the number toward the left (the big endian form)</p>
+
+<pre><b>      0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
+0000 43 21 00 00 00 00 00 00 00 00 00 00 00 00 00 00</b></pre>
+
+<p>This keeps the digits in the correct order, but forces a definite size
+into the number (i.e. &quot;43 21&quot;, &quot;43 21 00&quot;, and &quot;43 21 00 00&quot;
+refer to three different values).</p>
+
+<p>Neither method works the same as it did with bits. The problem is,
+basically, that we don&rsquo;t address bytes the same way as we address bits (left-to-right
+vs. right-to-left). However, there&rsquo;s nothing really forcing us to number bytes from
+left to right. If we wanted to, we could number them right to left. If we were to do so,
+the above exercise takes on a whole new look:</p>
+
+<pre><b>      F  E  D  C  B  A  9  8  7  6  5  4  3  2  1  0
+0000 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 21</b></pre>
+
+<p>grows to become either (Little Endian):</p>
+
+<pre><b>      F  E  D  C  B  A  9  8  7  6  5  4  3  2  1  0
+0000 00 00 00 00 00 00 00 00 00 00 00 00 00 00 43 21</b></pre>
+
+<p>or (Big Endian)</p>
+
+<pre><b>      F  E  D  C  B  A  9  8  7  6  5  4  3  2  1  0
+0000 00 00 00 00 00 00 00 00 00 00 00 00 00 00 21 43</b></pre>
+
+<p>Suddenly, the little endian version not only looks correct, but also
+reactions correctly, as it can grow to the left without affecting it&rsquo;s existing
+bytes. And, just as suddenly, the big endian method turns onto a bizarre rogue whose byte
+ordering doesn&rsquo;t follow <i>any</i> of the &quot;rules&quot;.</p>
+
+<p>A few months ago, a problem arose as we converted the host from a 32-bit
+to 64-bit machine. The original machines&#151;RS/6000s were big endian machine, while the
+new systems, DEC Alphas, used little endian. The problem was partly caused by the
+difference in word size, but the fact that the old machines had their numbers
+&quot;backwards&quot; was involved. The example given in the Dec. 93 FYI was of the number
+3781 which the IBMs wanted represented as &quot;00 00 0E C6&quot;, but which the Alpha
+represented as &quot;C6 0E 00 00 00 00 00 00&quot;. Had the old machines used the little
+endian method, either machine could have read it&rsquo;s choice of either the first 32 bits
+or the entire 64 bits of a single file, and the same number would have been yielded.</p>
+
+<p>So, why do most hex listing of memory display the numbers left to
+right?&#151;Habit mostly. English is read left to right, so that&rsquo;s the natural way
+you&rsquo;d lay out a listing if you were writing such a utility. (Perhaps one of our
+readers whose native language is written in a different direction could confirm or deny
+that nature would lead them to design it differently). This is an important consideration
+since most hex dump have an ASCII (or EBCDIC) representation of the data right next to
+them, and that has it be printed right to left if it is to be readable, but that should
+have no bearing on what is the &quot;proper&quot; way to present purely numeric data.</p>
+
+<p>Copyright &copy; 1994, James M. Curran</p>
+

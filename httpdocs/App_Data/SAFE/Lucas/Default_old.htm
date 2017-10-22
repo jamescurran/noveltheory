@@ -1,0 +1,395 @@
+<script LANGUAGE="VBscript" FOR="window" EVENT="onload">
+<!--
+	call InitializeGame()
+//-->
+</script>
+
+<html>
+
+<head>
+<title>Lucas's Problem</title>
+<style>
+.discNormal {background-color: black}
+.discGoodMove {background-color: white}
+</style>
+<meta name="GENERATOR" content="Microsoft FrontPage 6.0">
+<object CLASSID="CLSID:D2377D41-E6FD-11cf-8DCF-00AA00C01802" CODEBASE="http://activex.microsoft.com/controls/music/IMSTUP21.CAB#version=2,1,0,14" HEIGHT="0" WIDTH="0" ID="MC">
+</object>
+<script language="VBScript">
+<!--
+option explicit
+dim emptysq
+dim moves
+dim objRet
+dim board(9)
+dim gametime
+dim intervalID
+rem -------------------------------------------------------------------------
+function GetCellCtl
+	dim ctl 
+	set ctl = window.event.srcElement
+	dim tag
+	GetCellCtl = true
+	tag  = ctl.tagName
+	if  tag = "IMG" then 
+		set ctl = ctl.parentElement
+	elseif tag <> "TD" then
+		set ctl = nothing
+		GetCellCtl = false
+	end if
+
+	set objRet = ctl
+end function 
+rem -------------------------------------------------------------------------
+sub GetIMGctl
+' This can ONLY be called right after a successful GetCellCtr()
+	set objRet = objRet.children(0)
+end sub
+rem -------------------------------------------------------------------------
+sub CellMouseOver()
+	if GetCellCtl() then
+		if DiscGood() then 
+			call SetHighlight(objRet, "yellow", "hand")
+		else
+			call SetHighlight(objRet, "DARKSLATEBLUE","default")
+		end if
+	end if
+end sub
+rem -------------------------------------------------------------------------
+sub CellMouseOut()
+	if GetCellCtl() then
+		call SetHighlight(objRet, "black","default")
+	end if
+end sub
+rem -------------------------------------------------------------------------
+sub CellClick()
+	if GetCellCtl() then
+		if DiscGood() then
+			dim destTR 
+			set destTR= objRet.parentElement 
+			dim destTD
+			set destTD = destTR.cells(emptysq-1).children(0)
+			dim pos
+			pos = GetInx(objRet.id)
+			
+			board(emptysq) = board(pos)
+			board(pos) = 0
+			emptysq = pos
+			call SetHighlight(objRet, "black","default")
+			call GetIMGctl
+			destTD.alt = objRet.alt
+			destTD.src = objRet.src
+			objRet.src = "black.jpg"
+			objRet.alt = "-- OPEN --"
+			if destTD.alt = "red" then
+				call PlayRedSound
+			else
+				call PlayBlueSound
+			end if
+			call AddMove
+		else
+			call PlayBadMoveSound
+		end if 
+	end if
+	
+	if HasWon() then
+		alert "You've Won!"
+		ClearInterval(IntervalID)
+	else if HasLost() then 
+			alert "Sorry, You've lost"
+			ClearInterval(IntervalID)
+		end if
+	end if
+end sub
+rem -------------------------------------------------------------------------
+sub SetHighlight(ctl, clr, curs)
+	ctl.style.backgroundColor = clr
+	ctl.style.cursor = curs
+end sub
+rem -------------------------------------------------------------------------
+function GetInx(nm)
+	GetInx = asc(right(nm,1))-48
+end function
+rem -------------------------------------------------------------------------
+function DiscGood
+	dim pos
+	pos  = GetInx(objRet.id)
+
+	DiscGood = MoveGood(pos)
+end function 
+rem -------------------------------------------------------------------------
+function MoveGood(pos)
+	dim ret
+	dim test
+	ret = false
+	test = (pos - emptysq) * board(pos)
+	if test > 0 and test < 3 then 
+		ret = true
+	end if
+	MoveGood = ret
+end function 
+rem -------------------------------------------------------------------------
+function HasWon()
+	dim i
+	for i = 1 to 4
+		if board(i) = -1 then 
+			HasWon = false
+			exit function 
+		end if
+	next
+	
+	if board(5) = 0 then 
+		HasWon = true
+	else
+		HasWon = false
+	end if
+end function 
+rem -------------------------------------------------------------------------
+function HasLost
+	dim i
+	for i = 1 to 9
+		if MoveGood(i) then
+			HasLost = false
+			exit function 
+		end if
+	next
+	HasLost = true
+end function 	
+			
+rem -------------------------------------------------------------------------
+sub InitializeGame
+	IntervalID = SetInterval("rem", 1)
+	call RestartGame
+	call StartMusic
+end sub 	
+rem -------------------------------------------------------------------------
+sub RestartGame
+	dim i
+	emptysq = 5
+	for i = 1 to 4
+		SetRed(i)
+		SetBlue(i+5)
+	next
+	SetBlack(5)
+	
+	moves = -1
+	call AddMove
+
+	ClearInterval(IntervalID)
+
+	gameTime = -1
+	call AddSecond
+	
+	IntervalID = SetInterval("AddSecond",1000)
+
+end sub 
+rem -------------------------------------------------------------------------
+sub SetRed(i)
+	GBoard.rows(0).cells(i-1).children(0).src = "red.jpg"
+	GBoard.rows(0).cells(i-1).children(0).alt = "red"
+	board(i) = -1
+end sub
+rem -------------------------------------------------------------------------
+sub SetBlue(i)
+	GBoard.rows(0).cells(i-1).children(0).src = "blue.jpg"
+	GBoard.rows(0).cells(i-1).children(0).alt = "blue"
+	board(i) = 1
+end sub
+rem -------------------------------------------------------------------------
+sub SetBlack(i)
+	GBoard.rows(0).cells(i-1).children(0).src = "black.jpg"
+	GBoard.rows(0).cells(i-1).children(0).alt =  "-- OPEN --"
+	board(i) = 0
+end sub
+rem -------------------------------------------------------------------------
+sub AddMove
+	Moves = Moves + 1	
+	Moves_CELL.innerText = moves
+end sub
+rem -------------------------------------------------------------------------
+sub addSecond
+	gameTime = gameTime + 1
+	dim sTime
+	
+	sTime = FormatDateTime(TimeSerial(0,gameTime,0),4)
+	Time_Cell.innerText = sTime
+end sub	
+rem -------------------------------------------------------------------------
+sub StartMusic
+	if MUSIC.MUSIC_ON.checked then
+		if AGENT.AGENT_MERLIN.checked then
+MC.EZPlaySection "http://www.microsoft.com/music/styles/AMADEUS.STY", "http://www.microsoft.com/music/styles/MINAEO.PER", 80, MC.C_Fill, "Classical", MC.S_Loopable, 2
+		else if agent.AGENT_ROBBY.checked then
+MC.EZPlaySection "http://www.microsoft.com/music/styles/MODRNIST.STY", "http://www.microsoft.com/music/styles/MODINT.PER", 80, MC.C_Intro, "Pomp", MC.S_Loopable, 1
+			else 
+MC.EZPlaySection "http://www.microsoft.com/music/styles/CHINA.STY", "http://www.microsoft.com/music/styles/MIPEDPT.PER", 80, MC.C_Intro, "India", MC.S_Loopable, 1
+			end if
+		end if
+	end if
+end sub
+rem -------------------------------------------------------------------------
+sub PlayRedSound
+	if MUSIC.MUSIC_ON.checked then
+		if agent.AGENT_MERLIN.checked then
+			MC.PlayMotif("String 2")
+		else if agent.AGENT_ROBBY.checked then
+				MC.PlayMotif("Bullet")
+			else ' Genie or no agent
+				MC.PlayMotif("Koto")
+			end if
+		end if
+	end if
+end sub
+rem -------------------------------------------------------------------------
+sub PlayBlueSound
+	if MUSIC.MUSIC_ON.checked then
+		if agent.AGENT_MERLIN.checked then
+			MC.PlayMotif("Flute")
+		else if agent.AGENT_ROBBY.checked then
+				MC.PlayMotif("Flare")
+			else ' Genie or no agent
+				MC.PlayMotif("Koto 2")
+			end if
+		end if
+	end if
+end sub
+rem -------------------------------------------------------------------------
+sub PlayBadMoveSound
+	if MUSIC.MUSIC_ON.checked then
+		if AGENT.AGENT_MERLIN.checked then
+			MC.PlayMotif("Stereo Cello")
+		else if agent.AGENT_ROBBY.checked then
+				MC.PlayMotif("Punctuate")
+			else ' Genie or no agent
+				MC.PlayMotif("Knock-knock")
+			end if
+		end if
+	end if
+end sub
+rem -------------------------------------------------------------------------
+rem -------------------------------------------------------------------------
+rem -------------------------------------------------------------------------
+rem -------------------------------------------------------------------------
+rem -------------------------------------------------------------------------
+-->
+</script>
+
+
+</head>
+
+<body>
+<div align="center"><center>
+
+<table border="0" width="80%">
+  <tr>
+    <td align="middle" colspan="5"><font size="7" face="Bauhaus 93">Lucas's Problem</font></td>
+  </tr>
+  <tr>
+    <td colSpan="5"><div align="right"><table border="0">
+      <tr>
+        <td align="right"><big>Time</big></td>
+        <td align="right" width="90%"></td>
+        <td align="right"><big>Moves</big></td>
+      </tr>
+      <tr>
+        <td align="right" id="TIME_CELL"></td>
+        <td align="right"></td>
+        <td align="right" id="MOVES_CELL"></td>
+      </tr>
+    </table>
+    </div></td>
+  </tr>
+  <tr>
+    <td width="5%"></td>
+    <td width="60%" colspan="4"><div align="left"><table border="0" id="GBoard" cellpadding="5" class="discNormal" onmouseover="CellMouseOver" onmouseout="CellMouseOut" onclick="CellClick">
+      <tr>
+        <td id="P1"><img src="red.jpg" alt="red" WIDTH="73" HEIGHT="73"></td>
+        <td id="P2"><img src="red.jpg" alt="red" WIDTH="73" HEIGHT="73"></td>
+        <td id="P3"><img src="red.jpg" alt="red" WIDTH="73" HEIGHT="73"></td>
+        <td id="P4"><img src="red.jpg" alt="red" WIDTH="73" HEIGHT="73"></td>
+        <td id="P5"><img src="black.jpg" alt="-OPEN-" WIDTH="73" HEIGHT="73"></td>
+        <td id="P6"><img src="blue.jpg" alt="blue" WIDTH="73" HEIGHT="73"></td>
+        <td id="P7"><img src="blue.jpg" alt="blue" WIDTH="73" HEIGHT="73"></td>
+        <td id="P8"><img src="blue.jpg" alt="blue" WIDTH="73" HEIGHT="73"></td>
+        <td id="P9"><img src="blue.jpg" alt="blue" WIDTH="73" HEIGHT="73"></td>
+      </tr>
+    </table>
+    </div></td>
+  </tr>
+  <tr>
+    <td colSpan="5"><font size="4">The Rules</font></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td width="60%" colspan="4"><font size="2" face="Arial">The goal, simply enough, is to
+    reverse the disk shown above, so the the Red ones are on the Right, and the Blue ones on
+    the left. &nbsp; However, a disk can only alone move into the empty square, and can only
+    move there by either sliding over to the adjecent square, or by hopping over a piece to
+    the empty square.&nbsp; Playing pieces which can be moved are outlined in Yellow as you
+    pass the mouse over them.</font></td>
+  </tr>
+  <tr>
+    <td colSpan="5"><font size="4">Controls</font></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td><img src="restart.jpg" alt="Restart" onclick="RestartGame" WIDTH="115" HEIGHT="48"></td>
+    <td><form id="MUSIC" name="MUSIC" onclicked="ChangeMusic">
+      <p><input type="radio" ID="MUSIC_ON" checked>Music<br>
+      <input type="radio" ID="MUSIC_OFF">No Music </p>
+    </form>
+    </td>
+    <td><form id="AGENT" NAME="AGENT" onClicked="ChangeAgent">
+      <p><input type="radio" NAME="AGENT" value="GENIE" ID="AGENT_GENIE">Genie<br>
+      <input type="radio" NAME="AGENT" value="ROBBY" ID="AGENT_ROBBY">Robby<br>
+      <input type="radio" NAME="AGENT" value="MERLIN" ID="AGENT_MERLIN" checked>Merlin<br>
+      <input type="radio" NAME="AGENT" value="OFF" ID="AGENT_OFF">no agent </p>
+    </form>
+    </td>
+    <td></td>
+    <td width="60%"></td>
+  </tr>
+  <tr>
+    <td colSpan="5"><font size="4">Under Construction.</font></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td width="60%" colspan="4"><font size="2" face="Arial">This page is still under
+    construction.&nbsp; The Game itself works, as does the <strong>Restart</strong> button.
+    &nbsp; The music should work, and be coordinated with the theme of the selected agent
+    (provided your have the right ActiveX control.&nbsp; Click <a href="../about.htm#required">here</a>
+    for more).&nbsp; However, the agent itself does quite work yet.&nbsp; That will come
+    soon.....</font></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td width="60%" colspan="4">Our friends have puzzled over Lucas's Problem&nbsp;<img src="../../cgi-bin/counter/counter.exe?link=lucas&amp;style=neat&amp;width=1" width="15" height="20">&nbsp; times.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td width="60%" colspan="4"></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td width="60%" colspan="4">
+	<!--webbot bot="Navigation" S-Type="arrows" S-Orientation="horizontal" S-Rendering="graphics" B-Include-Home="TRUE" B-Include-Up="TRUE" U-Page S-Target startspan --><!--webbot bot="Navigation" i-checksum="0" endspan --></td>
+  </tr>
+</table>
+</center></div>
+
+<p>Copyright &copy; 1998 <span title="james-dot-curran-at-gmail-dot-com" style="color:#2a9fd6">James M. Curran</span>. <br>
+All rights reserved.<br>
+Revised: <!--webbot bot="TimeStamp" s-type="EDITED" s-format="%B %d, %Y" startspan -->August 08, 2008<!--webbot bot="TimeStamp" i-checksum="21951" endspan -->.</p>
+
+<p>&nbsp;</p>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1066116-2";
+urchinTracker();
+</script>
+</body>
+</html>

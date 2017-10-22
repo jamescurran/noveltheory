@@ -1,0 +1,169 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+
+<head>
+<meta name="GENERATOR" content="Microsoft FrontPage 6.0">
+<title>Key Handlers Revisted</title>
+
+<meta name="Microsoft Theme" content="blueprnt 011">
+</head>
+
+<body background="../_themes/blueprnt/blutextb.gif" bgcolor="#FFFFFF" text="#003399" link="#3366FF" vlink="#9900FF" alink="#000066"><!--mstheme--><font face="century gothic,arial,helvetica">
+
+<p align="center">
+<!--webbot bot="Navigation" S-Type="banner" S-Rendering S-Orientation B-Include-Home B-Include-Up U-Page S-Target startspan --><img src="_derived/keys.htm_cmp_blueprnt010_bnr.gif" width="600" height="60" border="0" alt="Key Handlers Revisted"><!--webbot bot="Navigation" i-checksum="62402" endspan --><br>
+<font size="5"><em>or</em></font><font size="3"><br>
+</font><font size="5">&quot;Why Encapsulation is Our Friend&quot;</font></p>
+
+<p align="center"><font size="5">
+<!--webbot bot="Navigation" S-Type="arrows" S-Orientation="horizontal" S-Rendering="graphics" B-Include-Home="TRUE" B-Include-Up="TRUE" U-Page S-Target startspan --><script language="JavaScript"><!--
+MSFPhover = 
+  (((navigator.appName == "Netscape") && 
+  (parseInt(navigator.appVersion) >= 3 )) || 
+  ((navigator.appName == "Microsoft Internet Explorer") && 
+  (parseInt(navigator.appVersion) >= 4 ))); 
+function MSFPpreload(img) 
+{
+  var a=new Image(); a.src=img; return a; 
+}
+// --></script><script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav1n=MSFPpreload("../_derived/back_cmp_blueprnt010_back.gif"); MSFPnav1h=MSFPpreload("../_derived/back_cmp_blueprnt010_back_a.gif"); }
+// --></script><a href="../Iterators/default.htm" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav1'].src=MSFPnav1h.src" onmouseout="if(MSFPhover) document['MSFPnav1'].src=MSFPnav1n.src"><img src="../_derived/back_cmp_blueprnt010_back.gif" width="100" height="20" border="0" alt="Back" align="middle" name="MSFPnav1"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav2n=MSFPpreload("../_derived/home_cmp_blueprnt010_home.gif"); MSFPnav2h=MSFPpreload("../_derived/home_cmp_blueprnt010_home_a.gif"); }
+// --></script><a href="../" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav2'].src=MSFPnav2h.src" onmouseout="if(MSFPhover) document['MSFPnav2'].src=MSFPnav2n.src"><img src="../_derived/home_cmp_blueprnt010_home.gif" width="100" height="20" border="0" alt="Home" align="middle" name="MSFPnav2"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav3n=MSFPpreload("../_derived/up_cmp_blueprnt010_up.gif"); MSFPnav3h=MSFPpreload("../_derived/up_cmp_blueprnt010_up_a.gif"); }
+// --></script><a href="default.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav3'].src=MSFPnav3h.src" onmouseout="if(MSFPhover) document['MSFPnav3'].src=MSFPnav3n.src"><img src="../_derived/up_cmp_blueprnt010_up.gif" width="100" height="20" border="0" alt="Up" align="middle" name="MSFPnav3"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav4n=MSFPpreload("../_derived/next_cmp_blueprnt010_next.gif"); MSFPnav4h=MSFPpreload("../_derived/next_cmp_blueprnt010_next_a.gif"); }
+// --></script><a href="mvp.htm" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav4'].src=MSFPnav4h.src" onmouseout="if(MSFPhover) document['MSFPnav4'].src=MSFPnav4n.src"><img src="../_derived/next_cmp_blueprnt010_next.gif" width="100" height="20" border="0" alt="Next" align="middle" name="MSFPnav4"></a><!--webbot bot="Navigation" i-checksum="45808" endspan --></font></p>
+
+<p><font size="3"><em>[Note: This was originally written for &quot;FYI&quot;, the internal
+newsletter for the worldwide software engineering departments of Dendrite International]</em></font></p>
+
+<p><font size="3">As I was reading Rob's article in the last FYI about Key handlers, one
+thing that struck me was how sloppy a function </font><font size="3" face="Courier New">tc_getKEY</font><font size="4" face="Courier New">()</font><font size="3"> was:</font></p>
+
+<!--mstheme--></font><pre><font size="3" face="Courier New">KEY pascal tc_getKEY(void)
+{
+	KEY	key;
+	if (getKEY_handler != NULL)
+		return(*getKEY_handler)();
+
+	for(;;)
+	{
+		if ( (key= tc_popKEY()) == 0)
+			key = _tc_getKEY();
+
+		if (KEY_handler == NULL || (*KEY_handler)(&amp;key) )
+			return(key);
+	}
+}</font></pre><!--mstheme--><font face="century gothic,arial,helvetica">
+
+<p><font size="3">Just look at it -- It has two separate </font><font size="3" face="Courier New">return</font><font size="3"> statements, <i>and</i> an infinite loop. I
+felt obligated to write a cleaner version. The first thing I noticed was that the part
+inside the </font><font size="3" face="Courier New">for()</font><font size="3"> loop is
+obviously the standard Get Key Handler, and that the function pointer </font><font size="3" face="Courier New">getKEY_handler </font><font size="3">is used as a flag
+switching between &quot;use standard get key&quot; and &quot;use special get key&quot;.
+Now, let us imagine us pulling that loop out into a separate function. Then </font><font size="3" face="Courier New">tc_getKEY() </font><font size="3">could be reduced to just:</font></p>
+
+<!--mstheme--></font><pre><font size="3" face="Courier New">KEY pascal tc_getKEY(void)
+{
+	KEY	key;
+
+	if (getKEY_handler != NULL)
+		return(*getKEY_handler)();
+	else
+		return(tc_STDgetKEY());
+}</font></pre><!--mstheme--><font face="century gothic,arial,helvetica">
+
+<p><font size="3">Now, imagine what would happen if we assigned </font><font size="3" face="Courier New">tc_STDgetKEY</font><font size="3"> to </font><font size="3" face="Courier New">getKEY_handler</font><font size="3">. Obviously, then, </font><font size="3" face="Courier New">tc_getKEY() </font><font size="3">would call the standard Get
+Key function, just as it would do if </font><font size="3" face="Courier New">getKEY_handler
+</font><font size="3">were </font><font size="3" face="Courier New">NULL</font><font size="3">. So, if we could replace every instance where we set </font><font size="3" face="Courier New">getKEY_handler</font><font size="3"> to </font><font size="3" face="Courier New">NULL</font><font size="3">, with it being set to </font><font size="3" face="Courier New">tc_STDgetKEY</font><font size="3"> instead, we could then reduce </font><font size="3" face="Courier New">tc_getKEY()</font><font size="3"> to just :</font></p>
+
+<p>&nbsp;</p>
+
+<!--mstheme--></font><pre><font size="3" face="Courier New">KEY pascal tc_getKEY(void)
+{
+	return(*getKEY_handler)();
+}</font></pre><!--mstheme--><font face="century gothic,arial,helvetica">
+
+<p><font size="3">Therein lies the rub. The &quot;official documented standard&quot; (such
+as it is) way to disable a special get key handler is to assign </font><font size="3" face="Courier New">NULL</font><font size="3"> to </font><font size="3" face="Courier New">getKEY_handler</font><font size="3">. For us to change that, we would have to go through the source code and make
+sure the every time a special get key is removed, it's set to </font><font size="3" face="Courier New">tc_STDgetKEY</font><font size="3"> instead of </font><font size="3" face="Courier New">NULL</font><font size="3">. And, if we miss one, the program dies --
+violently. </font></p>
+
+<p><font size="3">The problem is that the very existence of the variable </font><font size="3" face="Courier New">getKEY_handler</font><font size="3"> is what's technically
+known as a &quot;grubby implementation detail&quot; and should not be a concern of the
+people calling the function.</font></p>
+
+<p><font size="3">OK, so how should we have done this? Well, the first thing one should
+realize about the original function, is that while </font><font size="3" face="Courier New">getKEY_handler</font><font size="3"> is &quot;owned&quot; by </font><font size="3" face="Courier New">tc_getKEY()</font><font size="3">, <i>anyone</i> can modify
+it. In fact, everyone is <i>expected</i> to modify it. That should be sending up giant red
+flags. The first rule of encapsulation: &quot;Never let anyone else directly touch your
+data&quot;. The sensible way to make such a change is through access functions, such as:</font></p>
+
+<!--mstheme--></font><pre><font size="3" face="Courier New">void	installGetKeyHandler(KEY (*newHandler)(void))
+{
+	getKEY_handler = newHandler;
+}
+
+void removeGetKeyHandler(void)
+{
+	getKEY_handler = NULL;
+}</font></pre><!--mstheme--><font face="century gothic,arial,helvetica">
+
+<p><font size="3">Then, whenever someone wanted to install a new keyboard handler, they
+would just call </font><font size="3" face="Courier New">installGetKeyHandler()</font><font size="3">. To remove it, they call </font><font size="3" face="Courier New">removeGetKeyHandler()</font><font size="3">. And, if we ever want to change any of those &quot;grubby implementation
+details&quot;, say to replace the </font><font size="3" face="Courier New">NULL</font><font size="3"> with </font><font size="3" face="Courier New">tc_STDgetKEY</font><font size="3">,
+no problem -- we just change them in one spot, and <u>everything</u> else remains the
+same. </font></p>
+
+<p><font size="3">&quot;But wait,&quot; you say, isn't it more efficient to change the
+variable directly rather than waste time calling a function to change it? Again, no
+problem, just let the compiler do the work for you :</font></p>
+
+<!--mstheme--></font><pre><font size="3" face="Courier New">#define tc_getKEY()	(*getKEY_handler)()
+
+#define installGetKeyHandler(newGKH) \
+		getKEY_handler = newGKH</font></pre><!--mstheme--><font face="century gothic,arial,helvetica"><!--mstheme--></font><pre><font size="3" face="Courier New">#define removeGetKeyHandler()	\
+		installGetKeyHandler(tc_STDgetKEY)</font></pre><!--mstheme--><font face="century gothic,arial,helvetica">
+
+<p><font size="3">Of course, if you're using C++, you don't need to use the proprcessor at
+all, just define the functions as </font><font size="3" face="Courier New">inline </font><font size="3">and put them in a header file.</font></p>
+
+<p><font size="3">Now, installing &amp; removing a function is just a fast as it ever was,
+but now, we have the ability to make modifications to the design. For example, we could
+change </font><font size="3" face="Courier New">installGetKeyHandler()</font><font size="3">, to make sure one special handler is not already in effect before setting a new
+one. </font></p>
+
+<p><font size="3">Or at least, we &quot;could&quot; have done that, had this been designed
+properly to start with, but trying to change it as it exists now would be a major
+undertaking. All because, apparently, the programmer who designed this was too busy typing
+away to stop and think for two minutes on how it should be designed.</font></p>
+
+<!--msthemeseparator--><p align="center"><img src="../_themes/blueprnt/bluhorsa.gif" width="600" height="10"></p>
+
+<p><font size="4">Copyright &copy; 1994, James M. Curran </font></p>
+
+<p>
+<!--webbot bot="Navigation" S-Type="arrows" S-Orientation="horizontal" S-Rendering="graphics" B-Include-Home="TRUE" B-Include-Up="TRUE" U-Page S-Target startspan --><script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav5n=MSFPpreload("../_derived/back_cmp_blueprnt010_back.gif"); MSFPnav5h=MSFPpreload("../_derived/back_cmp_blueprnt010_back_a.gif"); }
+// --></script><a href="../Iterators/default.htm" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav5'].src=MSFPnav5h.src" onmouseout="if(MSFPhover) document['MSFPnav5'].src=MSFPnav5n.src"><img src="../_derived/back_cmp_blueprnt010_back.gif" width="100" height="20" border="0" alt="Back" align="middle" name="MSFPnav5"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav6n=MSFPpreload("../_derived/home_cmp_blueprnt010_home.gif"); MSFPnav6h=MSFPpreload("../_derived/home_cmp_blueprnt010_home_a.gif"); }
+// --></script><a href="../" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav6'].src=MSFPnav6h.src" onmouseout="if(MSFPhover) document['MSFPnav6'].src=MSFPnav6n.src"><img src="../_derived/home_cmp_blueprnt010_home.gif" width="100" height="20" border="0" alt="Home" align="middle" name="MSFPnav6"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav7n=MSFPpreload("../_derived/up_cmp_blueprnt010_up.gif"); MSFPnav7h=MSFPpreload("../_derived/up_cmp_blueprnt010_up_a.gif"); }
+// --></script><a href="default.asp" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav7'].src=MSFPnav7h.src" onmouseout="if(MSFPhover) document['MSFPnav7'].src=MSFPnav7n.src"><img src="../_derived/up_cmp_blueprnt010_up.gif" width="100" height="20" border="0" alt="Up" align="middle" name="MSFPnav7"></a> <script language="JavaScript"><!--
+if(MSFPhover) { MSFPnav8n=MSFPpreload("../_derived/next_cmp_blueprnt010_next.gif"); MSFPnav8h=MSFPpreload("../_derived/next_cmp_blueprnt010_next_a.gif"); }
+// --></script><a href="mvp.htm" language="JavaScript" onmouseover="if(MSFPhover) document['MSFPnav8'].src=MSFPnav8h.src" onmouseout="if(MSFPhover) document['MSFPnav8'].src=MSFPnav8n.src"><img src="../_derived/next_cmp_blueprnt010_next.gif" width="100" height="20" border="0" alt="Next" align="middle" name="MSFPnav8"></a><!--webbot bot="Navigation" i-checksum="39371" endspan --></p>
+
+<h5>Copyright &copy; 1997 <span title="james-dot-curran-at-gmail-dot-com" style="color:#2a9fd6">James M. Curran</span>. <br>
+All rights reserved.<br>
+Revised: <!--webbot bot="TimeStamp" s-type="EDITED" s-format="%B %d, %Y" startspan -->December 23, 2006<!--webbot bot="TimeStamp" i-checksum="39480" endspan -->.</h5>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1066116-2";
+urchinTracker();
+</script>
+
+<!--mstheme--></font></body>
+</html>

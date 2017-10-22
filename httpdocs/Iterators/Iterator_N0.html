@@ -1,0 +1,199 @@
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="../content/bootstrap-readable.min.css">
+	<title>Iterator of the Week</title>
+</head>
+
+<body>
+	<div id="NavBar" style="height: 56px;"></div>
+
+	<div class="container-fluid">
+		<div class="row">
+			<div class="col-sm-4 col-sm-offset-4">
+				<h1>Iterator of the Week</h1>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-sm-8 col-sm-offset-2">
+				<p>
+					This is on going series of articles showcasing
+different uses for STL style iterators in C++. All source code presented here
+is copyright 1998-2002 James M. Curran, but may be used freely. All comment and suggestion are welcome.
+				</p>
+				<pre>
+=================================================
+#0 - A Circular Iterator.
+=================================================
+</pre>
+				<p>
+					The common usage of an iterator is to have it start at the
+beginning and progress to the end. But
+what if you don’t want to get off the roller coaster? What if you want through
+the container over and over again, just like a circular buffer. For that, we need a “circular” iterator.
+				</p>
+
+				<p>
+					First of all, we are going to want to use it
+for many different types of containers, so it’s going to have to be a template.
+(Even if we only want to use it for, say, vectors, the compiler still considers
+vector&lt;int&gt; and vector&lt;string&gt; different types, so we’ll still need
+to templatize the iterator.)
+				</p>
+				<pre>
+template&lt;typename T&gt;
+
+class const_circular_iter : public std::iterator&lt;std::forward_iterator_tag, T::value_type&gt;
+{
+</pre>
+
+				<p>
+					std::iterator&lt;&gt; base class is used to tell the
+compiler that this iterator has all the abilities of a forward iterator, and
+can be used wherever one is required. 
+The class is called “const_circular_iter” because we can only read
+values from it; we cannot modify the container using this iterator. (We’ll get
+to a modifiable circular iterator in a future article)
+				</p>
+				<pre>
+protected:
+       T::iterator   begin;
+       T::iterator   end;
+
+       T::iterator   iter;
+</pre>
+				<p>
+					Now, clearly the principle behind this is that we act just
+like a normal iterator, until the point where we reach the end, where we jump
+back to the beginning. So, clearly, we are going to need to know, where the end is, where the beginning is, and where
+we are now. These three iterators handle that.   You might think we can get by without begin &amp; end, if we
+hold a reference to the container we are iterating through.  True, but that limits us to step completely
+through the container. This way we can loop over a few elements in the middle of a large container.  Further, this allows us to iterators that
+don’t point into a container. We’ll get do some of them in a future article as well.
+				</p>
+
+				<p>
+					And yes, I did cringe over making data elements protected
+instead of private, but we will soon be getting to deriving the modifiable
+circular iterator from this, and that is so tightly linked to this that
+avoiding using protected would cause a lot of pointless extra work.
+				</p>
+				<pre>
+public:
+       const_circular_iter(T&amp; t) : iter(t.begin()), begin(t.begin()), end(t.end()) {};
+
+       const_circular_iter(T::iterator b, T::iterator e) : iter(b), begin(b), end(e) {};
+</pre>
+				<p>
+					Few classes can get by without constructors, and here are
+ours. We can initialize it with the container we will be loop over, or with just iterators to the beginning and
+end.
+				</p>
+				<pre>
+const_circular_iter&lt;T&gt;&amp; operator++()
+{     
+       ++iter;
+
+       if (iter == end)
+              iter = begin;
+
+       return(*this);
+}
+</pre>
+				<p>
+					Here, finally, we reach the heart of the class: the prefix
+increment operator. It’s operation is
+quite obvious. Increment the internal
+iterator; when we reach the end, point back to the beginning.  That’s it. 
+From here on, the rest is pretty much just boilerplate and buck passing.
+				</p>
+				<pre>
+const_circular_iter&lt;T&gt; operator++(int)
+{
+       const_circular_iter&lt;T&gt; t=*this;
+
+       ++(*this);
+
+       return(t);
+
+}
+
+const T::value_type operator*() const 
+
+       {return (*iter);}
+
+bool operator==(const const_circular_iter&lt;T&gt;&amp; rhs) const
+
+       {return (iter ==rhs.iter);}
+
+bool operator!=(const const_circular_iter&lt;T&gt;&amp;   rhs) const 
+       {return !operator==(rhs); }
+
+};
+</pre>
+				<p>
+					The postfix increment operator delegates much of its work to the prefix increment. The dereference operator passes its work onto the internal iterator dereference operator; and the inequity operator uses the equity operator, and we’re done.
+				</p>
+
+				<pre>
+#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &quot;circular.h&quot;
+
+using namespace std;
+
+int main(int argc, char* argv[])
+{
+       vector&lt;int&gt; v;
+
+       v.push_back(1);
+       v.push_back(2);
+       v.push_back(3);
+
+       const_circular_iter&lt;vector&lt;int&gt; &gt;out (v);     // or  “out(v.begin(), v.end());”
+
+       cout &lt;&lt; *out++;
+       cout &lt;&lt; *out++;
+       cout &lt;&lt; *out++;
+       cout &lt;&lt; *out++;
+       cout &lt;&lt; *out ++ &lt;&lt; endl;
+
+       return 0;
+}
+</pre>
+				<p>This will print “12312”.</p>
+
+				<p>
+					Now you may be asking, “If we are going to create a
+modifiable circular iterator, why are we wasting our time now with a <i>non</i>-modifiable
+one?”Well, sometimes, the underlying iterators is so opposed to being used to modify what it points to, it won’t even compile
+the modifiable template. What kind of iterator is this? Remember when I said
+some iterators don’t point into containers? 
+Stay tuned.
+				</p>
+
+				<hr>
+
+				<p>
+					You can download the full source code from here.  
+					<a href="circular.h">Circular.h (3KB)</a>
+				</p>
+
+				<hr>
+			</div>
+		</div>
+	</div>
+	Copyright &copy; 2000 <span title="james-dot-curran-at-gmail-dot-com" style="color: #2a9fd6">James M. Curran</span>.
+					<br>
+	All rights reserved.<br>
+	Revised: 14-Apr-2014.
+				</p>
+				<script type="text/javascript" src="../scripts/jquery-3.1.1.min.js"></script>
+	<script type="text/javascript" src="../scripts/bootstrap.min.js"></script>
+	<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+	<script type="text/javascript">
+		$("#NavBar").load("../NavBar.html");
+		_uacct = "UA-1066116-2";
+		urchinTracker();
+	</script>
+</body>
+</html>

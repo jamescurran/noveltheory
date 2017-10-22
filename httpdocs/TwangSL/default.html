@@ -1,0 +1,81 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+<head>
+	<title>&quot;Twang&quot; for Silverlight</title>
+	<link rel="stylesheet" type="text/css" href="../content/bootstrap-cyborg.min.css">
+</head>
+<body>
+	<div id="NavBar" style="height:56px;"></div>
+	<div align="center">
+		<img src="../images/twang.gif" width="160" height="80" style="text-align: center" />
+	</div>
+
+	<div class="container-fluid">
+		<div class="row">
+			<div class="col-sm-4">
+				<p>
+					<em>Twang </em>is a graphical simulation of the harmonic motion of a vibrating string.
+		The flickering line in the center is the string in question. To &quot;pluck&quot;
+		the string, click on either of the double-arrow buttons at the top. You can hold
+		the button down to create a longer disturbance in the string's vibration. (The center
+		button stops &amp; starts the vibrations)
+				</p>
+				<p>The disturbance travels along the string and bounces off the top &amp; bottom.</p>
+				<p>The string has no friction and will continue to vibrate until reset.</p>
+				<p>
+					As you will see, plucking always gives a mixture of harmonics. For a more elegant
+		look, you can plot pure or mixed harmonics. Simply enter up to three values in the
+		fields at the bottom of the display, and click &quot;Set Harmonics&quot;.
+				</p>
+			</div>
+			<div id="silverlightControlHost" class="col-sm-5">
+				<object data="data:application/x-silverlight-2," type="application/x-silverlight-2"
+					width="400" height="400">
+					<param name="source" value="Twang.xap" />
+					<param name="onError" value="onSilverlightError" />
+					<param name="background" value="white" />
+					<param name="minRuntimeVersion" value="4.0.50826.0" />
+					<param name="autoUpgrade" value="true" />
+					<a href="http://go.microsoft.com/fwlink/?LinkID=149156&v=4.0.50826.0" style="text-decoration: none">
+						<img src="http://go.microsoft.com/fwlink/?LinkId=161376" alt="Get Microsoft Silverlight"
+							style="border-style: none" />
+					</a>
+				</object>
+				<iframe id="_sl_historyFrame" style="visibility: hidden; height: 0px; width: 0px; border: 0px"></iframe>
+			</div>
+			<div class="col-sm-3">
+				<p>
+					Values in the range [1-20] give the best looking waveforms. The harmonics are hard
+		to recognize beyond about 50, and the pixel resolution gives a Nyquist frequency
+		of this applet to be about 150. Above that frequency, harmonics cannot be correctly
+		rendered on the screen.
+				</p>
+				<p>
+					&quot;Twang&quot; is based on the article &quot;<em>The Vibrating String - A Simulation
+			of Motion</em>&quot; by William E. Bennett, published in the <strong>Creative Computer</strong>
+					magazine, June 1980, pg. 114pp
+				</p>
+			</div>
+		</div>
+	</div>
+
+	<p />
+	<p />
+	<h5>Copyright &copy; 2011 <span title="james-dot-curran-at-gmail-dot-com" style="color: #2a9fd6">James M. Curran</span>.
+		<br>
+		All rights reserved.<br />
+	</h5>
+	<p>
+		&nbsp;
+	</p>
+	<script src="../bower_components/jQuery/dist/jquery.min.js"></script>
+	<script type="text/javascript" src="../scripts/bootstrap.min.js"></script>
+	<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+	</script>
+	<script type="text/javascript">
+		$("#NavBar").load("../NavBar.html");
+		_uacct = "UA-1066116-2";
+		urchinTracker();
+	</script>
+</body>
+</html>
