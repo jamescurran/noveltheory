@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<title>Steampunk Food generator</title>
+	<style>
+		.meal { text-align: center; font-size: larger; font-weight: bold; font-style: italic; margin: 2em 2em 2em 2em;}
+		.center {
+			text-align: center;
+		}
+	</style>
+	<script type="text/javascript">
+		var adjs = ["sweet", "salty", "gin-soaked", "absinthe-induced", "decadent", "Neo-Victorian"];
+
+		var nouns1 = ["crumpets", "pastries", "desserts", "sandwiches", "concoctions"];
+
+		var nouns2 = ["chocolate", "bacon", "motor oil", "steam", "lavender", "carnivorous flowers"];
+
+		var activities = ["breakfast", "bacon", "eggs", "supper", "drinking", "dining", "entertaining"];
+
+		function getSentence()
+		{
+			var adj = PickWord(adjs);
+			var noun1 = PickWord(nouns1);
+			var noun2 = PickWord(nouns2);
+			var activity = PickWord(activities);
+	
+			var sentence = "Steampunks love " +adj +" " + noun1 + "  combining " + noun2 +  " with " + activity + ".";
+			return sentence;
+		}
+
+		function PickWord(words)
+		{
+			var rnd =Math.floor(Math.random()*words.length);
+			return words[rnd];
+		}
+		
+	</script>
+</head>
+<body onload="DisplaySentence()">
+
+	<h1>What's to Eat?</h1>
+<div class="meal" id="food"></div>
+<div class="center" onclick="DisplaySentence()">Try Again?</div>
+	
+<script type="text/javascript">
+	function DisplaySentence()
+	{
+		var sentence = getSentence();
+		document.getElementById("food").innerHTML = sentence;
+
+	}
+</script>
+</body>
+</html>
+
+
