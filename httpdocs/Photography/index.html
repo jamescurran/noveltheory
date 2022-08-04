@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<title></title>
+	<link rel="stylesheet" href="../Content/bootstrap-slate.min.css" />
+	<link rel="stylesheet" href="http://blueimp.github.io/Gallery/css/blueimp-gallery.min.css" />
+	<link rel="stylesheet" href="../Content/bootstrap-image-gallery.min.css" />
+
+<style>
+	/*   https://codepen.io/scottzirkel/pen/yNxNME  */
+.hr-text {
+  line-height: 1em;
+  position: relative;
+  outline: 0;
+  border: 0;
+  color: black;
+  text-align: center;
+  height: 1.5em;
+  opacity: .5;
+  margin: 7px 0 7px 0
+}
+.hr-text:before 
+{
+    content: '';
+    /* use the linear-gradient for the fading effect
+    // use a solid background color for a solid bar  */
+    background: linear-gradient(to right, transparent, #818078, transparent);
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 100%;
+    height: 1px;
+  }
+  .hr-text:after 
+  {
+    content: attr(data-content);
+    position: relative;
+    display: inline-block;
+    color: black;
+
+    padding: 0 0em;
+    line-height: 1.5em;
+    /* this is really the only tricky part, you need to specify the background color of the container element...
+	Can't use "transparent or line will show thru*/
+    color: #818078;
+    background-color:rgb(39, 43, 48);
+  }
+
+  ul li {margin-left: -20px;}
+	
+</style>
+
+</head>
+<body>
+	<div id="NavBar" style="height: 56px;" class="sticky-top"></div>
+
+
+
+	<div class="container-fluid">
+		<div class="row">
+			<div class="col-sm-7 col-sm-offset-1">
+				<h1  class="display-1">Photography Gallery</h1>
+			</div>
+		</div>
+	
+			<div class="row">
+			<div class="col-sm-8 col-sm-offset-1">
+				<ul class="nav nav-tabs" id="tabGallery">
+					<li id="tab-photo365" class="active"><a href="#photo365">#Photo365</a></li>
+					<li id="tab-rock"><a href="#rock">Rock Band</a></li>
+					<li id="tab-models"><a href="#models">Models</a></li>
+					<li id="tab-film"><a href="#film">The Film Years</a></li>
+<!--					<li id="tab-art"><a href="#art">Art (NSFW)</a></li>  -->
+				</ul>
+				I have been shooting photographs (mainly performances and street scenes) on and off for over 25 years. I am looking to expand my photography into more studio and model work.
+I will always require a signed model release (ASMP standard form) before the shoot, and I'll provide everyone involved a personal use license for the images I deliver.
+Willing to work TFP and I am flexible with themes.
+				<h3 id="desc"></h3>				
+				<form class="form-inline">
+					<div class="form-group">
+						<button id="image-gallery-button" type="button" class="btn btn-primary btn-lg">
+							<i class="glyphicon glyphicon-picture"></i>
+							Launch Image Gallery
+						</button>
+					</div>
+				</form>
+
+				<!-- The Bootstrap Image Gallery lightbox, should be a child element of the document body -->
+				<div id="blueimp-gallery" class="blueimp-gallery">
+					<!-- The container for the modal slides -->
+					<div class="slides"></div>
+					<!-- Controls for the borderless lightbox -->
+					<h3 class="title"></h3>
+					<a class="prev">‹</a>
+					<a class="next">›</a>
+					<a class="close">×</a>
+					<a class="play-pause"></a>
+					<ol class="indicator"></ol>
+					<!-- The modal dialog, which will be used to wrap the lightbox content -->
+					<div class="modal fade">
+						<div class="modal-dialog">
+							<div class="modal-content">
+								<div class="modal-header">
+									<button type="button" class="close" aria-hidden="true">&times;</button>
+									<h4 class="modal-title"></h4>
+								</div>
+								<div class="modal-body next"></div>
+								<div class="modal-footer">
+									<button type="button" class="btn btn-default pull-left prev">
+										<i class="glyphicon glyphicon-chevron-left"></i>
+										Previous
+									</button>
+									<button type="button" class="btn btn-primary next">
+										Next
+						<i class="glyphicon glyphicon-chevron-right"></i>
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="links"> 
+				</div>
+			</div>
+			<div class="col-sm-2">
+				<hr class="hr-text" data-content="Gallary shows" />
+				<img src="/images/Artfront.png" />
+				<ul>
+					<li><a href="https://www.wethepeopleartshow.com/">"We The People" Art Show</a> Virtual Gallery! October 12th 2020 - NJ, NYC</li>
+					<li><a href="https://artfrontgalleries.com/virtual_galleries/heliotrope-turning-toward-the-light-curated-by-kymba-nijuck/">Heliotrope: Turning Toward the Light</a> Virtual Gallery!</li>
+					<li><a href="https://www.facebook.com/events/587106855158035/">Femme Fatale</a> October 18th - November 8th 2019  <a href="https://www.amazon.com/dp/1689303689?ref_=pe_3052080_397514860">(Catalog)</a></li>
+					<li><a href="https://www.facebook.com/events/626059611136344/">Black &amp; White Erotica</a> July 19 - August  9th 2019</li>
+					<li><a href="https://www.facebook.com/events/302651816993649/">Dishabille</a> September 28th - Octover 12th 2018</li>
+				</ul>
+						<hr class="hr-text" data-content="Online Gallaries" />
+						<p>For more risqué work, see this sites below.</p>
+				<a href="https://modelsociety.com/Photographer/James-Curran"><img src="/images/ModelSociety.png"></a>
+				<hr class="hr-text" />
+				<a href="https://www.eyeem.com/u/jamescurran1">
+					<svg  width="108" height="34" viewBox="0 0 108 34">
+						<path d="m25.645 4.734-3.847 10.735L17.78 4.734h-4.124l6.131 15.18L17.023 27h4.026l2.8-7.44 5.74-14.826h-3.944ZM3.866 3.454h8.231V0H0v19.578h12.222v-3.453H3.866v-5.12h8.356V7.678H3.866V3.455Zm38.23 4.08c-.644-.98-1.46-1.697-2.451-2.153-.989-.454-2.1-.682-3.335-.682-2.079 0-3.77.673-5.071 2.018-1.303 1.345-1.955 3.28-1.955 5.8 0 2.69.722 4.633 2.165 5.828 1.443 1.194 3.108 1.791 4.996 1.791 2.287 0 4.066-.72 5.338-2.137.815-.89 1.273-1.747 1.374-2.644H39.37a2.5 2.5 0 0 1-.763 1.015c-.53.445-1.214.675-2.06.675-.797 0-1.477-.178-2.044-.542-.931-.587-1.427-1.66-1.484-3.066H43.35c.02-1.28-.022-2.222-.122-2.891-.173-1.142-.55-2.147-1.132-3.012Zm-8.987 3.343c.135-.896.465-1.677.989-2.23.523-.555 1.261-.82 2.213-.82.876 0 1.608.244 2.2.767.59.523.921 1.259.988 2.283h-6.39Zm46.758-2.4c-.139-.74-.408-1.363-.806-1.87-.494-.622-1.047-1.059-1.653-1.308a4.826 4.826 0 0 0-1.848-.374c-.936 0-1.788.202-2.55.602-.72.4-1.322 1.028-1.81 1.882a4.266 4.266 0 0 0-1.222-1.75c-.667-.49-1.545-.734-2.627-.734-1.146 0-2.087.285-2.808.855-.409.32-.813.86-1.312 1.617V5.246h-3.615v14.589h3.741V11.04c0-.792.124-1.389.326-1.789.363-.703 1.087-1.055 2.144-1.055.912 0 1.548.35 1.86 1.055.173.391.283 1.02.283 1.882v8.7h3.74v-8.7c0-.649.08-1.206.281-1.668.39-.873 1.088-1.31 2.111-1.31.887 0 1.502.339 1.83 1.015.175.357.27.811.27 1.362v9.302h3.773L80 10.644c-.002-.944-.047-1.678-.133-2.167Zm-30.48-5.022h8.356V0H45.52v19.578h12.348v-3.453h-8.48v-5.12h8.48V7.678h-8.48V3.455ZM32.904 32.13c-.356 0-.647-.082-.873-.246a1.792 1.792 0 0 1-.533-.65 3.49 3.49 0 0 1-.262-.837 4.763 4.763 0 0 1-.077-.817c0-.354.022-.686.068-.994.051-.308.139-.58.261-.817.123-.236.298-.42.524-.551.233-.138.53-.207.892-.207.407 0 .769.111 1.086.335.316.223.565.528.746.915.181.387.272.827.272 1.32 0 .491-.094.931-.282 1.318-.187.38-.44.683-.756.906a1.846 1.846 0 0 1-1.066.325Zm-.194-.748c.297 0 .559-.076.785-.227.226-.157.404-.37.533-.64.136-.275.204-.587.204-.935 0-.525-.133-.958-.398-1.3-.265-.347-.64-.52-1.124-.52-.323 0-.595.078-.815.235a1.39 1.39 0 0 0-.484.64 2.627 2.627 0 0 0-.155.945c0 .328.051.63.155.906.11.269.271.485.484.65.214.163.485.246.815.246Zm-1.454-6.241v5.906c0 .118-.01.276-.03.472a21.46 21.46 0 0 1-.038.512h-.708v-6.89h.776ZM35.418 27.11h.834l1.735 4.724-.678.197-1.89-4.922Zm4.508 0L37.221 34h-.843l1.173-2.658 1.551-4.233h.824ZM43.222 25.495h6.652v1.099h-6.652v-1.099Zm2.682.96H47.2v5.447h-1.296v-5.447ZM52.163 32.01a2.693 2.693 0 0 1-1.311-.321 2.42 2.42 0 0 1-.935-.901 2.782 2.782 0 0 1 0-2.7c.23-.38.559-.689.95-.895.42-.219.888-.33 1.36-.321.56 0 1.01.113 1.351.34.337.224.597.547.746.927.16.416.24.86.234 1.307-.001.3-.046.6-.134.886-.09.3-.233.581-.42.832a2.07 2.07 0 0 1-.741.614c-.344.163-.72.243-1.1.232Zm.41-.99c.341.009.681-.059.995-.198.264-.114.487-.307.642-.552.155-.245.233-.532.225-.824.01-.302-.07-.6-.229-.857a1.437 1.437 0 0 0-.644-.534 2.44 2.44 0 0 0-.99-.183c-.54 0-.959.143-1.258.43a1.508 1.508 0 0 0-.448 1.144c-.007.29.068.577.214.826.147.234.354.422.6.543.277.14.583.21.892.205Zm1.862-4.042h1.267v4.924h-1.18a12.652 12.652 0 0 1-.067-.679 8.694 8.694 0 0 1-.02-.583v-3.662ZM56.86 25h1.263v6.902h-1.267L56.86 25ZM63.757 30.267h1.229c-.05.335-.194.648-.414.902a2.27 2.27 0 0 1-.913.624c-.45.163-.926.24-1.404.228a4.172 4.172 0 0 1-1.638-.296 2.505 2.505 0 0 1-1.111-.876 2.36 2.36 0 0 1-.4-1.386 2.442 2.442 0 0 1 .39-1.4 2.477 2.477 0 0 1 1.087-.886 4.025 4.025 0 0 1 1.634-.306 3.636 3.636 0 0 1 1.59.306c.406.192.735.518.934.925.206.413.293.94.26 1.58h-4.623c.032.248.128.482.278.679.163.213.378.38.624.485.296.126.615.187.935.18.349.01.695-.062 1.01-.214.241-.104.432-.3.532-.545Zm-1.603-2.416a1.93 1.93 0 0 0-1.141.312c-.272.18-.472.452-.565.768h3.3a1.055 1.055 0 0 0-.464-.787c-.276-.195-.651-.293-1.126-.293h-.004ZM65.944 26.978h1.264V31.9H65.94l.004-4.923Zm3.52-.109c.281-.003.56.037.83.118.245.074.473.199.668.366.193.172.343.388.44.63.11.289.162.596.156.906V31.9H70.28V29.12c0-.416-.1-.721-.297-.916-.198-.196-.523-.292-.97-.292a2.089 2.089 0 0 0-1.586.698c-.158.175-.26.394-.293.628l-.01-.504c.034-.238.11-.468.224-.678a2.265 2.265 0 0 1 1.181-1.031c.3-.108.617-.16.935-.152v-.003ZM72.164 26.978h3.765v1h-3.765v-1Zm1.248-1.347h1.268v6.27h-1.268v-6.27ZM76.629 31.902V25h1.266v6.902H76.63Zm4.34 0v-2.704a1.474 1.474 0 0 0-.134-.678.891.891 0 0 0-.435-.407 1.902 1.902 0 0 0-.801-.136 2.013 2.013 0 0 0-.867.183c-.244.11-.46.272-.635.477a1.094 1.094 0 0 0-.267.618l-.01-.542c.036-.228.112-.448.222-.65a2.234 2.234 0 0 1 1.176-1.026c.299-.113.616-.168.935-.162.28-.003.56.035.83.113.244.07.472.189.668.352.19.159.34.36.44.589.108.261.16.543.154.827v3.146h-1.277ZM86.21 32.02a4.092 4.092 0 0 1-1.616-.295 2.44 2.44 0 0 1-1.087-.868 2.428 2.428 0 0 1-.39-1.401 2.36 2.36 0 0 1 .373-1.386c.266-.411.652-.726 1.104-.901a4.092 4.092 0 0 1 1.615-.297 4.013 4.013 0 0 1 1.603.297c.45.177.834.493 1.097.904.264.41.394.894.373 1.383.017.497-.12.987-.39 1.401-.27.388-.644.689-1.078.867a4.013 4.013 0 0 1-1.605.297Zm0-.99c.312.006.623-.057.91-.182.259-.114.48-.3.639-.536a1.51 1.51 0 0 0 .234-.856 1.561 1.561 0 0 0-.234-.867 1.496 1.496 0 0 0-.633-.55 2.144 2.144 0 0 0-.917-.188 2.185 2.185 0 0 0-.918.189 1.527 1.527 0 0 0-.648.542c-.165.26-.248.564-.239.873-.01.302.072.6.234.856.16.237.383.422.644.535.293.127.609.19.927.185ZM94.57 29.535l.01.336a3.098 3.098 0 0 1-.337.962 2.757 2.757 0 0 1-.414.568 2.01 2.01 0 0 1-.624.446c-.276.122-.576.181-.877.174-.265 0-.529-.033-.786-.1a2 2 0 0 1-.697-.331 1.61 1.61 0 0 1-.497-.63 2.345 2.345 0 0 1-.186-1v-2.982h1.268v2.763c-.012.258.04.515.15.747a.822.822 0 0 0 .444.381c.224.077.458.114.694.109.317.009.63-.072.906-.233a2.07 2.07 0 0 0 .62-.569c.143-.194.254-.41.327-.641Zm1.203 2.367h-1.272v-4.924h1.268l.004 4.924ZM96.68 30.267h1.17c.076.232.234.428.443.55.27.154.575.227.883.214.194.007.388-.017.575-.07a.492.492 0 0 0 .283-.203.592.592 0 0 0 .077-.302.408.408 0 0 0-.133-.322.93.93 0 0 0-.39-.183 6.194 6.194 0 0 0-.668-.129 9.086 9.086 0 0 1-.791-.168 2.835 2.835 0 0 1-.668-.263 1.325 1.325 0 0 1-.464-.415 1.08 1.08 0 0 1-.17-.619 1.189 1.189 0 0 1 .17-.635c.12-.191.285-.35.478-.465.227-.131.472-.226.727-.28.293-.067.592-.1.892-.098.411-.014.82.058 1.203.211.289.115.537.318.708.582.171.264.257.575.247.89h-1.121a.814.814 0 0 0-.312-.53c-.22-.125-.47-.181-.722-.163a1.403 1.403 0 0 0-.721.148.45.45 0 0 0-.245.407.382.382 0 0 0 .151.323c.136.09.289.152.45.183.199.046.448.095.746.148.252.052.496.112.725.178.216.06.424.144.62.253.176.096.326.236.434.407.114.192.169.414.161.639.008.29-.087.575-.267.801a1.67 1.67 0 0 1-.767.5 3.635 3.635 0 0 1-1.19.174 3.67 3.67 0 0 1-1.057-.135 2.464 2.464 0 0 1-.737-.346 1.83 1.83 0 0 1-.454-.456 1.612 1.612 0 0 1-.219-.461.924.924 0 0 1-.048-.365ZM106.752 30.267h1.228a1.79 1.79 0 0 1-.414.902c-.249.28-.562.495-.911.624-.451.163-.928.24-1.406.228a4.174 4.174 0 0 1-1.643-.296 2.508 2.508 0 0 1-1.112-.876 2.358 2.358 0 0 1-.4-1.386 2.438 2.438 0 0 1 .39-1.4 2.474 2.474 0 0 1 1.087-.886 4.027 4.027 0 0 1 1.634-.306 3.637 3.637 0 0 1 1.59.306c.406.192.736.518.935.925.206.413.292.94.259 1.58h-4.617c.032.248.128.482.278.679.163.213.378.38.624.485.296.126.614.187.935.18.349.01.695-.062 1.01-.214.241-.104.432-.3.533-.545Zm-1.603-2.416a1.93 1.93 0 0 0-1.141.312 1.39 1.39 0 0 0-.565.768h3.296a1.056 1.056 0 0 0-.462-.787c-.278-.195-.654-.293-1.128-.293Z">
+						</path>
+					</svg>					
+				</a>
+				<hr class="hr-text" />
+				<a href="https://www.flickr.com/photos/zamescurran/"><img src="/images/flickr.png"></a>
+				<hr class="hr-text" />
+				<a href="https://www.instagram.com/zamesc/"><img src="/images/instagram.png"></a>
+				<hr class="hr-text" />
+				<a href="https://www.modelmayhem.com/ZamesCurran"><img src="/images/modelmayhem.png"></a>
+				<hr class="hr-text" />
+				<a href="https://www.viewbug.com/member/zamescurran"><img src="/images/viewbug.svg"></a>
+				<a title="viewbug photo contests" href="https://www.viewbug.com/photo-contests">
+					<img style="width:200px;" alt="viewbug photo contests" src="https://www.viewbug.com/media/images/layout/badges/superstar.png"/>
+				</a>				
+			</div>
+		</div>
+	</div>
+
+	<h5>Gallery based on the <a href="https://github.com/blueimp/Bootstrap-Image-Gallery">blueimp bootstrap image gallery</a> &copy; <a href="http://www.blueimp.net">Sebastian Tschan</a></h5>
+    <script src="../bower_components/jQuery/dist/jquery.min.js"></script>
+	<script type="text/javascript" src="../scripts/bootstrap.min.js"></script>
+	<script src="http://blueimp.github.io/Gallery/js/jquery.blueimp-gallery.min.js"></script>
+	<script src="../scripts/bootstrap-image-gallery.min.js"></script>
+	<script src="../scripts/gallery.js"></script>
+	<script src="http://www.google-analytics.com/urchin.js" type="text/javascript"></script>
+	<script type="text/javascript">
+		$("#NavBar").load("../NavBar.html");
+		$('#blueimp-gallery').data('fullScreen', true);
+		$('#blueimp-gallery').data('useBootstrapModal', false);
+		_uacct = "UA-1066116-2";
+		urchinTracker();
+	</script>
+
+
+</body>
+</html>

@@ -1,0 +1,1493 @@
+{
+  "definitions": {
+    "Assembly": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "DefinedTypes": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "ExportedTypes": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "CodeBase": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "EntryPoint": {
+          "$ref": "#/definitions/MethodInfo"
+        },
+        "FullName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ImageRuntimeVersion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "IsDynamic": {
+          "type": "boolean"
+        },
+        "Location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ReflectionOnly": {
+          "type": "boolean"
+        },
+        "IsCollectible": {
+          "type": "boolean"
+        },
+        "IsFullyTrusted": {
+          "type": "boolean"
+        },
+        "CustomAttributes": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/CustomAttributeData"
+          }
+        },
+        "EscapedCodeBase": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ManifestModule": {
+          "$ref": "#/definitions/Module"
+        },
+        "Modules": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/Module"
+          }
+        },
+        "GlobalAssemblyCache": {
+          "type": "boolean"
+        },
+        "HostContext": {
+          "type": "integer"
+        },
+        "SecurityRuleSet": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      "required": [
+        "DefinedTypes",
+        "ExportedTypes",
+        "CodeBase",
+        "EntryPoint",
+        "FullName",
+        "ImageRuntimeVersion",
+        "IsDynamic",
+        "Location",
+        "ReflectionOnly",
+        "IsCollectible",
+        "IsFullyTrusted",
+        "CustomAttributes",
+        "EscapedCodeBase",
+        "ManifestModule",
+        "Modules",
+        "GlobalAssemblyCache",
+        "HostContext",
+        "SecurityRuleSet"
+      ]
+    },
+    "ColumnSpec": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "Field": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Property": {
+          "$ref": "#/definitions/PropertyInfo"
+        },
+        "DisplayName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Format": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Width": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "RowFormatter": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Conditionals": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/ConditionalFormatting"
+          }
+        },
+        "Comment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "Field",
+        "Property",
+        "DisplayName",
+        "Format",
+        "Width",
+        "RowFormatter",
+        "Conditionals",
+        "Comment"
+      ]
+    },
+    "ConditionalFormatting": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "Id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ReferenceIds": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "EqualsText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "NotEqualsText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Expression": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Style": {
+          "$ref": "#/definitions/TextStyle"
+        }
+      },
+      "required": [
+        "Id",
+        "ReferenceIds",
+        "EqualsText",
+        "NotEqualsText",
+        "Expression",
+        "Style"
+      ]
+    },
+    "ConstructorInfo": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "MemberType": {
+          "type": "integer"
+        },
+        "Attributes": {
+          "type": "integer"
+        },
+        "MethodImplementationFlags": {
+          "type": "integer",
+          "enum": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            3,
+            4,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            4096,
+            65535
+          ]
+        },
+        "CallingConvention": {
+          "type": "integer"
+        },
+        "IsAbstract": {
+          "type": "boolean"
+        },
+        "IsConstructor": {
+          "type": "boolean"
+        },
+        "IsFinal": {
+          "type": "boolean"
+        },
+        "IsHideBySig": {
+          "type": "boolean"
+        },
+        "IsSpecialName": {
+          "type": "boolean"
+        },
+        "IsStatic": {
+          "type": "boolean"
+        },
+        "IsVirtual": {
+          "type": "boolean"
+        },
+        "IsAssembly": {
+          "type": "boolean"
+        },
+        "IsFamily": {
+          "type": "boolean"
+        },
+        "IsFamilyAndAssembly": {
+          "type": "boolean"
+        },
+        "IsFamilyOrAssembly": {
+          "type": "boolean"
+        },
+        "IsPrivate": {
+          "type": "boolean"
+        },
+        "IsPublic": {
+          "type": "boolean"
+        },
+        "IsConstructedGenericMethod": {
+          "type": "boolean"
+        },
+        "IsGenericMethod": {
+          "type": "boolean"
+        },
+        "IsGenericMethodDefinition": {
+          "type": "boolean"
+        },
+        "ContainsGenericParameters": {
+          "type": "boolean"
+        },
+        "MethodHandle": {
+          "$ref": "#/definitions/RuntimeMethodHandle"
+        },
+        "IsSecurityCritical": {
+          "type": "boolean"
+        },
+        "IsSecuritySafeCritical": {
+          "type": "boolean"
+        },
+        "IsSecurityTransparent": {
+          "type": "boolean"
+        },
+        "Name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "DeclaringType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ReflectedType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Module": {
+          "$ref": "#/definitions/Module"
+        },
+        "CustomAttributes": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/CustomAttributeData"
+          }
+        },
+        "IsCollectible": {
+          "type": "boolean"
+        },
+        "MetadataToken": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "MemberType",
+        "Attributes",
+        "MethodImplementationFlags",
+        "CallingConvention",
+        "IsAbstract",
+        "IsConstructor",
+        "IsFinal",
+        "IsHideBySig",
+        "IsSpecialName",
+        "IsStatic",
+        "IsVirtual",
+        "IsAssembly",
+        "IsFamily",
+        "IsFamilyAndAssembly",
+        "IsFamilyOrAssembly",
+        "IsPrivate",
+        "IsPublic",
+        "IsConstructedGenericMethod",
+        "IsGenericMethod",
+        "IsGenericMethodDefinition",
+        "ContainsGenericParameters",
+        "MethodHandle",
+        "IsSecurityCritical",
+        "IsSecuritySafeCritical",
+        "IsSecurityTransparent",
+        "Name",
+        "DeclaringType",
+        "ReflectedType",
+        "Module",
+        "CustomAttributes",
+        "IsCollectible",
+        "MetadataToken"
+      ]
+    },
+    "CustomAttributeData": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "AttributeType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Constructor": {
+          "$ref": "#/definitions/ConstructorInfo"
+        },
+        "ConstructorArguments": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/CustomAttributeTypedArgument"
+          }
+        },
+        "NamedArguments": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/CustomAttributeNamedArgument"
+          }
+        }
+      },
+      "required": [
+        "AttributeType",
+        "Constructor",
+        "ConstructorArguments",
+        "NamedArguments"
+      ]
+    },
+    "CustomAttributeNamedArgument": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "MemberInfo": {
+          "$ref": "#/definitions/MemberInfo"
+        },
+        "TypedValue": {
+          "$ref": "#/definitions/CustomAttributeTypedArgument"
+        },
+        "MemberName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "IsField": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "MemberInfo",
+        "TypedValue",
+        "MemberName",
+        "IsField"
+      ]
+    },
+    "CustomAttributeTypedArgument": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "ArgumentType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Value": {}
+      },
+      "required": [
+        "ArgumentType",
+        "Value"
+      ]
+    },
+    "FixedText": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "Text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "MergeCells": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "ColumnOffset": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "Font": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Size": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "Italics": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Bold": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Underline": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Strikethrough": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Superscript": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Subscript": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "TextColor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Centered": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Wrap": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "AutoFit": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "RowHeight": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "CellWidth": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "Border": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "ColumnWidth": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "Alignment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "IsCentered": {
+          "type": "boolean"
+        },
+        "HorizontalAlignment": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "IsAutoFitted": {
+          "type": "boolean"
+        },
+        "HasBorder": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "Text",
+        "MergeCells",
+        "ColumnOffset",
+        "Font",
+        "Size",
+        "Italics",
+        "Bold",
+        "Underline",
+        "Strikethrough",
+        "Superscript",
+        "Subscript",
+        "Color",
+        "TextColor",
+        "Centered",
+        "Wrap",
+        "AutoFit",
+        "RowHeight",
+        "CellWidth",
+        "Border",
+        "ColumnWidth",
+        "Alignment",
+        "IsCentered",
+        "HorizontalAlignment",
+        "IsAutoFitted",
+        "HasBorder"
+      ]
+    },
+    "ICustomAttributeProvider": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "MemberInfo": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "MemberType": {
+          "type": "integer"
+        },
+        "Name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "DeclaringType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ReflectedType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Module": {
+          "$ref": "#/definitions/Module"
+        },
+        "CustomAttributes": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/CustomAttributeData"
+          }
+        },
+        "IsCollectible": {
+          "type": "boolean"
+        },
+        "MetadataToken": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "MemberType",
+        "Name",
+        "DeclaringType",
+        "ReflectedType",
+        "Module",
+        "CustomAttributes",
+        "IsCollectible",
+        "MetadataToken"
+      ]
+    },
+    "MethodInfo": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "MemberType": {
+          "type": "integer"
+        },
+        "ReturnParameter": {
+          "$ref": "#/definitions/ParameterInfo"
+        },
+        "ReturnType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ReturnTypeCustomAttributes": {
+          "$ref": "#/definitions/ICustomAttributeProvider"
+        },
+        "Attributes": {
+          "type": "integer"
+        },
+        "MethodImplementationFlags": {
+          "type": "integer",
+          "enum": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            3,
+            4,
+            4,
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            4096,
+            65535
+          ]
+        },
+        "CallingConvention": {
+          "type": "integer"
+        },
+        "IsAbstract": {
+          "type": "boolean"
+        },
+        "IsConstructor": {
+          "type": "boolean"
+        },
+        "IsFinal": {
+          "type": "boolean"
+        },
+        "IsHideBySig": {
+          "type": "boolean"
+        },
+        "IsSpecialName": {
+          "type": "boolean"
+        },
+        "IsStatic": {
+          "type": "boolean"
+        },
+        "IsVirtual": {
+          "type": "boolean"
+        },
+        "IsAssembly": {
+          "type": "boolean"
+        },
+        "IsFamily": {
+          "type": "boolean"
+        },
+        "IsFamilyAndAssembly": {
+          "type": "boolean"
+        },
+        "IsFamilyOrAssembly": {
+          "type": "boolean"
+        },
+        "IsPrivate": {
+          "type": "boolean"
+        },
+        "IsPublic": {
+          "type": "boolean"
+        },
+        "IsConstructedGenericMethod": {
+          "type": "boolean"
+        },
+        "IsGenericMethod": {
+          "type": "boolean"
+        },
+        "IsGenericMethodDefinition": {
+          "type": "boolean"
+        },
+        "ContainsGenericParameters": {
+          "type": "boolean"
+        },
+        "MethodHandle": {
+          "$ref": "#/definitions/RuntimeMethodHandle"
+        },
+        "IsSecurityCritical": {
+          "type": "boolean"
+        },
+        "IsSecuritySafeCritical": {
+          "type": "boolean"
+        },
+        "IsSecurityTransparent": {
+          "type": "boolean"
+        },
+        "Name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "DeclaringType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ReflectedType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Module": {
+          "$ref": "#/definitions/Module"
+        },
+        "CustomAttributes": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/CustomAttributeData"
+          }
+        },
+        "IsCollectible": {
+          "type": "boolean"
+        },
+        "MetadataToken": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "MemberType",
+        "ReturnParameter",
+        "ReturnType",
+        "ReturnTypeCustomAttributes",
+        "Attributes",
+        "MethodImplementationFlags",
+        "CallingConvention",
+        "IsAbstract",
+        "IsConstructor",
+        "IsFinal",
+        "IsHideBySig",
+        "IsSpecialName",
+        "IsStatic",
+        "IsVirtual",
+        "IsAssembly",
+        "IsFamily",
+        "IsFamilyAndAssembly",
+        "IsFamilyOrAssembly",
+        "IsPrivate",
+        "IsPublic",
+        "IsConstructedGenericMethod",
+        "IsGenericMethod",
+        "IsGenericMethodDefinition",
+        "ContainsGenericParameters",
+        "MethodHandle",
+        "IsSecurityCritical",
+        "IsSecuritySafeCritical",
+        "IsSecurityTransparent",
+        "Name",
+        "DeclaringType",
+        "ReflectedType",
+        "Module",
+        "CustomAttributes",
+        "IsCollectible",
+        "MetadataToken"
+      ]
+    },
+    "Module": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "Assembly": {
+          "$ref": "#/definitions/Assembly"
+        },
+        "FullyQualifiedName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "MDStreamVersion": {
+          "type": "integer"
+        },
+        "ModuleVersionId": {
+          "type": "string"
+        },
+        "ScopeName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ModuleHandle": {
+          "$ref": "#/definitions/ModuleHandle"
+        },
+        "CustomAttributes": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/CustomAttributeData"
+          }
+        },
+        "MetadataToken": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "Assembly",
+        "FullyQualifiedName",
+        "Name",
+        "MDStreamVersion",
+        "ModuleVersionId",
+        "ScopeName",
+        "ModuleHandle",
+        "CustomAttributes",
+        "MetadataToken"
+      ]
+    },
+    "ModuleHandle": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "MDStreamVersion": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "MDStreamVersion"
+      ]
+    },
+    "ParameterInfo": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "Attributes": {
+          "type": "integer"
+        },
+        "Member": {
+          "$ref": "#/definitions/MemberInfo"
+        },
+        "Name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ParameterType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Position": {
+          "type": "integer"
+        },
+        "IsIn": {
+          "type": "boolean"
+        },
+        "IsLcid": {
+          "type": "boolean"
+        },
+        "IsOptional": {
+          "type": "boolean"
+        },
+        "IsOut": {
+          "type": "boolean"
+        },
+        "IsRetval": {
+          "type": "boolean"
+        },
+        "DefaultValue": {},
+        "RawDefaultValue": {},
+        "HasDefaultValue": {
+          "type": "boolean"
+        },
+        "CustomAttributes": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/CustomAttributeData"
+          }
+        },
+        "MetadataToken": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "Attributes",
+        "Member",
+        "Name",
+        "ParameterType",
+        "Position",
+        "IsIn",
+        "IsLcid",
+        "IsOptional",
+        "IsOut",
+        "IsRetval",
+        "DefaultValue",
+        "RawDefaultValue",
+        "HasDefaultValue",
+        "CustomAttributes",
+        "MetadataToken"
+      ]
+    },
+    "PropertyInfo": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "MemberType": {
+          "type": "integer"
+        },
+        "PropertyType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Attributes": {
+          "type": "integer"
+        },
+        "IsSpecialName": {
+          "type": "boolean"
+        },
+        "CanRead": {
+          "type": "boolean"
+        },
+        "CanWrite": {
+          "type": "boolean"
+        },
+        "GetMethod": {
+          "$ref": "#/definitions/MethodInfo"
+        },
+        "SetMethod": {
+          "$ref": "#/definitions/MethodInfo"
+        },
+        "Name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "DeclaringType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ReflectedType": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Module": {
+          "$ref": "#/definitions/Module"
+        },
+        "CustomAttributes": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/CustomAttributeData"
+          }
+        },
+        "IsCollectible": {
+          "type": "boolean"
+        },
+        "MetadataToken": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "MemberType",
+        "PropertyType",
+        "Attributes",
+        "IsSpecialName",
+        "CanRead",
+        "CanWrite",
+        "GetMethod",
+        "SetMethod",
+        "Name",
+        "DeclaringType",
+        "ReflectedType",
+        "Module",
+        "CustomAttributes",
+        "IsCollectible",
+        "MetadataToken"
+      ]
+    },
+    "RuntimeMethodHandle": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "Value": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "Value"
+      ]
+    },
+    "TextBlock": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "Id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Style": {
+          "$ref": "#/definitions/TextStyle"
+        },
+        "Text": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/FixedText"
+          }
+        },
+        "ColumnOffset": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "ReferenceId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "Id",
+        "Style",
+        "Text",
+        "ColumnOffset",
+        "ReferenceId"
+      ]
+    },
+    "TextStyle": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "Font": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Size": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "Italics": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Bold": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Underline": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Strikethrough": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Superscript": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Subscript": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Color": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "TextColor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "Centered": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "Wrap": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "AutoFit": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "RowHeight": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "CellWidth": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "Border": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "ColumnWidth": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "Alignment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "IsCentered": {
+          "type": "boolean"
+        },
+        "HorizontalAlignment": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "IsAutoFitted": {
+          "type": "boolean"
+        },
+        "HasBorder": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "Font",
+        "Size",
+        "Italics",
+        "Bold",
+        "Underline",
+        "Strikethrough",
+        "Superscript",
+        "Subscript",
+        "Color",
+        "TextColor",
+        "Centered",
+        "Wrap",
+        "AutoFit",
+        "RowHeight",
+        "CellWidth",
+        "Border",
+        "ColumnWidth",
+        "Alignment",
+        "IsCentered",
+        "HorizontalAlignment",
+        "IsAutoFitted",
+        "HasBorder"
+      ]
+    }
+  },
+  "type": "object",
+  "properties": {
+    "Type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "Text": {
+      "$ref": "#/definitions/TextBlock"
+    },
+    "Query": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "Parameters": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "Columns": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "#/definitions/ColumnSpec"
+      }
+    },
+    "Pivot": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "ShowHeader": {
+      "type": "boolean"
+    },
+    "ShowRule": {
+      "type": "boolean"
+    },
+    "BlankRowOnly": {
+      "type": "boolean"
+    },
+    "Style": {
+      "$ref": "#/definitions/TextStyle"
+    },
+    "HeaderStyle": {
+      "$ref": "#/definitions/TextStyle"
+    }
+  },
+  "required": [
+    "Type",
+    "Text",
+    "Query",
+    "Parameters",
+    "Columns",
+    "Pivot",
+    "ShowHeader",
+    "ShowRule",
+    "BlankRowOnly",
+    "Style",
+    "HeaderStyle"
+  ]
+}

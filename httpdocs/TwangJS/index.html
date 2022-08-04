@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>&quot;Twang&quot; for Javascript</title>
+    <link rel="stylesheet" type="text/css" href="../content/bootstrap-cyborg.min.css">
+    <style>
+        input {
+           width: 3em;
+        }
+    </style>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-1066116-2"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'UA-1066116-2');
+	</script>
+
+</head>
+<body>
+    <div id="NavBar" style="height:56px;"></div>
+    <div align="center">
+        <img src="../images/twang.gif" width="160" height="80" style="text-align: center" />
+    </div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-4">
+                <p>
+                    <em>Twang </em>is a graphical simulation of the harmonic motion of a vibrating string.
+                    The flickering line in the center is the string in question. To &quot;pluck&quot;
+                    the string, click by any of the four corners of the graph. You can hold
+                    the button down to create a longer disturbance in the string's vibration. (The center
+                    button stops &amp; starts the vibrations)
+                </p>
+                <p>The disturbance travels along the string and bounces off the top &amp; bottom.</p>
+                <p>The string has no friction and will continue to vibrate until reset.</p>
+                <p>
+                    As you will see, plucking always gives a mixture of harmonics. For a more elegant
+                    look, you can plot pure or mixed harmonics. Simply enter up to three values in the
+                    fields at the top of the display, and click &quot;Set Harmonics&quot;.
+                </p>
+            </div>
+            <div class="col-sm-4">
+                <table style="background-color: white; color: black;">
+                    <tr>
+                        <td colspan="3">Harmonics</td>
+                    </tr>
+                    <tr>
+                        <td>1st:&nbsp;<input type="text" name="h1" id="h1"/></td>
+                        <td>2nd:&nbsp;<input type="text" name="h2" id="h2"/></td>
+                        <td>3rd:&nbsp;<input type="text" name="h3" id="h3"/></td>
+                    </tr>
+                    <tr>
+                        <td colspan="3"><button id="setHarm" style="width:100%">Set Harmonics</button></td>
+                    </tr>
+                    <tr style="text-align: center">
+                        <td><img id="start" src="Images/Pause.png" title="start/stop"/></td>
+                        <td><img id="reset" src="Images/Stop.png" title="reset"/></td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" >
+                            <canvas height="300" width="400" id="twangbox" style="border: 1px solid black;"></canvas>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="col-sm-4">
+                <p>
+                    Values in the range [1-20] give the best looking waveforms. The harmonics are hard
+                    to recognize beyond about 50, and the pixel resolution gives a Nyquist frequency
+                    of this applet to be about 150. Above that frequency, harmonics cannot be correctly
+                    rendered on the screen.
+                </p>
+                <p>
+                    &quot;Twang&quot; is based on the article &quot;<em>
+                        The Vibrating String - A Simulation
+                        of Motion
+                    </em>&quot; by William E. Bennett, published in the <strong>Creative Computer</strong>
+                    magazine, June 1980, pg. 114pp
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <p />
+    <p />
+    <h5>
+        Copyright &copy; 2017 <span title="james-dot-curran-at-gmail-dot-com" style="color: #2a9fd6">James M. Curran</span>.
+        <br>
+        All rights reserved.<br />
+    </h5>
+<p>
+    &nbsp;
+</p>
+
+<script src="../bower_components/system.js/dist/system.js"></script>
+<script src="../bower_components/jQuery/dist/jquery.min.js" type="text/javascript" ></script>
+ 
+<script type="text/javascript" src="../scripts/bootstrap.min.js"></script>
+
+
+<script type="text/javascript">
+
+    $("#NavBar").load("../NavBar.html");
+    $(function($) {
+        SystemJS.import('./TwangViewModel.js').then(function(m) {
+            var c = document.getElementById("twangbox");
+
+            var prog = new m.TwangViewModel(c);
+
+            $("#twangbox").on("mousedown", e => prog.OnClick(e))
+                .on("mouseup mouseleave", e => prog.Release());
+
+            $("#setHarm").on("click",
+                e => {
+                    var h1 = $("#h1").val();
+                    var h2 = $("#h2").val();
+                    var h3 = $("#h3").val();
+                    prog.SetHarms(h1, h2, h3);
+                });
+
+            $("#start").on("click",
+                e => {
+                    if (!prog.Running) {
+                        $("#start").attr("src", "Images/Pause.png");
+                        prog.Start();
+                    } else {
+                        $("#start").attr("src", "Images/Start.png");
+                        prog.Stop();
+                    }
+                });
+
+            $("#reset").on("click", e => prog.Reset());
+        });
+
+    });
+
+
+</script>
+</body>
+</html>

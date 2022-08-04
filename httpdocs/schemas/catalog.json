@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json.schemastore.org/schema-catalog.json",
+  "version": 1.0,
+  "schemas": [
+
+    {
+      "name": "Novel Theory Report Blueprint",
+      "description": "Novel Theory Report Blueprint",
+      "fileMatch": [
+        ".blueprint.json",
+        ".blueprint"
+      ],
+      "url": "https://noveltheory.com/schemas/blueprint.json",
+      "versions": {
+        "1.0": "https://noveltheory.com/schemas/blueprint.json"
+      }
+    },
+    {
+      "name": "Novel Theory Report Line",
+      "description": "Novel Theory Report Line",
+      "url": "https://noveltheory.com/schemas/line.json",
+      "versions": {
+        "1.0": "https://noveltheory.com/schemas/line.json"
+      }
+    },
+    {
+      "name": "Novel Theory Report Tab",
+      "description": "Novel Theory Report Tab",
+      "url": "https://noveltheory.com/schemas/tab.json",
+      "versions": {
+        "1.0": "https://noveltheory.com/schemas/tab.json"
+      }
+    }
+	]
+}

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<!-- based on https://timpurdum.com/2018/01/12/share-pluralsight-iq-badges-on-your-blog/ 
+-->
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <style>
+        .iqBadge {
+	        flex: 1 1 auto; 
+	        background-color: #262626; 
+	        color: white; 
+	        margin: 5px; 
+	        text-align: center; 
+	        display: flex; 
+	        flex-direction: column; 
+	        padding: 10px; 
+	        font-size: 13px;
+            width:200px;
+        }
+		.iqImg {
+			width: 100px;
+			margin: auto;
+		}
+        .iqLevel {
+            color:lightblue;
+            font-weight: bold;
+        }
+        .iqexpert {
+            color:lightgreen;
+        }
+        .iqPct {
+            margin-bottom: 10px;
+
+        }
+        .iqVerified {
+        }
+        .iqTitle {
+            color:lightgray;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="myContent"></div>
+
+<script id="myTemplate" type="text/x-jsrender">
+<a class="iqBadge" href="https://pluralsight.com/{{:url}}">
+    <img class="iqImg" src="{{:thumbnailUrl}}" />
+    <label class="iqTitle"> {{:title}}</label>
+    <label class="iqLevel iq{{:level}}"> Q {{:level}} {{:score}}</label>
+    <label class="iqPct"> {{ordinal percentile/}} Percentile </label>
+    <label class="iqVerified"> VERIFIED: {{asDate dateCompleted/}} </label>
+</a>
+	</script>
+</body>
+
+
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsrender/1.0.7/jsrender.min.js"></script>
+<script >
+
+
+$(document).ready(function($) {
+        $.views.tags("ordinal", function(val) {  return ordinal_suffix_of(val);  });
+        $.views.tags("asDate", function(sDate) { var vDate = new Date(sDate); return (vDate.getMonth()+1) + '.' + vDate.getDate() + '.' + (vDate.getYear()+1900);  });
+
+
+        var tmpl = $.templates("#myTemplate");
+        var html = tmpl.render(json);
+        $("#myContent").html(html);
+    });
+
+function ordinal_suffix_of(i) 
+{
+    i = Math.floor(i);
+    var j = i % 10,
+    k = i % 100;
+
+    if (j == 1 && k != 11) 
+        return i + "st";
+
+    if (j == 2 && k != 12) 
+        return i + "nd";
+
+    if (j == 3 && k != 13)
+        return i + "rd";
+
+    return i + "th";
+
+}
+
+// https://app.pluralsight.com/profile/data/skillmeasurements/james-curran
+
+var json = [{
+
+    "id": "64ae17d9-2cb8-401a-ac03-96e4ce2d17ea",
+    "title": "C++",
+    "url": "c-plus-plus",
+    "thumbnailUrl": "https://pluralsight.imgix.net/paths/path-icons/c-plus-plus-93c7ddd5cc.png",
+    "score": 217,
+    "percentile": 87,
+    "level": "expert",
+    "dateCompleted": "2017-10-25T20:05:38.011+00:00",
+    "status": "retake-available"
+}, {
+    "id": "a4453861-3a85-4ade-ac47-0efb655a328e",
+    "title": "ASP.NET MVC5",
+    "url": "aspnet-mvc-5",
+    "thumbnailUrl": "https://pluralsight.imgix.net/paths/path-icons/asp-dot-net-862e3669aa.png",
+    "score": 209,
+    "percentile": 84,
+    "level": "expert",
+    "dateCompleted": "2017-10-25T20:49:03.595+00:00",
+    "status": "retake-available"
+}, {
+    "id": "f17a386b-1e29-4feb-b6cd-febe8b7ea949",
+    "title": "ASP.NET Core",
+    "url": "aspdotnet-core",
+    "thumbnailUrl": "https://pluralsight2.imgix.net/paths/images/dot-net-e535ca86d0.png",
+    "score": 210,
+    "percentile": 84,
+    "level": "expert",
+    "dateCompleted": "2019-01-17T21:42:51.871+00:00",
+    "status": "retake-available"
+}, {
+    "id": "5ba69940-fc47-4da0-a4e0-85713ee2d730",
+    "title": "JavaScript",
+    "url": "javascript",
+    "thumbnailUrl": "https://pluralsight2.imgix.net/paths/images/javascript-542e10ea6e.png",
+    "score": 200,
+    "percentile": 80,
+    "level": "proficient",
+    "dateCompleted": "2019-01-11T18:07:52.535+00:00",
+    "status": "retake-available"
+}, {
+    "id": "4184943d-f09a-4997-96bd-ecf2c9e88fbb",
+    "title": "Windows PowerShell: Essentials",
+    "url": "powershell-essentials",
+    "thumbnailUrl": "https://pluralsight2.imgix.net/paths/images/powershell-a98a1ad445.png",
+    "score": 145,
+    "percentile": 47,
+    "level": "proficient",
+    "dateCompleted": "2018-08-06T14:31:29.189+00:00",
+    "status": "retake-available"
+}, {
+    "id": "c9bd364a-5a20-4a9d-bc5a-47cafaf5acb9",
+    "title": "Vue.js",
+    "url": "vue-js",
+    "thumbnailUrl": "https://pluralsight2.imgix.net/paths/images/vue-7945830e6c.js.png",
+    "score": 156,
+    "percentile": 54,
+    "level": "proficient",
+    "dateCompleted": "2019-01-08T21:07:25.671+00:00",
+    "status": "retake-available"
+}, {
+    "id": "30cb8b9e-5a45-40ab-8c71-00d403caca02",
+    "title": "Querying Data with SQL from PostgreSQL",
+    "url": "querying-data-ansi-sql",
+    "thumbnailUrl": "https://pluralsight2.imgix.net/assessments/images/icons/data-1U856Y56fJtq.png",
+    "score": 212,
+    "percentile": 85,
+    "level": "expert",
+    "dateCompleted": "2019-01-09T08:08:21.683+00:00",
+    "status": "retake-available"
+}, {
+    "id": "11a6c161-58a7-4260-9f03-4a1bf4f326ff",
+    "title": "Visual Studio 2019",
+    "url": "visual-studio-2019",
+    "thumbnailUrl": "https://pluralsight2.imgix.net/paths/images/visualstudio-2019-62bfdf4c9e.png",
+    "score": 219,
+    "percentile": 88,
+    "level": "expert",
+    "dateCompleted": "2019-10-30T19:46:16.619+00:00",
+    "status": "retake-available"
+}, {
+    "id": "6ccd47cc-2462-40b2-9dd9-3411e20634ca",
+    "title": "Entity Framework Core",
+    "url": "entity-framework",
+    "thumbnailUrl": "https://pluralsight2.imgix.net/paths/images/group-policy-administration-ee0dacafe8.png",
+    "score": 230,
+    "percentile": 91,
+    "level": "expert",
+    "dateCompleted": "2019-10-30T19:56:15.876+00:00",
+    "status": "retake-available"
+}, {
+    "id": "d8b65d8c-480f-4ce2-8161-a16abc4c2b13",
+    "title": "JSON",
+    "url": "json",
+    "thumbnailUrl": "https://pluralsight2.imgix.net/assessments/images/icons/json-cqU533dp9QmQ.png",
+    "score": 184,
+    "percentile": 72,
+    "level": "proficient",
+    "dateCompleted": "2019-10-30T20:22:28.345+00:00",
+    "status": "retired"
+}, {
+    "id": "03a98143-dde9-4634-af93-1da684e9d0ea",
+    "title": "C#",
+    "url": "c-sharp",
+    "thumbnailUrl": "https://pluralsight.imgix.net/paths/path-icons/csharp-e7b8fcd4ce.png",
+    "score": 238,
+    "percentile": 93,
+    "level": "expert",
+    "dateCompleted": "2017-10-24T19:24:48.927+00:00",
+    "status": "retake-available"
+}, {
+    "id": "5c2d9f1a-8d26-4ef9-84fe-3c2a14091023",
+    "title": "HTML5",
+    "url": "html5",
+    "thumbnailUrl": "https://pluralsight.imgix.net/paths/path-icons/html5-7ac65c8ec0.png",
+    "score": 226,
+    "percentile": 90,
+    "level": "expert",
+    "dateCompleted": "2017-10-24T19:16:15.105+00:00",
+    "status": "retired"
+}, {
+    "id": "be7bc7e0-256b-41ab-8ba2-63baf93523ec",
+    "title": "jQuery",
+    "url": "jquery",
+    "thumbnailUrl": "https://pluralsight.imgix.net/paths/path-icons/jquery-c93ba170c1.png",
+    "score": 207,
+    "percentile": 83,
+    "level": "expert",
+    "dateCompleted": "2017-10-25T19:47:12.256+00:00",
+    "status": "retake-available"
+}, {
+    "id": "27fc5a80-4d76-4091-838b-394e87585066",
+    "title": "CSS",
+    "url": "css",
+    "thumbnailUrl": "https://pluralsight.imgix.net/paths/path-icons/css-c9b214f0d7.png",
+    "score": 157,
+    "percentile": 54,
+    "level": "proficient",
+    "dateCompleted": "2018-10-17T20:43:26.799+00:00",
+    "status": "retired"
+}, {
+
+    "id": "6ae7cabb-55b0-4067-91e9-73aa1fc0984d",
+    "title": "Querying Data with T-SQL",
+    "url": "querying-data-tsql",
+    "thumbnailUrl": "https://pluralsight2.imgix.net/paths/images/macmanagementbasics-17fcd0c81c.png",
+    "score": 129,
+    "percentile": 36,
+    "level": "proficient",
+    "dateCompleted": "2019-10-30T20:13:49.406+00:00",
+    "status": "retake-available"
+}];
+
+    </script>
+
+</html>
