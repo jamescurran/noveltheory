@@ -1,20 +1,47 @@
-[
+﻿[
   {
-    "time": "07:56",
-    "quote_first": "I sit by the window, crunching toast, sipping coffee, and leafing through the paper in a leisurely way. At last, after devouring three slices, two cups of coffee, and all the Saturday sections, I stretch my arms in a big yawn and glance at the clock. I don&rsquo;t believe it. It&rsquo;s only ",
-    "quote_time_case": "seven fifty-six",
-    "quote_last": ".",
-    "title": "The Undomestic Goddess",
-    "author": "Sophie Kinsella",
-    "sfw": "yes"
+    "Time": "07:56",
+    "Quote_first": "Sebastian was putting on his jacket and heading for the door when the phone rang for a third time. He looked at his watch, ",
+    "Quote_time_case": "7:56",
+    "Quote_last": ", and thought about ignoring it, but turned back, grabbed the phone, and said, “I haven’t got time, Mother.”",
+    "Title": "Mightier Than the Sword",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "07:56",
-    "quote_first": "The Castle Gate - only the Castle Gate - and it was ",
-    "quote_time_case": "four minutes to eight",
-    "quote_last": ".",
-    "title": "Buddenbrooks",
-    "author": "Thomas Mann",
-    "sfw": "yes"
+    "Time": "07:56",
+    "Quote_first": "At ",
+    "Quote_time_case": "7:56",
+    "Quote_last": ", Anna closed the Wentworth file and bent down to opent the bottom drawer of her desk. She slipped off her sneakers and replaced them with a pair of high-heeled shoes. She rose from her chair, gathered up the files, and glanced in the mirror - not a hair out of place.",
+    "Title": "False Impression",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:56",
+    "Quote_first": "Bursting in unannounced ",
+    "Quote_time_case": "just before 8:00 a.m.",
+    "Quote_last": ", Eric Snow slapped the Examiner onto his associate pastor's desk. Art ignored the paper and instead made eye contact with his boss, offering him a transparently insincere grin.",
+    "Title": "The Ambition",
+    "Author": "Lee Strobel",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:56",
+    "Quote_first": "I sit by the window, crunching toast, sipping coffee, and leafing through the paper in a leisurely way. At last, after devouring three slices, two cups of coffee, and all the Saturday sections, I stretch my arms in a big yawn and glance at the clock. I don't believe it. It's only ",
+    "Quote_time_case": "seven fifty-six",
+    "Quote_last": ".",
+    "Title": "The Undomestic Goddess",
+    "Author": "Sophie Kinsella",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:56",
+    "Quote_first": "The Castle Gate - only the Castle Gate - and it was ",
+    "Quote_time_case": "four minutes to eight",
+    "Quote_last": ".",
+    "Title": "Buddenbrooks",
+    "Author": "Thomas Mann",
+    "Sfw": "yes"
   }
 ]

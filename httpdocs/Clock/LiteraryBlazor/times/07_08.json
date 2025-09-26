@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "07:08",
-    "quote_first": "Reacher had no watch but he figured when he saw Gregory it must have been ",
-    "quote_time_case": "between eight and nine minutes after seven o'clock",
-    "quote_last": ".",
-    "title": "The Hard Way",
-    "author": "Lee Child",
-    "sfw": "yes"
+    "Time": "07:08",
+    "Quote_first": "",
+    "Quote_time_case": "7:08 A.M.",
+    "Quote_last": "<br/>\"Team Two CQ,\" came Hans' voice on the walkie-talkie. He and Marcel were in the overhead ventilation duct above Command, which had been depicted in great detail in the blueprints.",
+    "Title": "Project Cyclops",
+    "Author": "Thomas Hoover",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:08",
+    "Quote_first": "Reacher had no watch but he figured when he saw Gregory it must have been ",
+    "Quote_time_case": "between eight and nine minutes after seven o'clock",
+    "Quote_last": ".",
+    "Title": "The Hard Way",
+    "Author": "Lee Child",
+    "Sfw": "yes"
   }
 ]

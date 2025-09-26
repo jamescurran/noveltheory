@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "05:40",
-    "quote_first": "Robert Townsend woke before the alarm sounded and lay listening in the dark. Something had disturbed his sleep - a noise outside. A distant but distinct crack. He glanced at the hands of the clock on the nightstand. ",
-    "quote_time_case": "Twenty to six",
-    "quote_last": ". Crack. Crack. Crack. There it was again. What on earth could it be?",
-    "title": "Cogheart",
-    "author": "Peter Bunzl",
-    "sfw": "yes"
+    "Time": "05:40",
+    "Quote_first": "At ",
+    "Quote_time_case": "5:40 a.m.",
+    "Quote_last": ", he threw back the duvet, swung his legs out of bed, and placed his feet firmly on the carpet.",
+    "Title": "This Was a Man",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "05:40",
-    "quote_first": "",
-    "quote_time_case": "Twenty minutes to six",
-    "quote_last": ". &lsquo;Rob&rsquo;s boys were already on the platform, barrows ready. The only thing that ever dared to be late around here was the train. Rob&rsquo;s boys were in fact Bill Bing, thirty, sucking a Woodbine, and Arthur, sixty, half dead.",
-    "title": "The Peculiar Memories of Thomas Penman",
-    "author": "Bruce Robinson",
-    "sfw": "yes"
+    "Time": "05:40",
+    "Quote_first": "Robert Townsend woke before the alarm sounded and lay listening in the dark. Something had disturbed his sleep - a noise outside. A distant but distinct crack. He glanced at the hands of the clock on the nightstand. ",
+    "Quote_time_case": "Twenty to six",
+    "Quote_last": ". Crack. Crack. Crack. There it was again. What on earth could it be?",
+    "Title": "Cogheart",
+    "Author": "Peter Bunzl",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "05:40",
+    "Quote_first": "",
+    "Quote_time_case": "Twenty minutes to six",
+    "Quote_last": ". 'Rob's boys were already on the platform, barrows ready. The only thing that ever dared to be late around here was the train. Rob's boys were in fact Bill Bing, thirty, sucking a Woodbine, and Arthur, sixty, half dead.",
+    "Title": "The Peculiar Memories of Thomas Penman",
+    "Author": "Bruce Robinson",
+    "Sfw": "yes"
   }
 ]

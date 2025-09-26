@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "22:08",
-    "quote_first": "&ldquo;My watch is always a little fast,&rdquo; I said. &ldquo;What time do you make it now?&rdquo; &ldquo;",
-    "quote_time_case": "Ten eight",
-    "quote_last": ".&rdquo; &ldquo;Ten eighteen by mine. You see.&quot;",
-    "title": "The Quiet American",
-    "author": "Graham Greene",
-    "sfw": "yes"
+    "Time": "22:08",
+    "Quote_first": "Chief Superintendent Adam Dalgliesh turned from his inspection of the dead girl's clothes, his six feet two inches uncomfortably trapped between the foot of the bed and the wardrobe door. He looked at his watch. It was ",
+    "Quote_time_case": "eight minutes past ten",
+    "Quote_last": ".",
+    "Title": "Shroud for a Nightingale",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:08",
+    "Quote_first": "My watch is always a little fast, I said. \"What time do you make it now?\"<br/>\"",
+    "Quote_time_case": "Ten eight",
+    "Quote_last": ".\"<br/>\"Ten eighteen by mine. You see.\"",
+    "Title": "The Quiet American",
+    "Author": "Graham Greene",
+    "Sfw": "yes"
   }
 ]

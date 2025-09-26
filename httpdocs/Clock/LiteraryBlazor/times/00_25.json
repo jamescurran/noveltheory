@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "00:25",
-    "quote_first": "Charlotte remembered that she had heard Gregoire go downstairs again, almost immediately after entering his bedroom, and before the servants had even bolted the house-doors for the night. He had certainly rushed off to join Therese in some coppice, whence they must have hurried away to Vieux-Bourg station which the last train to Paris quitted at ",
-    "quote_time_case": "five-and-twenty minutes past midnight",
-    "quote_last": ". And it was indeed this which had taken place.",
-    "title": "Fruitfulness",
-    "author": "Emile Zola",
-    "sfw": "yes"
+    "Time": "00:25",
+    "Quote_first": "After a moment reality reasserted itself, and she realized she hadn't been hallucinating, but dreaming. The clock on the desk read 12:55. They'd begun their ten-minute session at ",
+    "Quote_time_case": "12:25",
+    "Quote_last": ", so obviously she had twenty minutes to account for.",
+    "Title": "The Enclave",
+    "Author": "Karen Hancock",
+    "Sfw": "yes"
   },
   {
-    "time": "00:25",
-    "quote_first": "I mean, look at the time! ",
-    "quote_time_case": "Twenty-five past midnight",
-    "quote_last": "! It was a triumph, it really was!",
-    "title": "The Soldier's Wife",
-    "author": "Joanna Trollope",
-    "sfw": "yes"
+    "Time": "00:25",
+    "Quote_first": "Charlotte remembered that she had heard Gregoire go downstairs again, almost immediately after entering his bedroom, and before the servants had even bolted the house-doors for the night. He had certainly rushed off to join Therese in some coppice, whence they must have hurried away to Vieux-Bourg station which the last train to Paris quitted at ",
+    "Quote_time_case": "five-and-twenty minutes past midnight",
+    "Quote_last": ". And it was indeed this which had taken place.",
+    "Title": "Fruitfulness",
+    "Author": "Emile Zola",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "00:25",
+    "Quote_first": "I mean, look at the time! ",
+    "Quote_time_case": "Twenty-five past midnight",
+    "Quote_last": "! It was a triumph, it really was!",
+    "Title": "The Soldier's Wife",
+    "Author": "Joanna Trollope",
+    "Sfw": "yes"
   }
 ]

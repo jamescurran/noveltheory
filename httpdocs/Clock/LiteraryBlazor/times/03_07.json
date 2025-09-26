@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "03:07",
-    "quote_first": "Wayne late-logged in: ",
-    "quote_time_case": "3.07am",
-    "quote_last": " -the late-late show. He parked. He dumped his milk can. He yawned, he stretched. He scratched.",
-    "title": "The Cold Six Thousand",
-    "author": "James Ellroy",
-    "sfw": "yes"
+    "Time": "03:07",
+    "Quote_first": "He glanced at his watch: ",
+    "Quote_time_case": "3:07",
+    "Quote_last": ". Surely it couldn’t be Fiona? He dragged himself out of bed, put on his dressing gown, and reluctantly padded across to the door.",
+    "Title": "Heads You Win",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "03:07",
+    "Quote_first": "Wayne late-logged in: ",
+    "Quote_time_case": "3.07 am",
+    "Quote_last": " -the late-late show. He parked. He dumped his milk can. He yawned, he stretched. He scratched.",
+    "Title": "The Cold Six Thousand",
+    "Author": "James Ellroy",
+    "Sfw": "yes"
   }
 ]

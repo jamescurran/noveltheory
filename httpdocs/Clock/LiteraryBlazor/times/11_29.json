@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "11:29",
-    "quote_first": "You are four minutes too slow. No matter; it&rsquo;s enough to mention the error. Now from this moment, ",
-    "quote_time_case": "twenty-nine minutes after eleven, a.m.",
-    "quote_last": ", this Wednesday, 2nd October, you are in my service.",
-    "title": "Around the World in Eighty Days",
-    "author": "Jules Verne",
-    "sfw": "yes"
+    "Time": "11:29",
+    "Quote_first": "He looked up at the foyer clock: ",
+    "Quote_time_case": "11:29",
+    "Quote_last": ". He walked quickly across to the lifts, checked his tie in the mirror and took a deep breath. The clock struck twice, the lift doors opened and out stepped Mr. Morita and his two colleagues.",
+    "Title": "Be Careful What You Wish For",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:29",
+    "Quote_first": "You are four minutes too slow. No matter; it's enough to mention the error. Now from this moment, ",
+    "Quote_time_case": "twenty-nine minutes after eleven, a.m.",
+    "Quote_last": ", this Wednesday, 2nd October, you are in my service.",
+    "Title": "Around the World in Eighty Days",
+    "Author": "Jules Verne",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:29",
+    "Quote_first": "It was still a ",
+    "Quote_time_case": "minute short of 11:30",
+    "Quote_last": ". He would make time to visit the monuments in St. George's church in Bradwell, but after that brief visit there would be no possible excuse for not driving back to London to lunch at New Scotland Yard.",
+    "Title": "Original Sin",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   }
 ]

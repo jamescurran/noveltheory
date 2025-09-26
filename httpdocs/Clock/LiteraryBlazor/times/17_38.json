@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "17:38",
-    "quote_first": "And then I see something I recognise. Some little green digits, glowing in the blackness. It’s Ben’s alarm clock. Somehow I’m back here, in the apartment. I blink the numbers. ",
-    "quote_time_case": "17:38",
-    "quote_last": ". But that can’t be right. That’s the afternoon.",
-    "title": "The Paris Apartment",
-    "author": "Lucy Foley",
-    "sfw": "yes"
+    "Time": "17:38",
+    "Quote_first": "And then I see something I recognise. Some little green digits, glowing in the blackness. It’s Ben’s alarm clock. Somehow I’m back here, in the apartment. I blink the numbers. ",
+    "Quote_time_case": "17:38",
+    "Quote_last": ". But that can’t be right. That’s the afternoon.",
+    "Title": "The Paris Apartment",
+    "Author": "Lucy Foley",
+    "Sfw": "yes"
   },
   {
-    "time": "17:38",
-    "quote_first": "It was ",
-    "quote_time_case": "5.38 p.m.",
-    "quote_last": " when the Prime Minister’s plane finally broke through the clouds and appeared above Heston Aerodrome. As the ground flickered into view, Legat could see the traffic along the Great West Road. Cars were halted for more than a mile in either direction. It had been raining heavily.",
-    "title": "Munich",
-    "author": "Robert Harris",
-    "sfw": "yes"
+    "Time": "17:38",
+    "Quote_first": "He stares at the phone, thinks: Ring. Ring now. But it remains inert. ",
+    "Quote_time_case": "5.38 p.m.",
+    "Quote_last": " Bunny will be done with her housekeeping shift by now.",
+    "Title": "Cloud Cuckoo Land",
+    "Author": "Anthony Doerr",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "17:38",
+    "Quote_first": "It was ",
+    "Quote_time_case": "5.38 p.m.",
+    "Quote_last": " when the Prime Minister’s plane finally broke through the clouds and appeared above Heston Aerodrome. As the ground flickered into view, Legat could see the traffic along the Great West Road. Cars were halted for more than a mile in either direction. It had been raining heavily.",
+    "Title": "Munich",
+    "Author": "Robert Harris",
+    "Sfw": "yes"
   }
 ]

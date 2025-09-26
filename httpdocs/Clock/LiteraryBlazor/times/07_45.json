@@ -1,47 +1,65 @@
-[
+﻿[
   {
-    "time": "07:45",
-    "quote_first": "Tony marks papers until ",
-    "quote_time_case": "quarter to eight",
-    "quote_last": ". Sunlight floods the room, made golden by the yellow leaves outside; a jet flies over; the garbage truck approaches along the street, clanking like a tank.",
-    "title": "The Robber Bride",
-    "author": "Margaret Atwood",
-    "sfw": "yes"
+    "Time": "07:45",
+    "Quote_first": "As for Koch, he spent half an hour at the silversmith’s below, before he went up to the old woman and he left him at exactly a ",
+    "Quote_time_case": "quarter to eight",
+    "Quote_last": ". Now just consider…”",
+    "Title": "Crime and Punishment",
+    "Author": "Fyodor Dostoyevsky",
+    "Sfw": "yes"
   },
   {
-    "time": "07:45",
-    "quote_first": "",
-    "quote_time_case": "Seven-forty-five",
-    "quote_last": " the black boys move down the line of Chronics taping catheters on the ones that will hold still for it. Catheters are second-hand condoms the ends clipped off and rubber-banded to tubes that run down pantlegs to a plastic sack marked DISPOSABLE NOT TO BE RE-USED, which it is my job to wash out at the end of each day.",
-    "title": "One Flew Over the Cuckoo’s Nest",
-    "author": "Ken Kesey",
-    "sfw": "yes"
+    "Time": "07:45",
+    "Quote_first": "This morning I took the launch out for forty minutes or so to test the engine. She's been giving a bit of trouble. That took from ",
+    "Quote_time_case": "seven-forty-five",
+    "Quote_last": " until twenty past eight, near enough.",
+    "Title": "The Lighthouse",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "07:45",
-    "quote_first": "“Contrary to his habit of being late, Pierre on that day arrived at the Bergs’ house, not at ten but at ",
-    "quote_time_case": "fifteen minutes to eight",
-    "quote_last": ".”",
-    "title": "War and Peace",
-    "author": "Leo Tostoy",
-    "sfw": "yes"
+    "Time": "07:45",
+    "Quote_first": "Tony marks papers until ",
+    "Quote_time_case": "quarter to eight",
+    "Quote_last": ". Sunlight floods the room, made golden by the yellow leaves outside; a jet flies over; the garbage truck approaches along the street, clanking like a tank.",
+    "Title": "The Robber Bride",
+    "Author": "Margaret Atwood",
+    "Sfw": "yes"
   },
   {
-    "time": "07:45",
-    "quote_first": "Mr Green left for work at a ",
-    "quote_time_case": "quarter to eight",
-    "quote_last": ", as he did every morning. He walked down his front steps carrying his empty-looking leatherette briefcase with the noisy silver clasps, opened his car door, and ducked his head to climb into the driver&rsquo;s seat.",
-    "title": "A Crime in The Neighborhood",
-    "author": "Suzanne Berne",
-    "sfw": "yes"
+    "Time": "07:45",
+    "Quote_first": "",
+    "Quote_time_case": "Seven-forty-five",
+    "Quote_last": " the black boys move down the line of Chronics taping catheters on the ones that will hold still for it. Catheters are second-hand condoms the ends clipped off and rubber-banded to tubes that run down pantlegs to a plastic sack marked DISPOSABLE NOT TO BE RE-USED, which it is my job to wash out at the end of each day.",
+    "Title": "One Flew Over the Cuckoo’s Nest",
+    "Author": "Ken Kesey",
+    "Sfw": "no"
   },
   {
-    "time": "07:45",
-    "quote_first": "Mr Green left for work at a ",
-    "quote_time_case": "quarter to eight",
-    "quote_last": ", as he did every morning. He walked down his front steps carrying his empty-looking leatherette briefcase with the noisy silver clasps, opened his car door, and ducked his head to climb into the driver&rsquo;s seat.",
-    "title": "A crime in the neighborhood",
-    "author": "Suzanne Berne",
-    "sfw": "yes"
+    "Time": "07:45",
+    "Quote_first": "Contrary to his habit of being late, Pierre on that day arrived at the Bergs’ house, not at ten but at ",
+    "Quote_time_case": "fifteen minutes to eight",
+    "Quote_last": ".",
+    "Title": "War and Peace",
+    "Author": "Leo Tolstoy",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:45",
+    "Quote_first": "Mr. Green left for work at a ",
+    "Quote_time_case": "quarter to eight",
+    "Quote_last": ", as he did every morning. He walked down his front steps carrying his empty-looking leatherette briefcase with the noisy silver clasps, opened his car door, and ducked his head to climb into the driver's seat.",
+    "Title": "A Crime in the Neighborhood",
+    "Author": "Suzanne Berne",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:45",
+    "Quote_first": "He taught me that if I had to meet someone for an appointment, I must refuse to follow the \"stupid human habit\" of arbitrarily choosing a time based on fifteen-minute intervals. \"Never meet people at ",
+    "Quote_time_case": "7:45",
+    "Quote_last": " or 6:30, Jasper, but pick times like 7:12 and 8:03!\"",
+    "Title": "A Fraction of the Whole",
+    "Author": "Steve Toltz",
+    "Sfw": "yes"
   }
 ]

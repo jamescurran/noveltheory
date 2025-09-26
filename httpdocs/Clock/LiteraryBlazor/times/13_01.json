@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "13:01",
-    "quote_first": "There&rsquo;s five fathoms out there, he said. It&rsquo;ll be swept up that way when the tide comes in ",
-    "quote_time_case": "about one",
-    "quote_last": ". It&rsquo;s nine days today.",
-    "title": "Ulysses",
-    "author": "James Joyce",
-    "sfw": "yes"
+    "Time": "13:01",
+    "Quote_first": "He heard a distant confused yelling. Harse and the cop? But it didn't matter. The only thing that mattered was getting to the Nexus Point at ",
+    "Quote_time_case": "one minute past one",
+    "Quote_last": ".",
+    "Title": "Survival Kit",
+    "Author": "Frederik Pohl",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "13:01",
+    "Quote_first": "There's five fathoms out there, he said. It'll be swept up that way when the tide comes in ",
+    "Quote_time_case": "about one",
+    "Quote_last": ". It's nine days today.",
+    "Title": "Ulysses",
+    "Author": "James Joyce",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "13:01",
+    "Quote_first": "At ",
+    "Quote_time_case": "about one o'clock",
+    "Quote_last": " the overseer arrived and told them he had no jobs for them.",
+    "Title": "A Clergyman's Daughter",
+    "Author": "George Orwell",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "13:01",
+    "Quote_first": "It was ",
+    "Quote_time_case": "a little after one o'clock",
+    "Quote_last": " when I got there, time for lunch, so I had it. The food was awful. But it would go on the expense account, and after I'd eaten I got out my notebook and put it down. Lunch $1.50. Taxi $1.00.",
+    "Title": "The Big Clock",
+    "Author": "Kenneth Fearing",
+    "Sfw": "yes"
   }
 ]

@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "02:45",
-    "quote_first": "He glanced down at his watch. He had been smiling as he stroked her awake, and was smiling now. “",
-    "quote_time_case": "Quarter to three",
-    "quote_last": ". I sat in my stupid old motel room for almost two hours after we talked, trying to convince myself that what I was thinking couldn’t be true. Only I didn’t get where I am by dodging the truth.”",
-    "title": "Full Dark, No Stars",
-    "author": "Stephen King",
-    "sfw": "yes"
+    "Time": "02:45",
+    "Quote_first": "When he woke up it was already night, and the moon was shining into the room. He looked at his watch: it was a ",
+    "Quote_time_case": "quarter to three",
+    "Quote_last": ". Sleep had left him; he sat down upon his bed and thought of the funeral of the old Countess.",
+    "Title": "Queen of Spades",
+    "Author": "Alexsander S. Pushkin",
+    "Sfw": "yes"
   },
   {
-    "time": "02:45",
-    "quote_first": "",
-    "quote_time_case": "0245h",
-    "quote_last": "., Ennet House, the hours that are truly wee.",
-    "title": "Infinite Jest",
-    "author": "David Foster Wallace",
-    "sfw": "yes"
+    "Time": "02:45",
+    "Quote_first": "He glanced down at his watch. He had been smiling as he stroked her awake, and was smiling now. “",
+    "Quote_time_case": "Quarter to three",
+    "Quote_last": ". I sat in my stupid old motel room for almost two hours after we talked, trying to convince myself that what I was thinking couldn’t be true. Only I didn’t get where I am by dodging the truth.”",
+    "Title": "Full Dark, No Stars",
+    "Author": "Stephen King",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:45",
+    "Quote_first": "",
+    "Quote_time_case": "0245h",
+    "Quote_last": "., Ennet House, the hours that are truly wee.",
+    "Title": "Infinite Jest",
+    "Author": "David Foster Wallace",
+    "Sfw": "yes"
   }
 ]

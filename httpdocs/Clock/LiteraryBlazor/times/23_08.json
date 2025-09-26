@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "23:08",
-    "quote_first": "“This is my first pass,” Wilson said. “East to west, at ",
-    "quote_time_case": "11:08",
-    "quote_last": ". We’re looking from the left-wing camera which is running at ninety-six frames per second. As you can see, my altitude is falling rapidly. Straight ahead is the main street of the target …”",
-    "title": "The Andromeda Strain",
-    "author": "Michael Crichton",
-    "sfw": "yes"
+    "Time": "23:08",
+    "Quote_first": "He glanced up so that he could see the time on the datastrip along the upper edge of his helmet: ",
+    "Quote_time_case": "11:08",
+    "Quote_last": ":23. Ten minutes. They walked unsteadily on.",
+    "Title": "The Infinite Day",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:08",
+    "Quote_first": "“This is my first pass,” Wilson said. “East to west, at ",
+    "Quote_time_case": "11:08",
+    "Quote_last": ". We’re looking from the left-wing camera which is running at ninety-six frames per second. As you can see, my altitude is falling rapidly.”",
+    "Title": "The Andromeda Strain",
+    "Author": "Michael Crichton",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "20:21",
-    "quote_first": "At ",
-    "quote_time_case": "8.21",
-    "quote_last": ", after a knock at the door, a constable said a military police vehicle had just driven into the courtyard, the driver asking for &ldquo;Mr.&rdquo; Murray.",
-    "title": "The Ipcress File",
-    "author": "Len Deighton",
-    "sfw": "yes"
+    "Time": "20:21",
+    "Quote_first": "It was ",
+    "Quote_time_case": "twenty-one minutes past eight",
+    "Quote_last": ". The town clerk’s office would be open until nine o’clock. The day was Saturday and taxpayers came in to settle their assessments and water rents. There was time, then, that night, to get a marriage license.",
+    "Title": "The Fog",
+    "Author": "William Dudley Pelly",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "20:21",
+    "Quote_first": "At ",
+    "Quote_time_case": "8.21",
+    "Quote_last": ", after a knock at the door, a constable said a military police vehicle had just driven into the courtyard, the driver asking for \"Mr.\" Murray.",
+    "Title": "The Ipcress File",
+    "Author": "Len Deighton",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "01:27",
-    "quote_first": "At ",
-    "quote_time_case": "twenty-seven minutes past one",
-    "quote_last": " she felt as if she was levitating out of her body.",
-    "title": "Trackers",
-    "author": "Deon Meyer",
-    "sfw": "yes"
+    "Time": "01:27",
+    "Quote_first": "It was a receipt for the purchase of 13.6 gallons of gas, a credit card transaction bearing Soderburg's signature. It had been generated at the Food 'N Fuel at ",
+    "Quote_time_case": "1:27 A.M.",
+    "Quote_last": " on January 1.",
+    "Title": "Blood Hollow",
+    "Author": "William Kent Krueger",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "01:27",
+    "Quote_first": "At ",
+    "Quote_time_case": "twenty-seven minutes past one",
+    "Quote_last": " she felt as if she was levitating out of her body.",
+    "Title": "Trackers",
+    "Author": "Deon Meyer",
+    "Sfw": "yes"
   }
 ]

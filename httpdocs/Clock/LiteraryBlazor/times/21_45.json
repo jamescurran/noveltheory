@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "21:45",
-    "quote_first": "But for some unfathomable reason-birth, death, the end of the universe and all things available to man-Cody Menhoff&rsquo;s was closed at ",
-    "quote_time_case": "9:45 PM",
-    "quote_last": " on a Thursday&hellip;",
-    "title": "Riven Rock",
-    "author": "T. C. Boyle",
-    "sfw": "yes"
+    "Time": "21:45",
+    "Quote_first": "Hattie would certainly return soon. She wouldn't leave a room for long while Char occupied it.<br />My dance ended as the clock struck ",
+    "Quote_time_case": "the quarter before ten",
+    "Quote_last": ".",
+    "Title": "Ella Enchanted",
+    "Author": "Gail Carson Levine",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:45",
+    "Quote_first": "But for some unfathomable reason-birth, death, the end of the universe and all things available to man-Cody Menhoff's was closed at ",
+    "Quote_time_case": "9:45 PM",
+    "Quote_last": " on a Thursday...",
+    "Title": "Riven Rock",
+    "Author": "T.C. Boyle",
+    "Sfw": "yes"
   }
 ]

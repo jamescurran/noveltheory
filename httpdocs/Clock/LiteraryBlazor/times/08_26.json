@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "08:26",
-    "quote_first": "It exploded much later than intended, probably a good twelve hours later, at ",
-    "quote_time_case": "twenty-six minutes past eight",
-    "quote_last": " on Monday morning. Several defunct wristwatches, the property of victims, confirmed the time. As with its predecessors over the last few months, there had been no warning.",
-    "title": "The Little Drummer Girl",
-    "author": "John Le Carre",
-    "sfw": "yes"
+    "Time": "08:26",
+    "Quote_first": "He turned around and asked the youth, “What’s the time?” The young man looked proudly at his new acquisition, which he hadn’t taken his eyes off for one moment.<br/>“",
+    "Quote_time_case": "Twenty-six minutes after eight",
+    "Quote_last": " and twenty seconds.”",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:26",
+    "Quote_first": "It exploded much later than intended, probably a good twelve hours later, at ",
+    "Quote_time_case": "twenty-six minutes past eight",
+    "Quote_last": " on Monday morning. Several defunct wristwatches, the property of victims, confirmed the time. As with its predecessors over the last few months, there had been no warning.",
+    "Title": "The Little Drummer Girl",
+    "Author": "John le Carré",
+    "Sfw": "yes"
   }
 ]

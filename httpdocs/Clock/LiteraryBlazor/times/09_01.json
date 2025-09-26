@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "09:01",
-    "quote_first": "",
-    "quote_time_case": "9:01am",
-    "quote_last": " lay in bed, staring at ceiling.",
-    "title": "A Fraction of the Whole",
-    "author": "Steve Toltz",
-    "sfw": "yes"
+    "Time": "09:01",
+    "Quote_first": "“Good. I might just call you at ",
+    "Quote_time_case": "one minute past nine",
+    "Quote_last": " that morning, and I may be able to repay several of your favors.”",
+    "Title": "Be Careful What You Wish For",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:01",
+    "Quote_first": "As Dexter passed under the digital clock, its red numbers clicked to ",
+    "Quote_time_case": "9:01",
+    "Quote_last": ". The doors slid open and he marched out onto the sidewalk. Three black limousines were waiting in line with drivers by their doors.",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:01",
+    "Quote_first": "He paced around the room, using the time to rehearse his questions, questions that mustn’t sound prepared. At ",
+    "Quote_time_case": "one minute past nine",
+    "Quote_last": ", he took the piece of paper out of his pocket and dialed the number.",
+    "Title": "A Prisoner of Birth",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:01",
+    "Quote_first": "",
+    "Quote_time_case": "9:01 am",
+    "Quote_last": " lay in bed, staring at ceiling.",
+    "Title": "A Fraction of the Whole",
+    "Author": "Steve Toltz",
+    "Sfw": "yes"
   }
 ]

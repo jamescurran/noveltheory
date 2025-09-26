@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "11:25",
-    "quote_first": "At 10.15 Arlena departed from her rondezvous, a minute or two later Patrick Redfern came down and registered surprise, annoyance, etc. Christine&rsquo;s task was easy enough. Keeping her own watch concealed she asked Linda at ",
-    "quote_time_case": "twenty-five past eleven",
-    "quote_last": " what time it was. Linda looked at her watch and replied that it was a quarter to twelve.",
-    "title": "Evil under the Sun",
-    "author": "Agatha Christie",
-    "sfw": "yes"
+    "Time": "11:25",
+    "Quote_first": "The BEA Viscount landed at Geneva airport at ",
+    "Quote_time_case": "eleven twenty-five",
+    "Quote_last": " local time that morning, a few minutes later than scheduled. The stewardess advised passengers to put their watches forward one hour to Central European Time.",
+    "Title": "A Matter of Honor",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "11:25",
-    "quote_first": "When, at about ",
-    "quote_time_case": "11.25am",
-    "quote_last": ", Katharina Blum was finally taken from her apartment for questioning, it was decided not to handcuff her at all.",
-    "title": "The Lost Honour of Katharina Blum",
-    "author": "Heinrich Böll",
-    "sfw": "yes"
+    "Time": "11:25",
+    "Quote_first": "At 10.15 Arlena departed from her rondezvous, a minute or two later Patrick Redfern came down and registered surprise, annoyance, etc. Christine's task was easy enough. Keeping her own watch concealed, she asked Linda at ",
+    "Quote_time_case": "twenty-five past eleven",
+    "Quote_last": " what time it was. Linda looked at her watch and replied that it was a quarter to twelve.",
+    "Title": "Evil Under the Sun",
+    "Author": "Agatha Christie",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:25",
+    "Quote_first": "When, at about ",
+    "Quote_time_case": "11.25 am",
+    "Quote_last": ", Katharina Blum was finally taken from her apartment for questioning, it was decided not to handcuff her at all.",
+    "Title": "The Lost Honour of Katharina Blum",
+    "Author": "Heinrich Böll",
+    "Sfw": "yes"
   }
 ]

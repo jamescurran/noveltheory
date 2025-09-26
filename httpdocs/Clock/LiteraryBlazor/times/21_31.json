@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "21:31",
-    "quote_first": "I took some juice out of the refrigerator and sat down at the kitchen table with it. On the table was a note from my girlfriend: &ldquo;Gone out to eat. Back by 9:30.&rdquo; The digital clock on the table read 9:30. I watched it flip over to ",
-    "quote_time_case": "9:31",
-    "quote_last": ", then to 9:32.",
-    "title": "A Wild Sheep Chase",
-    "author": "Haruki Murakami",
-    "sfw": "yes"
+    "Time": "21:31",
+    "Quote_first": "His phone rang at ",
+    "Quote_time_case": "9:31",
+    "Quote_last": ". Pat grabbed it, and was relieved to hear Mr. Levy’s voice on the other end of the line.",
+    "Title": "You'll Never Live to Regret It",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:31",
+    "Quote_first": "I took some juice out of the refrigerator and sat down at the kitchen table with it. On the table was a note from my girlfriend: 'Gone out to eat. Back by 9:30.' The digital clock on the table read 9:30. I watched it flip over to ",
+    "Quote_time_case": "9:31",
+    "Quote_last": ", then to 9:32.",
+    "Title": "A Wild Sheep Chase",
+    "Author": "Haruki Murakami",
+    "Sfw": "yes"
   }
 ]

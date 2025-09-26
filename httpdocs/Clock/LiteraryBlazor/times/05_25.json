@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "05:25",
-    "quote_first": "At ",
-    "quote_time_case": "5:25 a.m.",
-    "quote_last": " the doorbell rings, always an evil omen. I stagger to the intercom and push the button.",
-    "title": "The Time Traveler’s Wife",
-    "author": "Audrey Niffenegger",
-    "sfw": "yes"
+    "Time": "05:25",
+    "Quote_first": "At ",
+    "Quote_time_case": "5:25 a.m.",
+    "Quote_last": " the doorbell rings, always an evil omen. I stagger to the intercom and push the button.",
+    "Title": "The Time Traveler’s Wife",
+    "Author": "Audrey Niffenegger",
+    "Sfw": "yes"
   },
   {
-    "time": "05:25",
-    "quote_first": "George&rsquo;s train home from New Street leaves at ",
-    "quote_time_case": "5.25",
-    "quote_last": ". On the return journey, there are rarely schoolboys.",
-    "title": "Arthur and George",
-    "author": "Julian Barnes",
-    "sfw": "yes"
+    "Time": "05:25",
+    "Quote_first": "George's train home from New Street leaves at ",
+    "Quote_time_case": "5.25",
+    "Quote_last": ". On the return journey, there are rarely schoolboys.",
+    "Title": "Arthur and George",
+    "Author": "Julian Barnes",
+    "Sfw": "yes"
   }
 ]

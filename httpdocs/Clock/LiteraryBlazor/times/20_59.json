@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "20:59",
-    "quote_first": "For the rest of the evening, nobody talked. They just drank, ate, sat in different parts of the shack. Sarah bit her nails, pretended to be busy at the food table. Kendra sat on the couch, her knees pulled up, her head in her arms. Christy stood by the window, examining the rain, her arms crossed, her face pinched.<br>At ",
-    "quote_time_case": "10:59 P.M.",
-    "quote_last": ", Kendra’s walkie-talkie beeped.",
-    "title": "Reprieve",
-    "author": "James Han Mattson",
-    "sfw": "yes"
+    "Time": "20:59",
+    "Quote_first": "However, you will go no farther than two miles from the barracks, you will behave in a manner that befits a Royal Fusilier and you will report back to the guardroom sober as a judge at ",
+    "Quote_time_case": "one minute before nine",
+    "Quote_last": ".",
+    "Title": "As The Crow Flies",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "20:59",
-    "quote_first": "“Well, what an amazing culinary experience,” Eva said at ",
-    "quote_time_case": "8:59 p.m.",
-    "quote_last": ", when Prager’s car parked in front of her apartment.",
-    "title": "Kitchens of the Great Midwest",
-    "author": "J. Ryan Stradal",
-    "sfw": "yes"
+    "Time": "20:59",
+    "Quote_first": "Normally an assistant would have put [the television] on for him at ",
+    "Quote_time_case": "one minute to nine",
+    "Quote_last": ". He sat watching a Nigerian woman give a talk on dressmaking, followed by the weather forecast man who supplied Eduardo with the revealing information that the temperature would continue to be hot for the next month.",
+    "Title": "The Coup",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "20:59",
+    "Quote_first": "Well, what an amazing culinary experience, Eva said at ",
+    "Quote_time_case": "8:59 p.m.",
+    "Quote_last": ", when Prager’s car parked in front of her apartment.",
+    "Title": "Kitchens of the Great Midwest",
+    "Author": "J. Ryan Stradal",
+    "Sfw": "yes"
   }
 ]

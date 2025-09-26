@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "21:22",
-    "quote_first": "Fifteen minutes later (",
-    "quote_time_case": "21.22 hrs",
-    "quote_last": "), Miss Squire arrives in Skipton where she is booked into a local B&B. This B&B is located directly across the road from Mhairi Callaghan&rsquo;s Feathercuts.",
-    "title": "Burley Cross Postbox Theft",
-    "author": "Nicola Barker",
-    "sfw": "yes"
+    "Time": "21:22",
+    "Quote_first": "Fifteen minutes later (",
+    "Quote_time_case": "21.22 hrs",
+    "Quote_last": "), Miss Squire arrives in Skipton where she is booked into a local B&B. This B&B is located directly across the road from Mhairi Callaghan's Feathercuts.",
+    "Title": "Burley Cross Postbox Theft",
+    "Author": "Nicola Barker",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:22",
+    "Quote_first": "Two days later, on the second of February at ",
+    "Quote_time_case": "9:22",
+    "Quote_last": " Jerusalem time, the Dominion launched a simultaneous and massive attack on twenty-two of the worlds between Bannermere and Earth.",
+    "Title": "The Infinite Day",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
   }
 ]

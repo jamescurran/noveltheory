@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "11:08",
-    "quote_first": "“This is my first pass,” Wilson said. “East to west, at ",
-    "quote_time_case": "11:08",
-    "quote_last": ". We’re looking from the left-wing camera which is running at ninety-six frames per second. As you can see, my altitude is falling rapidly. Straight ahead is the main street of the target …”",
-    "title": "The Andromeda Strain",
-    "author": "Michael Crichton",
-    "sfw": "yes"
+    "Time": "11:08",
+    "Quote_first": "Ellis marched back to his desk, battling an onset of panic. In the row of wall clocks, the second hands were relentlessly sprinting as if in a race. Local time was ",
+    "Quote_time_case": "11:08",
+    "Quote_last": ". <br/> So much for his lunch plans.",
+    "Title": "Sold on a Monday",
+    "Author": "Kristina McMorris",
+    "Sfw": "yes"
   },
   {
-    "time": "11:08",
-    "quote_first": "The bursar was standing in the hall with his arms folded across his chest and when he caught sight of the fat young man he looked significantly at the clock. It was ",
-    "quote_time_case": "eight minutes past eleven",
-    "quote_last": ".",
-    "title": "Stephen Hero",
-    "author": "James Joyce",
-    "sfw": "yes"
+    "Time": "11:08",
+    "Quote_first": "He glanced up so that he could see the time on the datastrip along the upper edge of his helmet: ",
+    "Quote_time_case": "11:08",
+    "Quote_last": ":23. Ten minutes. They walked unsteadily on.",
+    "Title": "The Infinite Day",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:08",
+    "Quote_first": "“This is my first pass,” Wilson said. “East to west, at ",
+    "Quote_time_case": "11:08",
+    "Quote_last": ". We’re looking from the left-wing camera which is running at ninety-six frames per second. As you can see, my altitude is falling rapidly. Straight ahead is the main street of the target.”",
+    "Title": "The Andromeda Strain",
+    "Author": "Michael Crichton",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:08",
+    "Quote_first": "The bursar was standing in the hall with his arms folded across his chest and when he caught sight of the fat young man he looked significantly at the clock. It was ",
+    "Quote_time_case": "eight minutes past eleven",
+    "Quote_last": ".",
+    "Title": "Stephen Hero",
+    "Author": "James Joyce",
+    "Sfw": "yes"
   }
 ]

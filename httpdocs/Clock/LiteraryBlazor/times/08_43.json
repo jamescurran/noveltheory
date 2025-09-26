@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "08:43",
-    "quote_first": "&ldquo;You understand this tape recorder is on?&rdquo; &ldquo;Uh huh&rdquo; &ldquo;And it&rsquo;s Wednesday, May 15, at ",
-    "quote_time_case": "eight forty-three",
-    "quote_last": " in the mornin'.&rdquo; &ldquo;If you say so&quot;",
-    "title": "A Time to Kill",
-    "author": "John Grisham",
-    "sfw": "yes"
+    "Time": "08:43",
+    "Quote_first": "Either way, he mustn’t be allowed to return to the White House.” The line went dead. Cavalli knew that his father was right on both counts. Cavalli checked his watch again: ",
+    "Quote_time_case": "8:43",
+    "Quote_last": ".|Honor Among Thieves|Jeffrey Archer|sfw\r\n08:43|eight forty-three|You understand this tape recorder is on?\"<br/>\"Uh huh\"<br/>\"And it's Wednesday, May 15, at eight forty-three in the mornin'.\"<br/>\"If you say so\"",
+    "Title": "A Time to Kill",
+    "Author": "John Grisham",
+    "Sfw": "yes"
   },
   {
-    "time": "08:43",
-    "quote_first": "",
-    "quote_time_case": "8.43 a.m.",
-    "quote_last": " Go past tropical fish shop",
-    "title": "The Curious Incident Of The Dog In The Night-Time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "08:43",
+    "Quote_first": "",
+    "Quote_time_case": "8.43 a.m.",
+    "Quote_last": " Go past tropical fish shop",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
   }
 ]

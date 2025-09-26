@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "09:17",
-    "quote_first": "",
-    "quote_time_case": "9.17am",
-    "quote_last": " sat in bed, staring out window.",
-    "title": "A Fraction of the Whole",
-    "author": "Steve Toltz",
-    "sfw": "yes"
+    "Time": "09:17",
+    "Quote_first": "The task was allocated to the Naval tug. Not only was she a more suitable vessel than a destroyer for working close inshore among rocks, she also happened to be much nearer. She sailed from Lochmaddy at ",
+    "Quote_time_case": "09.17 hours",
+    "Quote_last": ".",
+    "Title": "Atlantic Fury",
+    "Author": "Hammond Innes",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:17",
+    "Quote_first": "",
+    "Quote_time_case": "9:17 am",
+    "Quote_last": " sat in bed, staring out window.",
+    "Title": "A Fraction of the Whole",
+    "Author": "Steve Toltz",
+    "Sfw": "yes"
   }
 ]

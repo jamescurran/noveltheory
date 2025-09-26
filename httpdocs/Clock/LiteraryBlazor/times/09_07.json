@@ -1,20 +1,47 @@
-[
+﻿[
   {
-    "time": "09:07",
-    "quote_first": "",
-    "quote_time_case": "9:07am",
-    "quote_last": " lay in bed, staring at ceiling",
-    "title": "A Fraction of the Whole",
-    "author": "Steve Toltz",
-    "sfw": "yes"
+    "Time": "09:07",
+    "Quote_first": "During the journey Septimus would read his newspaper and smoke two cigarettes, arriving at Cannon Street at ",
+    "Quote_time_case": "9:07",
+    "Quote_last": ".",
+    "Title": "Broken Routine",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "09:07",
-    "quote_first": "It was a sparkling morning, ",
-    "quote_time_case": "9:07",
-    "quote_last": " by the clock when Mrs. Flett stepped aboard the Imperial Limited at the Tyndall station, certain that her life was ruined, but managing, through an effort of will, to hold herself erect and to affect an air of preoccupation and liveliness.",
-    "title": "The Stone Diaries",
-    "author": "Carol Shields",
-    "sfw": "yes"
+    "Time": "09:07",
+    "Quote_first": "Hadn't Father Presteign said that the post came at nine or shortly after? \"Shortly after\" could mean anything. They could be waiting for half an hour. Five past nine. ",
+    "Quote_time_case": "Seven minutes past",
+    "Quote_last": ". And then it came.",
+    "Title": "A Certain Justice",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:07",
+    "Quote_first": "The seventh day the blinds in a downstairs window were left up in the morning. Luke saw a light go on and off at ",
+    "Quote_time_case": "9:07",
+    "Quote_last": ", two full hours after the Sports Family had left.",
+    "Title": "Among the Hidden",
+    "Author": "Margaret Peterson Haddix",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:07",
+    "Quote_first": "",
+    "Quote_time_case": "9:07 am",
+    "Quote_last": " lay in bed, staring at ceiling.",
+    "Title": "A Fraction of the Whole",
+    "Author": "Steve Toltz",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:07",
+    "Quote_first": "It was a sparkling morning, ",
+    "Quote_time_case": "9:07",
+    "Quote_last": " by the clock when Mrs. Flett stepped aboard the Imperial Limited at the Tyndall station, certain that her life was ruined, but managing, through an effort of will, to hold herself erect and to affect an air of preoccupation and liveliness.",
+    "Title": "The Stone Diaries",
+    "Author": "Carol Shields",
+    "Sfw": "yes"
   }
 ]

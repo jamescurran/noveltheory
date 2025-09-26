@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "02:12",
-    "quote_first": "Then the lights went out all over the city. It happened at ",
-    "quote_time_case": "2.12am",
-    "quote_last": " according to power-house records, but Blake&rsquo;s diary gives no indication of the time. The entry is merely, &lsquo;Lights out - God help me.&rsquo;",
-    "title": "The Haunter of the Dark",
-    "author": "HP Lovecraft",
-    "sfw": "yes"
+    "Time": "02:12",
+    "Quote_first": "At ",
+    "Quote_time_case": "two twelve A.M.",
+    "Quote_last": ", Werner knows, the Frenchman will broadcast again, and Werner will have to switch off the transceiver or else pretend that he hears only static.",
+    "Title": "All the Light We Cannot See",
+    "Author": "Anthony Doerr",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:12",
+    "Quote_first": "Then the lights went out all over the city. It happened at ",
+    "Quote_time_case": "2.12 am",
+    "Quote_last": " according to power-house records, but Blake's diary gives no indication of the time. The entry is merely, 'Lights out - God help me.'",
+    "Title": "The Haunter of the Dark",
+    "Author": "H.P. Lovecraft",
+    "Sfw": "yes"
   }
 ]

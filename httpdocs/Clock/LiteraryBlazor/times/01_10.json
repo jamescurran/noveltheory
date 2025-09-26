@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "01:10",
-    "quote_first": "It was at ",
-    "quote_time_case": "ten minutes past one",
-    "quote_last": " by Bond’s watch when, at the high table, the whole pattern of play suddenly altered.",
-    "title": "Casino Royale",
-    "author": "Ian Fleming",
-    "sfw": "yes"
+    "Time": "01:10",
+    "Quote_first": "The back door was unbolted, Sir, while Caldwell and Miss Makepiece checked the lights. That was at about ",
+    "Quote_time_case": "ten past one",
+    "Quote_last": ".",
+    "Title": "The Murder of Santa Claus",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "01:10",
-    "quote_first": "February 26, Saturday - Richards went out ",
-    "quote_time_case": "1.10am",
-    "quote_last": " and found it clearing a bit, so we got under way as soon as possible, which was 2:10a.m.",
-    "title": "South: The Endurance Expedition",
-    "author": "Ernest Shackleton",
-    "sfw": "yes"
+    "Time": "01:10",
+    "Quote_first": "It was at ",
+    "Quote_time_case": "ten minutes past one",
+    "Quote_last": " by Bond’s watch when, at the high table, the whole pattern of play suddenly altered.",
+    "Title": "Casino Royale",
+    "Author": "Ian Fleming",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "01:10",
+    "Quote_first": "February 26, Saturday - Richards went out ",
+    "Quote_time_case": "1.10 am",
+    "Quote_last": " and found it clearing a bit, so we got under way as soon as possible, which was 2:10a.m.",
+    "Title": "South: The Endurance Expedition",
+    "Author": "Ernest Shackleton",
+    "Sfw": "yes"
   }
 ]

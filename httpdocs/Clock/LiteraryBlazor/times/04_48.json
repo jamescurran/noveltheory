@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "04:48",
-    "quote_first": "At ",
-    "quote_time_case": "4:48",
-    "quote_last": " the happy hour when clarity visits warm darkness which soaks my eyes I know no sin",
-    "title": "4:48 Psychosis",
-    "author": "Sarah Kane",
-    "sfw": "yes"
+    "Time": "04:48",
+    "Quote_first": "At ",
+    "Quote_time_case": "4:48",
+    "Quote_last": " the happy hour when clarity visits warm darkness which soaks my eyes I know no sin",
+    "Title": "4:48 Psychosis",
+    "Author": "Sarah Kane",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "04:48",
+    "Quote_first": "Thinking about the card warms me to the idea of walking under the arched doorway of the Newtons' home, but when I arrive at their house, the plan seems ridiculous. What am I doing? It's ",
+    "Quote_time_case": "4:48 a.m.",
+    "Quote_last": ", and I'm parked outside their darkened house.",
+    "Title": "What is the What",
+    "Author": "Dave Eggers",
+    "Sfw": "yes"
   }
 ]

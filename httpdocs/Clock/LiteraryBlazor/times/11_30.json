@@ -1,74 +1,110 @@
-[
+﻿[
   {
-    "time": "11:30",
-    "quote_first": "Five minutes later another truck pulls up behind the first. On the side of this one is a grinning cartoon boy woofing down a double cheeseburger. At ",
-    "quote_time_case": "eleven-thirty",
-    "quote_last": ", while people are lined up for burgers and fries and tacos and enchiladas, a hotdog wagon appears.",
-    "title": "Billy Summers",
-    "author": "Stephen King",
-    "sfw": "yes"
+    "Time": "11:30",
+    "Quote_first": "The boys' loud laughter turned into groans, however, when he coldly informed them they would have school all afternoon that day instead of the usual 8:00 to ",
+    "Quote_time_case": "11:30",
+    "Quote_last": ".",
+    "Title": "Bright Valley of Love",
+    "Author": "Edna Hong",
+    "Sfw": "yes"
   },
   {
-    "time": "11:30",
-    "quote_first": "I woke up in a panic, not screaming, just a groan from deep in my throat. I’d dozed off in the hard plastic chair by the window. The clock above the door showed ",
-    "quote_time_case": "11:30",
-    "quote_last": " and the ICU was dead silent. Adrenaline supply not yet depleted, I staggered to my feet.",
-    "title": "Echo",
-    "author": "Thomas Olde Heuvelt",
-    "sfw": "yes"
+    "Time": "11:30",
+    "Quote_first": "At ",
+    "Quote_time_case": "11:30 A.M.",
+    "Quote_last": ", Charlie ran out the school’s front door, jumped, and cleared all six concrete steps. He tore down the walk as fast as he could, his Red-Ball Jets slapping the pavement all the way to the street.",
+    "Title": "Blue Springs",
+    "Author": "Peter Rennebohm",
+    "Sfw": "yes"
   },
   {
-    "time": "11:30",
-    "quote_first": "And so it was that around ",
-    "quote_time_case": "half past eleven",
-    "quote_last": ", I found myself riding down to the Village on the Fifth Avenue bus with the street address of Hobart and Blackwell in my pocket, written on a page from one of the monogrammed notepads Mrs Barbour kept by the telephone.",
-    "title": "The Goldfinch",
-    "author": "Donna Tartt",
-    "sfw": "yes"
+    "Time": "11:30",
+    "Quote_first": "It was Tuesday-my half day-and at ",
+    "Quote_time_case": "11:30 a.m.",
+    "Quote_last": " a call came in. An eversion of the uterus in a cow. This is the tough job in the country practice and I felt the usual chill.",
+    "Title": "All Creatures Great and Small",
+    "Author": "James Herriot",
+    "Sfw": "yes"
   },
   {
-    "time": "11:30",
-    "quote_first": "“The extraordinary thing is,” he told Livia at ",
-    "quote_time_case": "eleven-thirty",
-    "quote_last": ", “you seem to be the only applicant. Or at least, the only one who’s showed up.”",
-    "title": "The Wedding Officer",
-    "author": "by Anthony Capella",
-    "sfw": "yes"
+    "Time": "11:30",
+    "Quote_first": "Five minutes later another truck pulls up behind the first. On the side of this one is a grinning cartoon boy woofing down a double cheeseburger. At ",
+    "Quote_time_case": "eleven-thirty",
+    "Quote_last": ", while people are lined up for burgers and fries and tacos and enchiladas, a hotdog wagon appears.",
+    "Title": "Billy Summers",
+    "Author": "Stephen King",
+    "Sfw": "yes"
   },
   {
-    "time": "11:30",
-    "quote_first": "&lsquo;It is now ",
-    "quote_time_case": "11.30",
-    "quote_last": ". The door to this room is shut, and will remain shut, barring emergencies, until 12.00. I am authorised to inform you that we are now under battle orders.",
-    "title": "Singularity Sky",
-    "author": "Charles Stross",
-    "sfw": "yes"
+    "Time": "11:30",
+    "Quote_first": "I woke up in a panic, not screaming, just a groan from deep in my throat. I’d dozed off in the hard plastic chair by the window. The clock above the door showed ",
+    "Quote_time_case": "11:30",
+    "Quote_last": " and the ICU was dead silent. Adrenaline supply not yet depleted, I staggered to my feet.",
+    "Title": "Echo",
+    "Author": "Thomas Olde Heuvelt",
+    "Sfw": "yes"
   },
   {
-    "time": "11:30",
-    "quote_first": "&ldquo;O, Frank - I made a mistake! - I thought that church with the spire was All Saints', and I was at the door at ",
-    "quote_time_case": "half-past eleven",
-    "quote_last": " to a minute as you said&hellip;&quot;",
-    "title": "Far from the madding crowd",
-    "author": "Thomas Hardy",
-    "sfw": "yes"
+    "Time": "11:30",
+    "Quote_first": "And so it was that around ",
+    "Quote_time_case": "half past eleven",
+    "Quote_last": ", I found myself riding down to the Village on the Fifth Avenue bus with the street address of Hobart and Blackwell in my pocket, written on a page from one of the monogrammed notepads Mrs Barbour kept by the telephone.",
+    "Title": "The Goldfinch",
+    "Author": "Donna Tartt",
+    "Sfw": "yes"
   },
   {
-    "time": "11:30",
-    "quote_first": "&ldquo;Thank-you,&rdquo; said C.B. quietly; but as he hung up his face was grim. In a few minutes he would have to break it to John that, although they had braved such dredful perils dring the earlier part of the night they had, after all, failed to save Christina. Beddows had abjured Satan at a little after ",
-    "quote_time_case": "half-past eleven",
-    "quote_last": ". By about eighteen minutes the Canon had beaten them to it again.&ldquo;",
-    "title": "To the Devil a Daughter",
-    "author": "Dennis Wheatley",
-    "sfw": "yes"
+    "Time": "11:30",
+    "Quote_first": "“The extraordinary thing is,” he told Livia at ",
+    "Quote_time_case": "eleven-thirty",
+    "Quote_last": ", “you seem to be the only applicant. Or at least, the only one who’s showed up.”",
+    "Title": "The Wedding Officer",
+    "Author": "Anthony Capella",
+    "Sfw": "yes"
   },
   {
-    "time": "11:30",
-    "quote_first": "This time it was Kumiko. The wall clock said ",
-    "quote_time_case": "11.30",
-    "quote_last": ".",
-    "title": "The Wind-up Bird Chronicle",
-    "author": "Haruki Murakami",
-    "sfw": "yes"
+    "Time": "11:30",
+    "Quote_first": "It is now ",
+    "Quote_time_case": "11.30",
+    "Quote_last": ". The door to this room is shut, and will remain shut, barring emergencies, until 12.00. I am authorised to inform you that we are now under battle orders.",
+    "Title": "Singularity Sky",
+    "Author": "Charles Stross",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:30",
+    "Quote_first": "O, Frank - I made a mistake! - I thought that church with the spire was All Saints', and I was at the door at ",
+    "Quote_time_case": "half-past eleven",
+    "Quote_last": " to a minute as you said.",
+    "Title": "Far From the Maddening Crowd",
+    "Author": "Thomas Hardy",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:30",
+    "Quote_first": "Thank-you, said C.B. quietly; but as he hung up his face was grim. In a few minutes he would have to break it to John that, although they had braved such dreadful perils dring the earlier part of the night they had, after all, failed to save Christina. Beddows had abjured Satan at a little after ",
+    "Quote_time_case": "half-past eleven",
+    "Quote_last": ". By about eighteen minutes the Canon had beaten them to it again.",
+    "Title": "To the Devil a Daughter",
+    "Author": "Dennis Wheatley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:30",
+    "Quote_first": "This time it was Kumiko. The wall clock said ",
+    "Quote_time_case": "11.30",
+    "Quote_last": ".",
+    "Title": "The Wind-up Bird Chronicle",
+    "Author": "Haruki Murakami",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:30",
+    "Quote_first": "About ",
+    "Quote_time_case": "11:30",
+    "Quote_last": " this morning I asked her if she was going to fix anything for Thanksgiving, and she looked at me like she didn't even know what I was talking about.",
+    "Title": "Don't You Dare Read This, Mrs. Dunphrey",
+    "Author": "Margaret Peterson Haddix",
+    "Sfw": "yes"
   }
 ]

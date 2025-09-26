@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "00:40",
-    "quote_first": "We sat in the car park till ",
-    "quote_time_case": "twenty to one",
-    "quote_last": "/ And now I&rsquo;m engaged to Miss Joan Hunter Dunn.",
-    "title": "A Subaltern's Love Song",
-    "author": "John Betjeman",
-    "sfw": "yes"
+    "Time": "00:40",
+    "Quote_first": "He looked around the carriage he was sitting in. It was full of night people, waiters, nurses, party returners, drunks—even a traffic warden. The train eventually pulled into his station at ",
+    "Quote_time_case": "twelve-forty",
+    "Quote_last": ".",
+    "Title": "A Matter of Honor",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "00:40",
+    "Quote_first": "It was the opinion of the forensic pathologist who saw the body at ",
+    "Quote_time_case": "twelve-forty",
+    "Quote_last": " that Mrs. O'Keefe had died very shortly after her return home.",
+    "Title": "A Certain Justice",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "00:40",
+    "Quote_first": "",
+    "Quote_time_case": "Twenty minutes to one",
+    "Quote_last": "? exclaimed Helen. \"My mother will certainly think we're lost. But I hate to go. It is magnificent, even if it is terrible.\"",
+    "Title": "White Ashes",
+    "Author": "Sidney R. Kennedy",
+    "Sfw": "yes"
   }
 ]

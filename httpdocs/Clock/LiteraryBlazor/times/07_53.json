@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "07:53",
-    "quote_first": "&ldquo;What time is it?&rdquo; &ldquo;",
-    "quote_time_case": "Seven to eight",
-    "quote_last": ". Won&rsquo;t be long now &hellip;&quot;",
-    "title": "Never go back",
-    "author": "Robert Goddard",
-    "sfw": "yes"
+    "Time": "07:53",
+    "Quote_first": "The plane swung around onto the take-off runway at 7:51, its jets revving before it moved slowly forward, then gathered speed. The wheels left the ground at ",
+    "Quote_time_case": "7:53",
+    "Quote_last": ".",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:53",
+    "Quote_first": "What time is it?<br/>\"",
+    "Quote_time_case": "Seven to eight",
+    "Quote_last": ". Won't be long now.\"",
+    "Title": "Never Go Back",
+    "Author": "Robert Goddard",
+    "Sfw": "yes"
   }
 ]

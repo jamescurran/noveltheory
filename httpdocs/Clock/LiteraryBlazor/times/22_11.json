@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "22:11",
-    "quote_first": "Therefore a sergeant called Trifonov had been on post all day or all week and then he had left at ",
-    "quote_time_case": "eleven minutes past ten",
-    "quote_last": " in the evening.",
-    "title": "The Enemy",
-    "author": "Lee Child",
-    "sfw": "yes"
+    "Time": "22:11",
+    "Quote_first": "But all of his senses were heightened when the knock at the hotel door came. He looked at the clock: ",
+    "Quote_time_case": "10:11 PM",
+    "Quote_last": ".",
+    "Title": "The Root of All Evil?",
+    "Author": "Ray Keating",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:11",
+    "Quote_first": "Therefore a sergeant called Trifonov had been on post all day or all week and then he had left at ",
+    "Quote_time_case": "eleven minutes past ten",
+    "Quote_last": " in the evening.",
+    "Title": "The Enemy",
+    "Author": "Lee Child",
+    "Sfw": "yes"
   }
 ]

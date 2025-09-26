@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "08:24",
-    "quote_first": "At 8:23 there seemed every chance of a lasting alliance starting between Florin and Guilder. At ",
-    "quote_time_case": "8:24",
-    "quote_last": " the two nations were very close to war.",
-    "title": "The Princess Bride",
-    "author": "William Goldman",
-    "sfw": "yes"
+    "Time": "08:24",
+    "Quote_first": "At 8:23 there seemed every chance of a lasting alliance starting between Florin and Guilder. At ",
+    "Quote_time_case": "8:24",
+    "Quote_last": " the two nations were very close to war.",
+    "Title": "The Princess Bride",
+    "Author": "William Goldman",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:24",
+    "Quote_first": "At ",
+    "Quote_time_case": "eight twenty-four",
+    "Quote_last": " the senior partner walked in.<br/>“I must apologize for keeping you away from your desks,” he began, “but this was not something that I felt could be covered by an internal memo, or slipped into my monthly report.”",
+    "Title": "Sons of Fortune",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:24",
+    "Quote_first": "Alex checked his watch as the waitress returned with his order: ",
+    "Quote_time_case": "8:24 a.m.",
+    "Quote_last": " He planned to enter the building for the first time at 8:55. He looked around the diner and wondered how many of the other customers worked at the bank, and were aware that their new chairman was sitting in one of the booths.",
+    "Title": "Heads You Win",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   }
 ]

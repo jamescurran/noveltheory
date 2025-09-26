@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "01:23",
-    "quote_first": "The clock marked ",
-    "quote_time_case": "twenty-three minutes past one",
-    "quote_last": ". He was suddenly full of agitation, yet hopeful. She had come! Who could tell what she would say? She might offer the most natural explanation of her late arrival.",
-    "title": "A Mummer's Tale",
-    "author": "Anatole France",
-    "sfw": "yes"
+    "Time": "01:23",
+    "Quote_first": "Croydon Central was declared at ",
+    "Quote_time_case": "1:23 a.m.",
+    "Quote_last": ", with a swing of 1.8 percent to the Conservatives.",
+    "Title": "This Was a Man",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "01:23",
+    "Quote_first": "The clock marked ",
+    "Quote_time_case": "twenty-three minutes past one",
+    "Quote_last": ". He was suddenly full of agitation, yet hopeful. She had come! Who could tell what she would say? She might offer the most natural explanation of her late arrival.",
+    "Title": "A Mummer's Tale",
+    "Author": "Anatole France",
+    "Sfw": "yes"
   }
 ]

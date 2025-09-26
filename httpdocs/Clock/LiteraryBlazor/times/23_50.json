@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "23:50",
-    "quote_first": "At ",
-    "quote_time_case": "11.50pm",
-    "quote_last": ", I got up extremely quietly, took my things from under the bed, and opened the door one millimeter at a time, so it wouldn&rsquo;t make any noise.",
-    "title": "Extremely Loud and Incredibly Close",
-    "author": "Jonathan Safran Foer",
-    "sfw": "yes"
+    "Time": "23:50",
+    "Quote_first": "The clock on the wall read ",
+    "Quote_time_case": "ten to midnight",
+    "Quote_last": ". Cork wanted to turn the hands back, do it all differently, be in all the right places at all the right times. He wanted a second chance at the last few days. The last few years.",
+    "Title": "Purgatory Ridge",
+    "Author": "William Kent Krueger",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:50",
+    "Quote_first": "Oh, Mr. MacLear, he said jocularly, \"I am glad you have just managed to escape breaking the Sabbath! You have had a close shave! It ",
+    "Quote_time_case": "wants ten minutes, hardly more, to the awful midnight hour",
+    "Quote_last": "!\"",
+    "Title": "Salted with Fire",
+    "Author": "George MacDonald",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:50",
+    "Quote_first": "At ",
+    "Quote_time_case": "11.50 pm",
+    "Quote_last": ", I got up extremely quietly, took my things from under the bed, and opened the door one millimeter at a time, so it wouldn't make any noise.",
+    "Title": "Extremely Loud and Incredibly Close",
+    "Author": "Jonathan Safran Foer",
+    "Sfw": "yes"
   }
 ]

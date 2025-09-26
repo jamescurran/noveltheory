@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "22:12",
-    "quote_first": "The Chinese women scuttled at an amazing rate, given their size and the bags' size. It was c. ",
-    "quote_time_case": "2212",
-    "quote_last": ":30-40h., smack in the middle of the former Interval of Issues Resolution.",
-    "title": "Infinite Jest",
-    "author": "David Foster Wallace",
-    "sfw": "yes"
+    "Time": "22:12",
+    "Quote_first": "The phone rang at ",
+    "Quote_time_case": "twelve minutes past ten",
+    "Quote_last": ". He grabbed the receiver, and immediately recognized the voice of the local party chairman. “Good evening, Peter.”",
+    "Title": "Mightier Than the Sword",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:12",
+    "Quote_first": "Still unable to sleep, Tengo was sitting on the floor, listening to the Duke Ellington record at low volume, when the phone rang again. The hands on the wall clock were pointing to ",
+    "Quote_time_case": "10:12",
+    "Quote_last": ".",
+    "Title": "1Q84",
+    "Author": "Haruki Murakami",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:12",
+    "Quote_first": "The Chinese women scuttled at an amazing rate, given their size and the bags' size. It was c. ",
+    "Quote_time_case": "2212",
+    "Quote_last": ":30-40h., smack in the middle of the former Interval of Issues Resolution.",
+    "Title": "Infinite Jest",
+    "Author": "David Foster Wallace",
+    "Sfw": "yes"
   }
 ]

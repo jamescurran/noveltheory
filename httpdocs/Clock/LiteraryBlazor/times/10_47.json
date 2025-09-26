@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "10:47",
-    "quote_first": "He whistles in the shower. It is ",
-    "quote_time_case": "10.47",
-    "quote_last": " and he is ready for the off.",
-    "title": "Trumpet",
-    "author": "Jackie Kay",
-    "sfw": "yes"
+    "Time": "10:47",
+    "Quote_first": "",
+    "Quote_time_case": "10:47 a.m.",
+    "Quote_last": " I'll just send him a tiny friendly message, nothing flirtatious, just to restore good relations.",
+    "Title": "Bridget Jones's Diary",
+    "Author": "Helen Fielding",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:47",
+    "Quote_first": "He whistles in the shower. It is ",
+    "Quote_time_case": "10.47",
+    "Quote_last": " and he is ready for the off.",
+    "Title": "Trumpet",
+    "Author": "Jackie Kay",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:47",
+    "Quote_first": "I reach for my phone and call Sam. His number is still disconnected. I plug in the USB again, make a fresh attempt at going through his files. My coffee grows cold and my back aches as I stare at the screen. It doesn’t amount to anything. I glanced at the time. ",
+    "Quote_time_case": "10.47 a.m.",
+    "Quote_last": "",
+    "Title": "The Ex-Husband",
+    "Author": "Karen Hamilton",
+    "Sfw": "yes"
   }
 ]

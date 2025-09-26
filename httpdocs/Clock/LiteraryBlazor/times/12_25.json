@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "12:25",
-    "quote_first": "Boys, do it now. God&rsquo;s time is ",
-    "quote_time_case": "12.25",
-    "quote_last": ".",
-    "title": "Ulysses",
-    "author": "James Joyce",
-    "sfw": "yes"
+    "Time": "12:25",
+    "Quote_first": "After a moment reality reasserted itself, and she realized she hadn't been hallucinating, but dreaming. The clock on the desk read 12:55. They'd begun their ten-minute session at ",
+    "Quote_time_case": "12:25",
+    "Quote_last": ", so obviously she had twenty minutes to account for.",
+    "Title": "The Enclave",
+    "Author": "Karen Hancock",
+    "Sfw": "yes"
   },
   {
-    "time": "12:25",
-    "quote_first": "",
-    "quote_time_case": "12.25pm",
-    "quote_last": ". 26. 27. Every time Billy saved a shot he looked heartbroken",
-    "title": "A Kestrel For a Knave",
-    "author": "Barry Hines",
-    "sfw": "yes"
+    "Time": "12:25",
+    "Quote_first": "Mr. Henry Urquhart of Messrs. Urquhart, Wimbush, and Portway was Josephine Fallon's solicitor. Dalgliesh's appointment with him was for ",
+    "Quote_time_case": "twelve twenty-five",
+    "Quote_last": " p.m., a time disobligingly chosen, he felt, to intimate that every minute of the solicitor's time was valuable and that he was prepared to spare the police no more than half an hour before lunch.",
+    "Title": "Shroud for a Nightingale",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "12:25",
+    "Quote_first": "Boys, do it now. God's time is ",
+    "Quote_time_case": "12.25",
+    "Quote_last": ".",
+    "Title": "Ulysses",
+    "Author": "James Joyce",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "12:25",
+    "Quote_first": "",
+    "Quote_time_case": "12.25 pm",
+    "Quote_last": ". 26. 27. Every time Billy saved a shot he looked heartbroken.",
+    "Title": "A Kestrel for a Knave",
+    "Author": "Barry Hines",
+    "Sfw": "yes"
   }
 ]

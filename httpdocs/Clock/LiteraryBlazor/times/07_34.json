@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "07:34",
-    "quote_first": "",
-    "quote_time_case": "7:34.",
-    "quote_last": " Monday morning, Blackeberg. The burglar alarm at the ICA grocery store on Arvid Morne&rsquo;s way is set off.",
-    "title": "Let The Right One In",
-    "author": "John Ajvide Lindqvist",
-    "sfw": "yes"
+    "Time": "07:34",
+    "Quote_first": "",
+    "Quote_time_case": "7:34",
+    "Quote_last": ". Monday morning, Blackeberg. The burglar alarm at the ICA grocery store on Arvid Morne's way is set off.",
+    "Title": "Let the Right One In",
+    "Author": "John Ajvide Lindqvist",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:34",
+    "Quote_first": "He made another entry in his logbook when Summers emerged from the building at ",
+    "Quote_time_case": "7:34",
+    "Quote_last": ", and set off in the direction of the local nick as his radio sprang to life. He listened carefully to what Paul had to report, and said he’d deal with it as soon as he was back in the office.",
+    "Title": "Turn a Blind Eye",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   }
 ]

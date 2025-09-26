@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "18:53",
-    "quote_first": "It was ",
-    "quote_time_case": "near on seven o'clock",
-    "quote_last": " when I got to Mr. and Mrs. Fleming&rsquo;s house on 6th Street, where I was renting a room. It was late September, and though there was some sun left, I didn&rsquo;t want to visit a dead man&rsquo;s place with night coming on.",
-    "title": "All Aunt Hagar's Children",
-    "author": "Edward P Jones",
-    "sfw": "yes"
+    "Time": "18:53",
+    "Quote_first": "“Suit yourself. This is Liberty Hall. We ain’t got any rules.” He looked at his watch. “That clock on the mantel there is four minutes fast. It’s ",
+    "Quote_time_case": "seven minutes to seven",
+    "Quote_last": " by the right time. We’re having dinner at half-past seven, but you can come down just as soon as you feel like it.”",
+    "Title": "Golden Fleece",
+    "Author": "David Graham Phillips",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:53",
+    "Quote_first": "He strolled across the tarmac to the waiting plane ",
+    "Quote_time_case": "a few minutes after six-fifty",
+    "Quote_last": ". The plane carrying the icon would be touching down in Washington in about two hours.",
+    "Title": "A Matter of Honor",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:53",
+    "Quote_first": "",
+    "Quote_time_case": "About seven o’clock",
+    "Quote_last": " in the evening she had died, and her frantic husband had made a frightful scene in his efforts to kill West, whom he wildly blamed for not saving her life. Friends had held him when he drew a stiletto, but West departed amidst his inhuman shrieks, curses, and oaths of vengeance.",
+    "Title": "Herbert West - Reanimator",
+    "Author": "H.P. Lovecraft",
+    "Sfw": "yes"
   }
 ]

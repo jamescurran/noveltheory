@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "20:06",
-    "quote_first": "I have been drunk just twice in my life, and the second time was that afternoon; so everything that happened has a dim, hazy cast over it, although until ",
-    "quote_time_case": "after eight o’clock",
-    "quote_last": " the apartment was full of cheerful sun.",
-    "title": "The Great Gatsby",
-    "author": "F. Scott Fitzgerald",
-    "sfw": "yes"
+    "Time": "20:06",
+    "Quote_first": "Met by another Secret Service man also in dinner jacket. Also better tie. I give up. Escorted to elevator. Check watch: ",
+    "Quote_time_case": "8:06",
+    "Quote_last": ". Not bad. Enter West Sitting Hall.<br/>“Good evening, Madam President.”",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "20:06",
+    "Quote_first": "It was ",
+    "Quote_time_case": "six minutes past eight",
+    "Quote_last": " when I arrived at the lighthouse. I was unable to gain entry. The door was locked.",
+    "Title": "The Lighthouse",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   }
 ]

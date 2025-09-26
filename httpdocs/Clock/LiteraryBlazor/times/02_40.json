@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "02:40",
-    "quote_first": "Miss Conover told investigators that at ",
-    "quote_time_case": "2:40 a.m.",
-    "quote_last": ", Officer Martin Willis entered the diner and ordered coffee and donut.",
-    "title": "The Andromeda Strain",
-    "author": "Michael Crichton",
-    "sfw": "yes"
+    "Time": "02:40",
+    "Quote_first": "When her watch showed ",
+    "Quote_time_case": "two-forty",
+    "Quote_last": ", she was ready to leave. She put on her darkest coat, a large box of matches already in her pocket, and tied a scarf over her head.",
+    "Title": "The Private Patient",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:40",
+    "Quote_first": "Miss Conover told investigators that at ",
+    "Quote_time_case": "2:40 a.m.",
+    "Quote_last": ", Officer Martin Willis entered the diner and ordered coffee and donut.",
+    "Title": "The Andromeda Strain",
+    "Author": "Michael Crichton",
+    "Sfw": "yes"
   }
 ]

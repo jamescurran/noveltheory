@@ -1,20 +1,74 @@
-[
+﻿[
   {
-    "time": "10:55",
-    "quote_first": "“She sat down facing the empty desk, smiled at it in a way she hoped showed competence and intelligence, then sighed and slumped back and checked her watch. The interview was for eleven o’clock. It was ",
-    "quote_time_case": "10:55",
-    "quote_last": ".”",
-    "title": "The Grammarians: A Novel",
-    "author": "Cathleen Schine",
-    "sfw": "yes"
+    "Time": "10:55",
+    "Quote_first": "At ",
+    "Quote_time_case": "10:55",
+    "Quote_last": ", the canon would accompany the Lord Chancellor into the cathedral, and then they would proceed to the front of the nave where he should land— the canon’s word— at 10:57.",
+    "Title": "This Was a Man",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "10:55",
-    "quote_first": "The clock was still saying ",
-    "quote_time_case": "five minutes to eleven",
-    "quote_last": " when Pooh and Piglet set out on their way half an hour later.",
-    "title": "The House at Pooh Corner",
-    "author": "AA Milne",
-    "sfw": "yes"
+    "Time": "10:55",
+    "Quote_first": "At ",
+    "Quote_time_case": "ten fifty-five hours",
+    "Quote_last": " sharp Lance Corporal Trumper stood trembling outside the colonel’s tent, almost as fearful of his commanding officer as of going over the top. A few minutes later the company sergeant major marched out of the tent to collect him.",
+    "Title": "As the Crow Flies",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:55",
+    "Quote_first": "The call came on his dedicated mobile at ",
+    "Quote_time_case": "ten-fifty-five",
+    "Quote_last": ", while he was adding to his selection of organic vegetables, and was Kate's voice. \"We have a case. The apparent murder of a patient at a private clinic in Stoke Cheverell, in Dorset. It's in a manor house.\"",
+    "Title": "The Private Patient",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:55",
+    "Quote_first": "But this meeting, called in Assistant Commissioner Harkness's office on the seventh floor of New Scotland Yard at ",
+    "Quote_time_case": "ten-fifty-five",
+    "Quote_last": " on the morning of Saturday, 23 October, had, from his first entry into the room, the unmistakable presaging of murder.",
+    "Title": "The Lighthouse",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:55",
+    "Quote_first": "At ",
+    "Quote_time_case": "10:55",
+    "Quote_last": " they would enter the Farholme Gate, emerging a mere ten and a half minutes later at Bannermere Gate. Forty light-years away.",
+    "Title": "The Shadow and Night",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:55",
+    "Quote_first": "“She sat down facing the empty desk, smiled at it in a way she hoped showed competence and intelligence, then sighed and slumped back and checked her watch. The interview was for eleven o’clock. It was ",
+    "Quote_time_case": "10:55",
+    "Quote_last": ".”",
+    "Title": "The Grammarians: A Novel",
+    "Author": "Cathleen Schine",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:55",
+    "Quote_first": "The clock was still saying ",
+    "Quote_time_case": "five minutes to eleven",
+    "Quote_last": " when Pooh and Piglet set out on their way half an hour later.",
+    "Title": "The House at Pooh Corner",
+    "Author": "A.A. Milne",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:55",
+    "Quote_first": "Mr. Justice Wargrave said:<br>“It is now ",
+    "Quote_time_case": "five minutes to eleven",
+    "Quote_last": ". I think we should summon Miss Brent to join our conclave.”",
+    "Title": "And Then There Were None",
+    "Author": "Agatha Christie",
+    "Sfw": "yes"
   }
 ]

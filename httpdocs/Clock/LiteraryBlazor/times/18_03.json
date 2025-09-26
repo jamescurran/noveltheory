@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "18:03",
-    "quote_first": "Jarrod stared at the clock on his computer. It said ",
-    "quote_time_case": "6:03",
-    "quote_last": ". Outside his office window it was dark. It felt as if someone had sucked all the oxygen from the room and he took an extra bath before responding.",
-    "title": "All The Little Pieces",
-    "author": "Jilliane Hoffman",
-    "sfw": "yes"
+    "Time": "18:03",
+    "Quote_first": "Jarrod stared at the clock on his computer. It said ",
+    "Quote_time_case": "6:03",
+    "Quote_last": ". Outside his office window it was dark. It felt as if someone had sucked all the oxygen from the room and he took an extra breath before responding.",
+    "Title": "All the Little Pieces",
+    "Author": "Jilliane Hoffman",
+    "Sfw": "yes"
   },
   {
-    "time": "18:03",
-    "quote_first": "Above it all rose the Houses of Parliament, with the hands of the clock stopped at ",
-    "quote_time_case": "three minutes past six",
-    "quote_last": ". It was difficult to believe that all that meant nothing any more, that now it was just a pretentious confection that could decay in peace.",
-    "title": "The Day of the Triffids",
-    "author": "John Wyndham",
-    "sfw": "yes"
+    "Time": "18:03",
+    "Quote_first": "Above it all rose the Houses of Parliament, with the hands of the clock stopped at ",
+    "Quote_time_case": "three minutes past six",
+    "Quote_last": ". It was difficult to believe that all that meant nothing any more, that now it was just a pretentious confection that could decay in peace.",
+    "Title": "The Day of the Triffids",
+    "Author": "John Wyndham",
+    "Sfw": "yes"
   }
 ]

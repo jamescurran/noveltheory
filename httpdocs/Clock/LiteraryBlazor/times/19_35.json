@@ -1,11 +1,47 @@
-[
+﻿[
   {
-    "time": "19:35",
-    "quote_first": "",
-    "quote_time_case": "7.35",
-    "quote_last": "-40. Yseut arrives at &rsquo;M. and S.&lsquo;, puts through phone call.",
-    "title": "The Case of the Gilded Fly",
-    "author": "Edmund Crispin",
-    "sfw": "yes"
+    "Time": "19:35",
+    "Quote_first": "“We’ve only got one chance of getting across that border,” said Scott, “so for now pull over into that clump of trees. We can’t risk going out onto the highway until it’s pitch dark.” He checked the time. It was ",
+    "Quote_time_case": "7:35",
+    "Quote_last": ".",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:35",
+    "Quote_first": "George checked his watch: ",
+    "Quote_time_case": "7:35 P.M.",
+    "Quote_last": " By now Geoffrey Young would be taking the rest of the team through tomorrow’s program, having informed them who would be joining him on the final ascent. The water boiled.",
+    "Title": "Paths of Glory",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:35",
+    "Quote_first": "At ",
+    "Quote_time_case": "seven-thirty-five P.M.",
+    "Quote_last": ", Cork parked his Bronco behind the Aurora Middle School and headed toward the back entrance, which was near a Dumpster. He could see that Deputy Gil Singer had been posted at the door.",
+    "Title": "Purgatory Ridge",
+    "Author": "William Kent Krueger",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:35",
+    "Quote_first": "Trying to identify the key facts, Ethan was suddenly aware he was looking at the wall clock; it was ",
+    "Quote_time_case": "7:35",
+    "Quote_last": ".<br/>“Wait a minute. When did you hear about this?”<br/>There was a tiny moment of hesitation. “The first news came in just before five.”",
+    "Title": "The Infinite Day",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:35",
+    "Quote_first": "",
+    "Quote_time_case": "7.35",
+    "Quote_last": "-40. Yseut arrives at 'M. and S.', puts through phone call.",
+    "Title": "The Case of the Gilded Fly",
+    "Author": "Edmund Crispin",
+    "Sfw": "yes"
   }
 ]

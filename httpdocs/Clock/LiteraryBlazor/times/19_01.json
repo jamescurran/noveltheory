@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "19:01",
-    "quote_first": "He waited until nearly eight, because ",
-    "quote_time_case": "around seven",
-    "quote_last": " there were always more people coming in and out of the house than at other times.",
-    "title": "The Talented Mr Ripley",
-    "author": "Patricia Highsmith",
-    "sfw": "yes"
+    "Time": "19:01",
+    "Quote_first": "The gates of the cemetary were closed at sundown; sundown took place that night at ",
+    "Quote_time_case": "one minute past seven",
+    "Quote_last": ", and the distance into town is considerable.",
+    "Title": "The Filigree Ball",
+    "Author": "Anna Katherine Green",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:01",
+    "Quote_first": "He waited until nearly eight, because ",
+    "Quote_time_case": "around seven",
+    "Quote_last": " there were always more people coming in and out of the house than at other times.",
+    "Title": "The Talented Mr. Ripley",
+    "Author": "Patricia Highsmith",
+    "Sfw": "yes"
   }
 ]

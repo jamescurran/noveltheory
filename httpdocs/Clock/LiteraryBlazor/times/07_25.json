@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "07:25",
-    "quote_first": "He tried one more time at ",
-    "quote_time_case": "7:25",
-    "quote_last": ", and nothing had changed. It ran and ran, eleven, twelve, thirteen times. <br>He threw his guitar in his dad’s car and drove south toward Prescott. The Built to Spill tape was still in the tape deck, and he just let it keep going; it might as well be the damn soundtrack to everything.",
-    "title": "Kitchens of the Great Midwest",
-    "author": "J. Ryan Stradal",
-    "sfw": "yes"
+    "Time": "07:25",
+    "Quote_first": "After taking several phone calls during breakfast, she still hadn’t had a chance to consider the arguments for and against Lord Samuels’s proposal before her driver pulled up outside the front door at ",
+    "Quote_time_case": "7:25 a.m.",
+    "Quote_last": "",
+    "Title": "This Was a Man",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "07:25",
-    "quote_first": "",
-    "quote_time_case": "7.25 a.m.",
-    "quote_last": " clean teeth and wash face",
-    "title": "The Curious Incident Of The Dog In The Night-Time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "07:25",
+    "Quote_first": "At ",
+    "Quote_time_case": "twenty-five minutes past seven",
+    "Quote_last": ": Ker Karraje, Engineer Serko and Captain Spade advance to the extermity of the point, where they sweep the north-western horizon with their telescopes.",
+    "Title": "Facing the Flag",
+    "Author": "Jules Verne",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:25",
+    "Quote_first": "He tried one more time at ",
+    "Quote_time_case": "7:25",
+    "Quote_last": ", and nothing had changed. It ran and ran, eleven, twelve, thirteen times. <br>He threw his guitar in his dad’s car and drove south toward Prescott. The Built to Spill tape was still in the tape deck, and he just let it keep going; it might as well be the damn soundtrack to everything.",
+    "Title": "Kitchens of the Great Midwest",
+    "Author": "J. Ryan Stradal",
+    "Sfw": "no"
+  },
+  {
+    "Time": "07:25",
+    "Quote_first": "",
+    "Quote_time_case": "7.25 a.m.",
+    "Quote_last": " Clean teeth and wash face",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
   }
 ]

@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "16:20",
-    "quote_first": "",
-    "quote_time_case": "4.20 p.m.",
-    "quote_last": " Watch television or a video",
-    "title": "The Curious Incident of the Dog in the Night-time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "16:20",
+    "Quote_first": "“So, it was routinely tracked every fifty minutes. The last reported sighting was at ",
+    "Quote_time_case": "4:20 p.m.",
+    "Quote_last": " Central Menaya time. It was still coming sunward and nearly at the point of closest approach to Farholme - estimated to be at one hundred thousand kilometers out - but was still behaving itself.\"",
+    "Title": "The Shadow and Night",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
   },
   {
-    "time": "16:20",
-    "quote_first": "At ",
-    "quote_time_case": "twenty minutes past four",
-    "quote_last": " - or, to put it another, blunter way, an hour and twenty minutes past what seemed to be all reasonable hope - the unmarried bride, her head down, a parent stationed on either side of her, was helped out of the building&hellip;",
-    "title": "Raise High the Roof Beam, Carpenters",
-    "author": "J. D. Salinger",
-    "sfw": "yes"
+    "Time": "16:20",
+    "Quote_first": "",
+    "Quote_time_case": "4.20 p.m.",
+    "Quote_last": " Watch television or a video",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:20",
+    "Quote_first": "Hence it happened that he shouted out the hour, which was ",
+    "Quote_time_case": "twenty past four",
+    "Quote_last": ", in his big voice through the growing twilight; and somehow the loudness of it made it seem like the proclamation of something tremendous.",
+    "Title": "The Oracle of the Dog",
+    "Author": "G.K. Chesterton",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:20",
+    "Quote_first": "At ",
+    "Quote_time_case": "twenty minutes past four",
+    "Quote_last": " - or, to put it another, blunter way, an hour and twenty minutes past what seemed to be all reasonable hope - the unmarried bride, her head down, a parent stationed on either side of her, was helped out of the building.",
+    "Title": "Raise High the Roof Beam, Carpenters",
+    "Author": "J.D. Salinger",
+    "Sfw": "yes"
   }
 ]

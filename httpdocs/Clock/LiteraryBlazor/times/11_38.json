@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "11:38",
-    "quote_first": "At ",
-    "quote_time_case": "11:38",
-    "quote_last": ", she left her desk and walked to the side door of the auditorium, arriving ten minutes before noon.",
-    "title": "The Circle",
-    "author": "Dave Eggers",
-    "sfw": "yes"
+    "Time": "11:38",
+    "Quote_first": "He glanced at his watch: ",
+    "Quote_time_case": "11:38",
+    "Quote_last": ". He put down his drink, and ran out of the apartment.",
+    "Title": "Cometh the Hour",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:38",
+    "Quote_first": "At ",
+    "Quote_time_case": "11:38",
+    "Quote_last": ", she left her desk and walked to the side door of the auditorium, arriving ten minutes before noon.",
+    "Title": "The Circle",
+    "Author": "Dave Eggers",
+    "Sfw": "yes"
   }
 ]

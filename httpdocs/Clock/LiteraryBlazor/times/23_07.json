@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "23:07",
-    "quote_first": "At ",
-    "quote_time_case": "11.07 pm",
-    "quote_last": ", Samuel &ldquo;Gunner&rdquo; Wilson was moving at 645 miles per hour over the Mojave Desert. Up ahead in the moonlinght, he saw the twin lead jets, their afterburners glowing angrily in the night sky.",
-    "title": "The Andromeda Strain",
-    "author": "Michael Crichton",
-    "sfw": "yes"
+    "Time": "23:07",
+    "Quote_first": "“Yes.” Perena’s firm tone brooked no argument. “It exploded at ",
+    "Quote_time_case": "11:07",
+    "Quote_last": ". You would have entered at 11:02, so that by then you would have been exactly midway between the Gates.”",
+    "Title": "The Shadow and Night",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:07",
+    "Quote_first": "At ",
+    "Quote_time_case": "11:07 p.m.",
+    "Quote_last": ", Samuel \"Gunner\" Wilson was moving at 645 miles per hour over the Mojave Desert. Up ahead in the moonlight, he saw the twin lead jets, their afterburners glowing angrily in the night sky.",
+    "Title": "The Andromeda Strain",
+    "Author": "Michael Crichton",
+    "Sfw": "yes"
   }
 ]

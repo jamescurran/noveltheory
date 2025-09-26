@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "08:25",
-    "quote_first": "",
-    "quote_time_case": "Eight-twenty-five",
-    "quote_last": " some Acute mentions he used to watch his sister taking her bath; the three guys at the table with him fall over each other to see who gets to write it in the log book&hellip; .",
-    "title": "One Flew Over the Cuckoo’s Nest",
-    "author": "Ken Kesey",
-    "sfw": "yes"
+    "Time": "08:25",
+    "Quote_first": "There was one hell of a lot of things he was going to do next week. He glanced at his watch: ",
+    "Quote_time_case": "8:25",
+    "Quote_last": ". No Wheaties this morning.",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "no"
+  },
+  {
+    "Time": "08:25",
+    "Quote_first": "The twenty-five minutes from eight until ",
+    "Quote_time_case": "eight twenty-five",
+    "Quote_last": " was the only time in which all the female suspects had been together, eating under the eye of Miss Collins and full in each other's gaze.",
+    "Title": "Shroud for a Nightingale",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:25",
+    "Quote_first": "",
+    "Quote_time_case": "Eight-twenty-five",
+    "Quote_last": " some Acute mentions he used to watch his sister taking her bath; the three guys at the table with him fall over each other to see who gets to write it in the log book.",
+    "Title": "One Flew Over the Cuckoo’s Nest",
+    "Author": "Ken Kesey",
+    "Sfw": "no"
+  },
+  {
+    "Time": "08:25",
+    "Quote_first": "The next day, Jay sat at his desk promptly at eight. At ",
+    "Quote_time_case": "twenty-five after",
+    "Quote_last": ", Irene came over. \"Time to go to the meeting.\"<br/>Jay stood. \"Who'll take over the phones?\" ",
+    "Title": "The Arachne Portal",
+    "Author": "Joan Marie Verba",
+    "Sfw": "yes"
   }
 ]

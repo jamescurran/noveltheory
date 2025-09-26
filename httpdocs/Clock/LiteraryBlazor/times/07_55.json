@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "07:55",
-    "quote_first": "At ",
-    "quote_time_case": "five minutes to eight",
-    "quote_last": " , the Prime Minister emerged from Wilson’s office, followed by Halifax and Cadogan. Wilson was the last to appear. He looked irritated. Legat guessed he must have had a further argument with Cadogan.",
-    "title": "Munich",
-    "author": "Robert Harris",
-    "sfw": "yes"
+    "Time": "07:55",
+    "Quote_first": "Maybe now isn't the best time for you to see her, Mr. Dresden.<br/>I glanced up at the clock on the wall. It was ",
+    "Quote_time_case": "five minutes before eight",
+    "Quote_last": ". \"She wanted me early.\" I stepped to one side to go around him.",
+    "Title": "Fool Moon",
+    "Author": "Jim Butcher",
+    "Sfw": "yes"
   },
   {
-    "time": "07:55",
-    "quote_first": "at ",
-    "quote_time_case": "7.55",
-    "quote_last": " this morning the circus ran away to join me.",
-    "title": "Tightrope, from Selected Poems 1967-1987",
-    "author": "Roger McGough",
-    "sfw": "yes"
+    "Time": "07:55",
+    "Quote_first": "Over breakfast, they discussed anything but work, a golden rule, before heading off together for the commander’s morning briefing. They were all seated around the boss’s table by ",
+    "Quote_time_case": "7:55",
+    "Quote_last": ", waiting for the Hawk to open proceedings.",
+    "Title": "Turn a Blind Eye",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:55",
+    "Quote_first": "At ",
+    "Quote_time_case": "five minutes to eight",
+    "Quote_last": ", the Prime Minister emerged from Wilson’s office, followed by Halifax and Cadogan. Wilson was the last to appear. He looked irritated. Legat guessed he must have had a further argument with Cadogan.",
+    "Title": "Munich",
+    "Author": "Robert Harris",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:55",
+    "Quote_first": "at ",
+    "Quote_time_case": "7.55",
+    "Quote_last": " this morning the circus ran away to join me.",
+    "Title": "Tightrope, from Selected Poems 1967-1987",
+    "Author": "Roger McGough",
+    "Sfw": "yes"
   }
 ]

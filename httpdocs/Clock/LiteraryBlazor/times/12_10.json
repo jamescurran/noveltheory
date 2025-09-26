@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "12:10",
-    "quote_first": "Madame Dumas arrived at ",
-    "quote_time_case": "noon, and ten minutes later",
-    "quote_last": " Trause handed her his ATM card and instructed her to go to the neighborhood Citibank near Sheridan Square and transfer forty thousand dollars from his savings account to his checking account.",
-    "title": "Oracle Night",
-    "author": "Paul Auster",
-    "sfw": "yes"
+    "Time": "12:10",
+    "Quote_first": "The child said that it was ",
+    "Quote_time_case": "twelve-ten",
+    "Quote_last": " and that Gonda was already late. Another child said that maybe the rain had delayed him. Another said, no not the rain, his director was taking a plane from Hollywood.",
+    "Title": "Enoch and the Gorilla",
+    "Author": "Flannery O'Connor",
+    "Sfw": "yes"
   },
   {
-    "time": "12:10",
-    "quote_first": "They paid for only one room and kept Einstein with them because they were not going to need privacy for lovemaking. Exhausted, Travis barely managed to kiss Nora before falling into a deep sleep. He dreamed of things with yellow eyes, misshapen heads, and crocodile mouths full of sharks’ teeth. He woke five hours later, at ",
-    "quote_time_case": "twelve-ten",
-    "quote_last": " Thursday afternoon.",
-    "title": "Watchers",
-    "author": "Dean Koontz",
-    "sfw": "yes"
+    "Time": "12:10",
+    "Quote_first": "I stashed my basket of dirty rags and Turtle Wax by the exit door in the arcade. It was ",
+    "Quote_time_case": "ten past noon",
+    "Quote_last": ", but right then food wasn’t what I was hungry for. I walked slowly along the track and into Horror House.",
+    "Title": "Joyland",
+    "Author": "Stephen King",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "12:10",
+    "Quote_first": "Madame Dumas arrived at ",
+    "Quote_time_case": "noon, and ten minutes later",
+    "Quote_last": " Trause handed her his ATM card and instructed her to go to the neighborhood Citibank near Sheridan Square and transfer forty thousand dollars from his savings account to his checking account.",
+    "Title": "Oracle Night",
+    "Author": "Paul Auster",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "12:10",
+    "Quote_first": "They paid for only one room and kept Einstein with them because they were not going to need privacy for lovemaking. Exhausted, Travis barely managed to kiss Nora before falling into a deep sleep. He dreamed of things with yellow eyes, misshapen heads, and crocodile mouths full of sharks’ teeth. He woke five hours later, at ",
+    "Quote_time_case": "twelve-ten",
+    "Quote_last": " Thursday afternoon.",
+    "Title": "Watchers",
+    "Author": "Dean Koontz",
+    "Sfw": "yes"
   }
 ]

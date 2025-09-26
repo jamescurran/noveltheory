@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "22:05",
-    "quote_first": "The A-B elevator was our elevator, the elevator on which the paramedics came up at 9:20 p.m., the elevator on which they took John (and me) downstairs to the ambulance at ",
-    "quote_time_case": "10:05 p.m.",
-    "quote_last": "",
-    "title": "The Year of Magical Thinking",
-    "author": "Joan Didion",
-    "sfw": "yes"
+    "Time": "22:05",
+    "Quote_first": "The A-B elevator was our elevator, the elevator on which the paramedics came up at 9:20 p.m., the elevator on which they took John (and me) downstairs to the ambulance at ",
+    "Quote_time_case": "10:05 p.m.",
+    "Quote_last": "",
+    "Title": "The Year of Magical Thinking",
+    "Author": "Joan Didion",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:05",
+    "Quote_first": "If you do not tell me everything I need to know by-he looked at the watch on his wrist-\"by ",
+    "Quote_time_case": "ten-oh-five",
+    "Quote_last": " tomorrow night, you will be executed. You and the three exnays.\"",
+    "Title": "Among the Betrayed",
+    "Author": "Margaret Peterson Haddix",
+    "Sfw": "yes"
   }
 ]

@@ -1,29 +1,38 @@
-[
+﻿[
   {
-    "time": "08:32",
-    "quote_first": "It’s ",
-    "quote_time_case": "8:32 a.m.",
-    "quote_last": " on the twenty-fourth of December and Henry and I are on our way to Meadowlark House for Christmas. It’s a beautiful clear day, no snow here in Chicago, but six inches on the ground in South Haven.",
-    "title": "The Time Traveler’s Wife",
-    "author": "Audrey Niffenegger",
-    "sfw": "yes"
+    "Time": "08:32",
+    "Quote_first": "He woke again with a start when the hardback of The Last Chronicle of Barset thudded to the ground. Fumbling for his watch, he saw with dismay that it was ",
+    "Quote_time_case": "eight thirty-two",
+    "Quote_last": ", a late start to the day.",
+    "Title": "The Lighthouse",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "08:32",
-    "quote_first": "&lsquo;Does anybody know the time a little more exactly is what I&rsquo;m wondering, Don, since Day doesn&rsquo;t.&rsquo; Gately checks his cheap digital, head still hung over the sofa&rsquo;s arm. &lsquo;I got ",
-    "quote_time_case": "0832",
-    "quote_last": ":14, 15, 16, Randy.&rsquo; &ldquo;ks a lot, D.G. man.&lsquo;",
-    "title": "Infinite Jest",
-    "author": "David Foster Wallace",
-    "sfw": "yes"
+    "Time": "08:32",
+    "Quote_first": "It’s ",
+    "Quote_time_case": "8:32 a.m.",
+    "Quote_last": " on the twenty-fourth of December and Henry and I are on our way to Meadowlark House for Christmas. It’s a beautiful clear day, no snow here in Chicago, but six inches on the ground in South Haven.",
+    "Title": "The Time Traveler’s Wife",
+    "Author": "Audrey Niffenegger",
+    "Sfw": "yes"
   },
   {
-    "time": "08:32",
-    "quote_first": "",
-    "quote_time_case": "8.32 a.m.",
-    "quote_last": " Catch bus to school",
-    "title": "The Curious Incident Of The Dog In The Night-Time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "08:32",
+    "Quote_first": "Does anybody know the time a little more exactly is what I'm wondering, Don, since Day doesn't.<br/> Gately checks his cheap digital, head still hung over the sofa's arm. \"I got ",
+    "Quote_time_case": "0832",
+    "Quote_last": ":14, 15, 16, Randy.\"<br/> \"'ks a lot, D.G. man.\"",
+    "Title": "Infinite Jest",
+    "Author": "David Foster Wallace",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:32",
+    "Quote_first": "",
+    "Quote_time_case": "8.32 a.m.",
+    "Quote_last": " Catch bus to school",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
   }
 ]

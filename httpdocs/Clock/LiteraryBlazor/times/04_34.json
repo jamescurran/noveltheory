@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "04:34",
-    "quote_first": "With a heavy sigh, I pried open my eyes just enough to focus on the numbers glowing atop my nightstand. It was ",
-    "quote_time_case": "4:34 A.M.",
-    "quote_last": " What kind of sadist called another human being at 4:34 in the morning?",
-    "title": "First Grave on the Right",
-    "author": "Darynda Jones",
-    "sfw": "yes"
+    "Time": "04:34",
+    "Quote_first": "He was not pleased about being pulled out of his dream. The clock taunted him, saying it was ",
+    "Quote_time_case": "4:34 AM",
+    "Quote_last": ". He picked up the receiver.",
+    "Title": "Warrior Monk",
+    "Author": "Ray Keating",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "04:34",
+    "Quote_first": "With a heavy sigh, I pried open my eyes just enough to focus on the numbers glowing atop my nightstand. It was ",
+    "Quote_time_case": "4:34 A.M.",
+    "Quote_last": " What kind of sadist called another human being at 4:34 in the morning?",
+    "Title": "First Grave on the Right",
+    "Author": "Darynda Jones",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "05:41",
-    "quote_first": "It took Inigo until ",
-    "quote_time_case": "5:41",
-    "quote_last": " before he actually cornered the Count. In the billiard room. “Hello,” he was about to say. “My name name is Inigo Montoya; you killed my father; prepare to die.”",
-    "title": "The Princess Bride",
-    "author": "William Goldman",
-    "sfw": "yes"
+    "Time": "05:41",
+    "Quote_first": "It took Inigo until ",
+    "Quote_time_case": "5:41",
+    "Quote_last": " before he actually cornered the Count. In the billiard room. “Hello,” he was about to say. “My name name is Inigo Montoya; you killed my father; prepare to die.”",
+    "Title": "The Princess Bride",
+    "Author": "William Goldman",
+    "Sfw": "yes"
   }
 ]

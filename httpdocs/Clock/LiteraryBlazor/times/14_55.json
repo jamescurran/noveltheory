@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "14:55",
-    "quote_first": "The superior, the very reverend John Conmee SJ reset his smooth watch in his interior pocket as he came down the presbytery steps. ",
-    "quote_time_case": "Five to three",
-    "quote_last": ". Just nice time to walk to Artane.",
-    "title": "Ulysses",
-    "author": "James Joyce",
-    "sfw": "yes"
+    "Time": "14:55",
+    "Quote_first": "At ",
+    "Quote_time_case": "two fifty-five",
+    "Quote_last": ", ten men and two women, all of whom were dressed in what looked to Daphne like long black dressing gowns with purple scarves hanging from their necks, proceeded across the stage in a gentle crocodile before taking their allocated places.",
+    "Title": "As the Crow Flies",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "14:55",
+    "Quote_first": "At ",
+    "Quote_time_case": "five minutes to three",
+    "Quote_last": " Paolo and his best man entered the chapel and walked slowly down the aisle. Gian Lorenzo knew he’d been a well-known footballer, but he still couldn’t remember his name.",
+    "Title": "Cat O' Nine Tales",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "14:55",
+    "Quote_first": "The superior, the very reverend John Conmee S.J. reset his smooth watch in his interior pocket as he came down the presbytery steps. ",
+    "Quote_time_case": "Five to three",
+    "Quote_last": ". Just nice time to walk to Artane.",
+    "Title": "Ulysses",
+    "Author": "James Joyce",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "14:55",
+    "Quote_first": "At ",
+    "Quote_time_case": "2.55 that afternoon",
+    "Quote_last": ", she parked across the road from her daughter’s school and waited for the students to emerge. She hadn’t slept at all. Her eyes ached, and there was a fuzzy heat in her head.",
+    "Title": "Kill Your Brother",
+    "Author": "Jack Heath",
+    "Sfw": "yes"
   }
 ]

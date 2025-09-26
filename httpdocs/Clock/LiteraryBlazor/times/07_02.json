@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "07:02",
-    "quote_first": "",
-    "quote_time_case": "07:02",
-    "quote_last": ":18 One and a half hours. &lsquo;Case,&rsquo; she said, &lsquo;I wanna favour.'",
-    "title": "Neuromancer",
-    "author": "William Gibson",
-    "sfw": "yes"
+    "Time": "07:02",
+    "Quote_first": "",
+    "Quote_time_case": "07:02",
+    "Quote_last": ":18 One and a half hours. \"Case,\" she said, \"I wanna favour.\"",
+    "Title": "Neuromancer",
+    "Author": "William Gibson",
+    "Sfw": "yes"
   }
 ]

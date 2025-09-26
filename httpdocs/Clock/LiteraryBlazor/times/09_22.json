@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "09:22",
-    "quote_first": "No more throwing stones at him, and I&rsquo;ll see you back here exactly one week from now. She looked at her watch. &lsquo;At ",
-    "quote_time_case": "nine twenty-two",
-    "quote_last": " next Wednesday.'",
-    "title": "This is Life",
-    "author": "Dan Rhodes",
-    "sfw": "yes"
+    "Time": "09:22",
+    "Quote_first": "No more throwing stones at him, and I'll see you back here exactly one week from now. She looked at her watch. 'At ",
+    "Quote_time_case": "nine twenty-two",
+    "Quote_last": " next Wednesday.'",
+    "Title": "This is Life",
+    "Author": "Dan Rhodes",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:22",
+    "Quote_first": "Two days later, on the second of February at ",
+    "Quote_time_case": "9:22",
+    "Quote_last": " Jerusalem time, the Dominion launched a simultaneous and massive attack on twenty-two of the worlds between Bannermere and Earth.",
+    "Title": "The Infinite Day",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "11:41",
-    "quote_first": "Spagnola took a deep breath and started into the log again. &ldquo;",
-    "quote_time_case": "Eleven forty-one",
-    "quote_last": ": large dog craps in Dr. Yamata&rsquo;s Aston Martin. Twelve oh-three: dog eats two, count &lsquo;em, two of Mrs. Wittingham&rsquo;s Siamese cats. She just lost her husband last week; this sort of put her over the edge. We had to call Dr. Yamata in off the putting green to give her a sedative. The personal-injury lawyer in the unit next to hers was home for lunch and he came over to help. He was talking class action then, and we didn&rsquo;t even know who owned the dog yet.&quot;",
-    "title": "Coyote Blue",
-    "author": "Christopher Moore",
-    "sfw": "yes"
+    "Time": "11:41",
+    "Quote_first": "Giles turned to see the dean standing by his side. He bowed. It must be ",
+    "Quote_time_case": "11:41",
+    "Quote_last": ".",
+    "Title": "This Was a Man",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:41",
+    "Quote_first": "Once he was back behind the wheel, he checked his watch: ",
+    "Quote_time_case": "11:41",
+    "Quote_last": ". No reason he shouldn’t make it to Shillingford in a couple of hours, although he knew his father would be pacing up and down the driveway long before then.",
+    "Title": "Best Kept Secret",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:41",
+    "Quote_first": "Spagnola took a deep breath and started into the log again. \"",
+    "Quote_time_case": "Eleven forty-one",
+    "Quote_last": ": large dog craps in Dr. Yamata's Aston Martin. Twelve oh-three: dog eats two, count 'em, two of Mrs. Wittingham's Siamese cats. She just lost her husband last week; this sort of put her over the edge. We had to call Dr. Yamata in off the putting green to give her a sedative.\"",
+    "Title": "Coyote Blue",
+    "Author": "Christopher Moore",
+    "Sfw": "yes"
   }
 ]

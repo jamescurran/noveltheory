@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "23:20",
-    "quote_first": "From Balboa Island, he drove south to Laguna Beach. At ",
-    "quote_time_case": "eleven-twenty",
-    "quote_last": ", he parked his van across the street from the Hudston house.",
-    "title": "Watchers",
-    "author": "Dean Koontz",
-    "sfw": "yes"
+    "Time": "23:20",
+    "Quote_first": "It appeared afterwards that on the same evening, at ",
+    "Quote_time_case": "twenty past eleven",
+    "Quote_last": ", he made another very eccentric and unexpected visit. The rain still persisted. Drenched to the skin, he walked into the little flat where the parents of his betrothed lived, in Third Street in Vassilyevsky Island.",
+    "Title": "Crime and Punishment",
+    "Author": "Fyodor Dostoyevsky",
+    "Sfw": "yes"
   },
   {
-    "time": "23:20",
-    "quote_first": "Harvey looked at the clock, which marked ",
-    "quote_time_case": "twenty past eleven",
-    "quote_last": ". &ldquo;Then I&rsquo;ll sleep here till three and catch the four o'clock freight. They let us men from the Fleet ride free as a rule.&quot;",
-    "title": "Captains Courageous",
-    "author": "Rudyard Kipling",
-    "sfw": "yes"
+    "Time": "23:20",
+    "Quote_first": "From Balboa Island, he drove south to Laguna Beach. At ",
+    "Quote_time_case": "eleven-twenty",
+    "Quote_last": ", he parked his van across the street from the Hudston house.",
+    "Title": "Watchers",
+    "Author": "Dean Koontz",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:20",
+    "Quote_first": "Harvey looked at the clock, which marked ",
+    "Quote_time_case": "twenty past eleven",
+    "Quote_last": ". \"Then I'll sleep here till three and catch the four o'clock freight. They let us men from the Fleet ride free as a rule.\"",
+    "Title": "Captains Courageous",
+    "Author": "Rudyard Kipling",
+    "Sfw": "yes"
   }
 ]

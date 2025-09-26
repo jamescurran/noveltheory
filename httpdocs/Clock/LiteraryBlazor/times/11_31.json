@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "11:31",
-    "quote_first": "Albatross 8 passed over Pamlico Sound at ",
-    "quote_time_case": "1131",
-    "quote_last": " local time. Its on-board programming was designed to trace thermal receptors over the entire visible horizon, interrogating everything in sight and locking on any signature that fit its acquisition parameters.",
-    "title": "The Hunt for Red October",
-    "author": "Tom Clancy",
-    "sfw": "yes"
+    "Time": "11:31",
+    "Quote_first": "Albatross 8 passed over Pamlico Sound at ",
+    "Quote_time_case": "1131",
+    "Quote_last": " local time. Its on-board programming was designed to trace thermal receptors over the entire visible horizon, interrogating everything in sight and locking on any signature that fit its acquisition parameters.",
+    "Title": "The Hunt for Red October",
+    "Author": "Tom Clancy",
+    "Sfw": "yes"
   }
 ]

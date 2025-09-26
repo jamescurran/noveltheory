@@ -1,29 +1,47 @@
-[
+﻿[
   {
-    "time": "07:35",
-    "quote_first": "I told him that it was me and he said, ‘It’s ",
-    "quote_time_case": "7.35",
-    "quote_last": " on a Sunday morning. This is terribly inconsiderate of you. I realize you’re besotted with Marigold, but you must try and restrain your passion. Come to lunch. I’ve got something to show you.’",
-    "title": "Adrian Mole and the Weapons of Mass Destruction",
-    "author": "Sue Townsend",
-    "sfw": "yes"
+    "Time": "07:35",
+    "Quote_first": "Florentyna Kane did not wake until ",
+    "Quote_time_case": "7:35",
+    "Quote_last": ". She rolled over, trying to recall the dream she had just had, but none of it would come back to her, so she let her mind wander.",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "07:35",
-    "quote_first": "At ",
-    "quote_time_case": "7:35am",
-    "quote_last": " Ishigami left his apartment as he did every weekday morning.",
-    "title": "The Devotion of Duspect X",
-    "author": "Higashino, Keigo",
-    "sfw": "yes"
+    "Time": "07:35",
+    "Quote_first": "Trying to identify the key facts, Ethan was suddenly aware he was looking at the wall clock; it was ",
+    "Quote_time_case": "7:35",
+    "Quote_last": ".<br/>“Wait a minute. When did you hear about this?”<br/>There was a tiny moment of hesitation. “The first news came in just before five.”",
+    "Title": "The Infinite Day",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
   },
   {
-    "time": "07:35",
-    "quote_first": "I looked at my watch. ",
-    "quote_time_case": "Seven thirty-five",
-    "quote_last": ".",
-    "title": "Bare Bones",
-    "author": "Kathy Reichs",
-    "sfw": "yes"
+    "Time": "07:35",
+    "Quote_first": "I told him that it was me and he said, \"It’s ",
+    "Quote_time_case": "7.35",
+    "Quote_last": " on a Sunday morning. This is terribly inconsiderate of you. I realize you’re besotted with Marigold, but you must try and restrain your passion. Come to lunch. I’ve got something to show you.\"",
+    "Title": "Adrian Mole and the Weapons of Mass Destruction",
+    "Author": "Sue Townsend",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:35",
+    "Quote_first": "At ",
+    "Quote_time_case": "7:35 am",
+    "Quote_last": " Ishigami left his apartment as he did every weekday morning.",
+    "Title": "The Devotion of Duspect X",
+    "Author": "Keigo Higashino",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:35",
+    "Quote_first": "I looked at my watch. ",
+    "Quote_time_case": "Seven thirty-five",
+    "Quote_last": ".",
+    "Title": "Bare Bones",
+    "Author": "Kathy Reichs",
+    "Sfw": "yes"
   }
 ]

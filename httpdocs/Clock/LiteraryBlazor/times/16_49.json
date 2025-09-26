@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "16:49",
-    "quote_first": "",
-    "quote_time_case": "4:49 p.m.",
-    "quote_last": ", a bald-headed man wearing khakis and ankle-high deck shoes came out through the front door of the purple house on 21st Avenue East. The detectives had nicknamed him the General.",
-    "title": "Beyond Recognition",
-    "author": "Ridley Pearson",
-    "sfw": "yes"
+    "Time": "16:49",
+    "Quote_first": "Within weeks Tom was on the ",
+    "Quote_time_case": "4:49 P.M.",
+    "Quote_last": " train to New York every Friday afternoon, returning to Hartford on Monday morning. Su Ling kept asking for progress reports, but Nat seemed unusually ill-informed.",
+    "Title": "Sons of Fortune",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:49",
+    "Quote_first": "",
+    "Quote_time_case": "4:49 p.m.",
+    "Quote_last": ", a bald-headed man wearing khakis and ankle-high deck shoes came out through the front door of the purple house on 21st Avenue East. The detectives had nicknamed him the General.",
+    "Title": "Beyond Recognition",
+    "Author": "Ridley Pearson",
+    "Sfw": "yes"
   }
 ]

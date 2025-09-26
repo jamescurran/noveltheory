@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "15:33",
-    "quote_first": "I picked up my briefcase, glancing at my watch again as I did so. ",
-    "quote_time_case": "Three thirty-three",
-    "quote_last": ".",
-    "title": "11/22/63",
-    "author": "Stephen King",
-    "sfw": "yes"
+    "Time": "15:33",
+    "Quote_first": "Jon stepped out of the Peugeot and headed inside the Shrine of the Book, his heart throbbing a pulse he could feel down to his fingertips. A walk down the ramp brought him to the office of the director, Dov Sonnenfeld. He looked at his watch: ",
+    "Quote_time_case": "3:33 PM",
+    "Quote_last": ".",
+    "Title": "A Skeleton in God's Closet",
+    "Author": "Paul L. Maier",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "15:33",
+    "Quote_first": "I picked up my briefcase, glancing at my watch again as I did so. ",
+    "Quote_time_case": "Three thirty-three",
+    "Quote_last": ".",
+    "Title": "11/22/63",
+    "Author": "Stephen King",
+    "Sfw": "yes"
   }
 ]

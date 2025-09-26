@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "17:43",
-    "quote_first": "It’s ",
-    "quote_time_case": "5:43",
-    "quote_last": ". Time is racing, racing.",
-    "title": "If it Bleeds",
-    "author": "Stephen King",
-    "sfw": "yes"
+    "Time": "17:43",
+    "Quote_first": "“I always prefer to travel on a British carrier,” Don Pedro told the purser as they were shown to their seats in first class. The Boeing Stratocruiser took off at ",
+    "Quote_time_case": "5:43 p.m.",
+    "Quote_last": ", just a few minutes behind schedule.",
+    "Title": "Best Kept Secret",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "17:43",
+    "Quote_first": "It’s ",
+    "Quote_time_case": "5:43",
+    "Quote_last": ". Time is racing, racing.",
+    "Title": "If It Bleeds",
+    "Author": "Stephen King",
+    "Sfw": "yes"
   }
 ]

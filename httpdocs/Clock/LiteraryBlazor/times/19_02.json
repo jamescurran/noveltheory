@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "19:02",
-    "quote_first": "Twas ",
-    "quote_time_case": "about seven o'clock",
-    "quote_last": " at night, And the wind it blew with all its might, And the rain came pouring down, And the dark clouds seem&rsquo;d to frown,",
-    "title": "The Tay Bridge Disaster",
-    "author": "William McGonagall",
-    "sfw": "yes"
+    "Time": "19:02",
+    "Quote_first": "When Teddy Carella walkied into the squad room at ",
+    "Quote_time_case": "two minutes past seven",
+    "Quote_last": ", Peter Byrnes thought he would have a heart attack.",
+    "Title": "Killer's Wedge",
+    "Author": "Ed McBain",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:02",
+    "Quote_first": "Twas ",
+    "Quote_time_case": "about seven o'clock",
+    "Quote_last": " at night,<br/>And the wind it blew with all its might,<br/> And the rain came pouring down,<br/>And the dark clouds seem'd to frown,",
+    "Title": "The Tay Bridge Disaster",
+    "Author": "William McGonagall",
+    "Sfw": "yes"
   }
 ]

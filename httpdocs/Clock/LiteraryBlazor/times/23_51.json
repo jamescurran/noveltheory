@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "23:51",
-    "quote_first": "&ldquo;Due at Waterloo at ",
-    "quote_time_case": "eleven-fifty-one",
-    "quote_last": ",&rdquo; panted Smith.&ldquo;That gives us thirty-nine minutes to get to the other side of the river and reach his hotel.&quot;",
-    "title": "The Mystery of Dr Fu Manchu",
-    "author": "Sax Rohmer",
-    "sfw": "yes"
+    "Time": "23:51",
+    "Quote_first": "Virginia checked her watch: ",
+    "Quote_time_case": "nine minutes to twelve",
+    "Quote_last": ". She had kept her side of the bargain. She pressed the doorbell and waited until she saw a light on the third floor go on.",
+    "Title": "This Was a Man",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:51",
+    "Quote_first": "Due at Waterloo at ",
+    "Quote_time_case": "eleven-fifty-one",
+    "Quote_last": ", panted Smith. \"That gives us thirty-nine minutes to get to the other side of the river and reach his hotel.\"",
+    "Title": "The Mystery of Dr. Fu Manchu",
+    "Author": "Sax Rohmer",
+    "Sfw": "yes"
   }
 ]

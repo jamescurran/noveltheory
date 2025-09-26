@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "15:50",
-    "quote_first": "",
-    "quote_time_case": "3.50 p.m.",
-    "quote_last": " Have juice and snack",
-    "title": "The Curious Incident Of The Dog In The Night-Time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "15:50",
+    "Quote_first": "Romanov paced up and down the small anteroom impatiently, but the secretary did not return until the hands on the clock were in a straight line. At ",
+    "Quote_time_case": "three-fifty",
+    "Quote_last": ", Romanov was ushered into the chairman’s room.",
+    "Title": "A Matter of Honor",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "15:50",
+    "Quote_first": "",
+    "Quote_time_case": "3.50 p.m.",
+    "Quote_last": " Have juice and snack",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
   }
 ]

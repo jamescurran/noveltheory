@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "08:37",
-    "quote_first": "",
-    "quote_time_case": "Eight thirty-seven",
-    "quote_last": " am., Patrice Lane, Biohazard: The dog&rsquo;s clean. The Good Samaritan was a woman with an accent of some sort. Why haven&rsquo;t you called me?",
-    "title": "Magic Bleeds",
-    "author": "Ilona Andrews",
-    "sfw": "yes"
+    "Time": "08:37",
+    "Quote_first": "Pierce got to his feet and took his watch from his waistcoat, an incongruously clean gold object at the end of a soot-black chain. He snapped it open: it was ",
+    "Quote_time_case": "8:37",
+    "Quote_last": ".",
+    "Title": "The Great Train Robbery",
+    "Author": "Michael Crichton",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:37",
+    "Quote_first": "Friday ",
+    "Quote_time_case": "8:37 A.M.",
+    "Quote_last": "<br/>As Vance stepped off the motorized cart, the hangar around him was shrouded in white vapor. The swirling cloud on the ground, the eerie chiaroscuro of the lights, the amplified voice that ticked off the countdown—all added to the other-worldliness of the scene.",
+    "Title": "Project Daedalus",
+    "Author": "Thomas Hoover",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:37",
+    "Quote_first": "",
+    "Quote_time_case": "Eight thirty-seven",
+    "Quote_last": " a.m., Patrice Lane, Biohazard: The dog's clean. The Good Samaritan was a woman with an accent of some sort. Why haven't you called me?",
+    "Title": "Magic Bleeds",
+    "Author": "Ilona Andrews",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "08:27",
-    "quote_first": "The lecture was to be given tomorrow, and it was now ",
-    "quote_time_case": "almost eight-thirty",
-    "quote_last": ".",
-    "title": "A Confederacy of Dunces",
-    "author": "John Kennedy Toole",
-    "sfw": "yes"
+    "Time": "08:27",
+    "Quote_first": "On arriving at platform one at Sevenoaks station, he would purchase a copy of the Daily Express before boarding the ",
+    "Quote_time_case": "8:27",
+    "Quote_last": " to Cannon Street.",
+    "Title": "Broken Routine",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:27",
+    "Quote_first": "Even dawdling over breakfast with my mother just killed an hour, and though I hadn't planned to be at Marge's until nine, I was knocking on her door at ",
+    "Quote_time_case": "twenty-seven minutes past eight",
+    "Quote_last": ".",
+    "Title": "Fatally Frosted",
+    "Author": "Jessica Beck",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:27",
+    "Quote_first": "The lecture was to be given tomorrow, and it was now ",
+    "Quote_time_case": "almost eight-thirty",
+    "Quote_last": ".",
+    "Title": "A Confederacy of Dunces",
+    "Author": "John Kennedy Toole",
+    "Sfw": "yes"
   }
 ]

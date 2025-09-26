@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "10:32",
-    "quote_first": "It was ",
-    "quote_time_case": "ten thirty-two",
-    "quote_last": " when the bus finally rolled into view.<br>The bus that came was a new type, not like the one I used to take to high school.",
-    "title": "Blind Willow, Sleeping Woman",
-    "author": "Haruki Murakami",
-    "sfw": "yes"
+    "Time": "10:32",
+    "Quote_first": "Date: Sat, 16 May 2009 ",
+    "Quote_time_case": "10:32 AM",
+    "Quote_last": "<br/>Subject: RE: Meteorite<br/>Dear Alex<br/> I'm very well (thank you for asking), and I'm delighted to hear you're feeling so much better. With regard to your meteorite, this is an extremely generous offer (and a very welcome one!) but I need to be sure that it's definitely what you want.",
+    "Title": "The Universe versus Alex Woods",
+    "Author": "Gavin Extence",
+    "Sfw": "yes"
   },
   {
-    "time": "10:32",
-    "quote_first": "&ldquo;If you please. You went to bed at what time, Madame?&rdquo; &ldquo;",
-    "quote_time_case": "Just after half past ten.",
-    "quote_last": "&quot;",
-    "title": "Death on the Nile",
-    "author": "Agatha Christie",
-    "sfw": "yes"
+    "Time": "10:32",
+    "Quote_first": "It was ",
+    "Quote_time_case": "ten thirty-two",
+    "Quote_last": " when the bus finally rolled into view.<br>The bus that came was a new type, not like the one I used to take to high school.",
+    "Title": "Blind Willow, Sleeping Woman",
+    "Author": "Haruki Murakami",
+    "Sfw": "yes"
   }
 ]

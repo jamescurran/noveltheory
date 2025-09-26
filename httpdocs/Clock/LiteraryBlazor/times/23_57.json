@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "23:57",
-    "quote_first": "Wells looked out at the street. &ldquo;What time is it?&rdquo; he said. Chigurh raised his wrist and looked at his watch. &ldquo;",
-    "quote_time_case": "Eleven fifty-seven",
-    "quote_last": "&rdquo; he said. Wells nodded. By the old woman&rsquo;s calendar I&rsquo;ve got three more minutes.",
-    "title": "No Country for Old Men",
-    "author": "Cormac McCarthy",
-    "sfw": "yes"
+    "Time": "23:57",
+    "Quote_first": "It said ",
+    "Quote_time_case": "three minutes to midnight",
+    "Quote_last": ". That didn't seem so very late in the mood I was in. I put on my dressing-gown and took my pocket torch with me and went to Sally's room.",
+    "Title": "Cover Her Face",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:57",
+    "Quote_first": "",
+    "Quote_time_case": "Eleven fifty-seven",
+    "Quote_last": ", he said. Wells nodded. By the old woman's calendar I've got three more minutes.",
+    "Title": "No Country for Old Men",
+    "Author": "Cormac McCarthy",
+    "Sfw": "yes"
   }
 ]

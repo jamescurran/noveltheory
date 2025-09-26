@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "16:11",
-    "quote_first": "",
-    "quote_time_case": "4:11 P.M.",
-    "quote_last": " Thurs. A Huey helicopter flies east overhead as the last of the U.S. Marines make ready to leave the beach; a buzzard dangles in the thermals closer over the town.",
-    "title": "Seek",
-    "author": "Denis Johnson",
-    "sfw": "yes"
+    "Time": "16:11",
+    "Quote_first": "",
+    "Quote_time_case": "4:11 P.M.",
+    "Quote_last": " Thurs. A Huey helicopter flies east overhead as the last of the U.S. Marines make ready to leave the beach; a buzzard dangles in the thermals closer over the town.",
+    "Title": "Seek",
+    "Author": "Denis Johnson",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:11",
+    "Quote_first": "At ",
+    "Quote_time_case": "eleven minutes past four",
+    "Quote_last": ", the first bus left the car park, drove up the ramp, and out onto the high street.",
+    "Title": "Nothing Ventured",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   }
 ]

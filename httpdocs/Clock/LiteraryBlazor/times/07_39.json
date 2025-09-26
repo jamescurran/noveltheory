@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "07:39",
-    "quote_first": "Now, at the station, do you recall speaking to Mr Joseph Markew?&lsquo; 'Yes, indeed. I was standing on the platform waiting for my usual train - the ",
-    "quote_time_case": "7.39",
-    "quote_last": " - when he accosted me.'",
-    "title": "Arthur & George",
-    "author": "Julian Barnes",
-    "sfw": "yes"
+    "Time": "07:39",
+    "Quote_first": "At ",
+    "Quote_time_case": "7:39",
+    "Quote_last": " the aircraft taxied onto the runway to prepare for takeoff. When it stopped, Dexter asked the flight attendant what was holding them up.",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:39",
+    "Quote_first": "Now, at the station, do you recall speaking to Mr. Joseph Markew?<br/>\"Yes, indeed. I was standing on the platform waiting for my usual train - the ",
+    "Quote_time_case": "7.39",
+    "Quote_last": " - when he accosted me.\"",
+    "Title": "Arthur and George",
+    "Author": "Julian Barnes",
+    "Sfw": "yes"
   }
 ]

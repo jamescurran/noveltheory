@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "01:16",
-    "quote_first": "At ",
-    "quote_time_case": "sixteen past one",
-    "quote_last": ", they walked into the interview room.",
-    "title": "Nothing Gold Can Stay",
-    "author": "Dana Stabenow",
-    "sfw": "yes"
+    "Time": "01:16",
+    "Quote_first": "At ",
+    "Quote_time_case": "sixteen past one",
+    "Quote_last": ", they walked into the interview room.",
+    "Title": "Nothing Gold Can Stay",
+    "Author": "Dana Stabenow",
+    "Sfw": "yes"
   },
   {
-    "time": "01:16",
-    "quote_first": "From 1am to ",
-    "quote_time_case": "1.16am",
-    "quote_last": " vouched for by other two conductors.",
-    "title": "Murder on the Orient Express",
-    "author": "Agatha Christie",
-    "sfw": "yes"
+    "Time": "01:16",
+    "Quote_first": "From 1 am to ",
+    "Quote_time_case": "1.16 am",
+    "Quote_last": " vouched for by other two conductors.",
+    "Title": "Murder on the Orient Express",
+    "Author": "Agatha Christie",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "10:46",
-    "quote_first": "He reached blindly for his phone and flicked it open. ",
-    "quote_time_case": "10:46 am",
-    "quote_last": ". Shit. Already late for work and… then, he remembered.",
-    "title": "Wimmera",
-    "author": "Mark Brandi.",
-    "sfw": "yes"
+    "Time": "10:46",
+    "Quote_first": "He reached blindly for his phone and flicked it open. ",
+    "Quote_time_case": "10:46 am",
+    "Quote_last": ". Shit. Already late for work and… then, he remembered.",
+    "Title": "Wimmera",
+    "Author": "Mark Brandi",
+    "Sfw": "no"
+  },
+  {
+    "Time": "10:46",
+    "Quote_first": "OLIVE: [At KATHERINE'S elbow—examining her watch on its stand] It's ",
+    "Quote_time_case": "fourteen minutes to eleven",
+    "Quote_last": ".<br/>KATHERINE: Olive, Olive!<br/>OLIVE: I just wanted to see the time.",
+    "Title": "The Mob",
+    "Author": "John Galsworthy",
+    "Sfw": "yes"
   }
 ]

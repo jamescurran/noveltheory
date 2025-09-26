@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "12:27",
-    "quote_first": "12.25pm. 26. ",
-    "quote_time_case": "27.",
-    "quote_last": " Every time Billy saved a shot he looked heartbroken",
-    "title": "A Kestrel For a Knave",
-    "author": "Barry Hines",
-    "sfw": "yes"
+    "Time": "12:27",
+    "Quote_first": "12.25 pm. 26. ",
+    "Quote_time_case": "27",
+    "Quote_last": ". Every time Billy saved a shot he looked heartbroken.",
+    "Title": "A Kestrel for a Knave",
+    "Author": "Barry Hines",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "12:27",
+    "Quote_first": "For three decades, time had been frozen at ",
+    "Quote_time_case": "twelve twenty-seven",
+    "Quote_last": ". The story was that the hands had stopped at the exact moment Corcoran O'Connor's father died. It might have been true.",
+    "Title": "Boundary Waters",
+    "Author": "William Kent Krueger",
+    "Sfw": "yes"
   }
 ]

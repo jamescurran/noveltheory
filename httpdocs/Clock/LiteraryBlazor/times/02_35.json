@@ -1,20 +1,47 @@
-[
+﻿[
   {
-    "time": "02:35",
-    "quote_first": "Rorschach’s journal: Left Jacob’s house ",
-    "quote_time_case": "2:35 a.m.",
-    "quote_last": " He knows nothing about any attempt to discredit Dr. Manhattan. He has simply been used.",
-    "title": "Watchmen",
-    "author": "Alan Moore and Dave Gibbons",
-    "sfw": "yes"
+    "Time": "02:35",
+    "Quote_first": "Matson and the Chairman had driven back from Mark’s apartment at ",
+    "Quote_time_case": "2:35",
+    "Quote_last": " that morning, their task completed. Matson had overslept by thirty minutes. The damned hotel had forgotten his wake-up call; you couldn’t trust anyone nowdays.",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "no"
   },
   {
-    "time": "02:35",
-    "quote_first": "For what happened at ",
-    "quote_time_case": "2.35",
-    "quote_last": " we have the testimony of the priest, a young, intelligent, and well-educated person; of Patrolman William J. Monohan of the Central Station, an officer of the highest reliability who had paused at that part of his beat to inspect the crowd.",
-    "title": "The Haunter of the Dark",
-    "author": "HP Lovecraft",
-    "sfw": "yes"
+    "Time": "02:35",
+    "Quote_first": "I crept down the stairs careful to avoid the steps I knew would cry my presence to my father who had taken to sleeping on the sofa in the living room. In the kitchen I saw by moonlight that the hands of the wall clock read ",
+    "Quote_time_case": "two-thirty-five",
+    "Quote_last": ".",
+    "Title": "Ordinary Grace",
+    "Author": "William Kent Krueger",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:35",
+    "Quote_first": "The lit-up screen offered no information about the caller, but it did reveal that it was ",
+    "Quote_time_case": "2:35 in the morning",
+    "Quote_last": ".",
+    "Title": "Shifting Sands",
+    "Author": "Ray Keating",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:35",
+    "Quote_first": "Rorschach’s journal: Left Jacob’s house ",
+    "Quote_time_case": "2:35 a.m.",
+    "Quote_last": " He knows nothing about any attempt to discredit Dr. Manhattan. He has simply been used.",
+    "Title": "Watchmen",
+    "Author": "Alan Moore and Dave Gibbons",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:35",
+    "Quote_first": "For what happened at ",
+    "Quote_time_case": "2.35",
+    "Quote_last": " we have the testimony of the priest, a young, intelligent, and well-educated person; of Patrolman William J. Monohan of the Central Station, an officer of the highest reliability who had paused at that part of his beat to inspect the crowd.",
+    "Title": "The Haunter of the Dark",
+    "Author": "H.P. Lovecraft",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "04:22",
-    "quote_first": "He hurt me to the point where I wanted to tell him something. My watch said ",
-    "quote_time_case": "4.22",
-    "quote_last": " now. It had stopped. It was smashed.",
-    "title": "The Ipcress File",
-    "author": "Len Deighton",
-    "sfw": "yes"
+    "Time": "04:22",
+    "Quote_first": "The chairman dialed seven digits and asked to speak to the duty officer. He checked his watch as he waited to be put through. It was ",
+    "Quote_time_case": "4:22",
+    "Quote_last": ".",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "04:22",
+    "Quote_first": "He hurt me to the point where I wanted to tell him something. My watch said ",
+    "Quote_time_case": "4.22",
+    "Quote_last": " now. It had stopped. It was smashed.",
+    "Title": "The Ipcress File",
+    "Author": "Len Deighton",
+    "Sfw": "yes"
   }
 ]

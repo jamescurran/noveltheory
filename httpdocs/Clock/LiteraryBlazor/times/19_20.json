@@ -1,38 +1,65 @@
-[
+﻿[
   {
-    "time": "19:20",
-    "quote_first": "Winston lit the burner and set a pan of water to boil. He had brought an envelope full of Victory Coffee and some saccharine tablets. The clock’s hands said seven-twenty: it was ",
-    "quote_time_case": "nineteen-twenty",
-    "quote_last": " really.",
-    "title": "1984",
-    "author": "George Orwell",
-    "sfw": "yes"
+    "Time": "19:20",
+    "Quote_first": "Two million dollars had been delivered to Lindstrom's home on Grace Cove at ",
+    "Quote_time_case": "seven-twenty P.M.",
+    "Quote_last": " It had come in large bundles of hundred-dollar bills, packed in two large metal cases, and accompanied by Lucky Knudsen and three additional state troopers.",
+    "Title": "Purgatory Ridge",
+    "Author": "William Kent Krueger",
+    "Sfw": "yes"
   },
   {
-    "time": "19:20",
-    "quote_first": "Winston lit the burner and set a pan of water to boil. He had brought an envelope full of Victory Coffee and some saccharine tablets. The clock’s hands said ",
-    "quote_time_case": "seven-twenty",
-    "quote_last": ": it was nineteen-twenty really.",
-    "title": "1984",
-    "author": "George Orwell",
-    "sfw": "yes"
+    "Time": "19:20",
+    "Quote_first": "What is interesting and important is that the caller had some difficulty getting through, either genuine or contrived. As a result we know the operator reported the time of the call: ",
+    "Quote_time_case": "twenty minutes past seven",
+    "Quote_last": ".",
+    "Title": "The Murder Room",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "19:20",
-    "quote_first": "The clock read ",
-    "quote_time_case": "seven-twenty",
-    "quote_last": ", but I felt no hunger. You&rsquo;d think I might have wanted to eat something after the day I&rsquo;d had, but I cringed at the very thought of food. I was short of sleep, my gut was slashed, and my apartment was gutted. There was no room for appetite.",
-    "title": "Hard Boiled Wonderland and the End of the World",
-    "author": "Haruki Murakami",
-    "sfw": "yes"
+    "Time": "19:20",
+    "Quote_first": "The next Friday he watched to see if they would come again. They did, and at the same times, the woman first, at ",
+    "Quote_time_case": "twenty minutes past seven",
+    "Quote_last": ", the boy forty minutes later.",
+    "Title": "The Mistletoe Murder",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "19:20",
-    "quote_first": "The pause, we finally concluded, was to allow the other important people to catch up, those who had arrived at 7:10 waiting for those who had arrived at ",
-    "quote_time_case": "7:20",
-    "quote_last": ".",
-    "title": "Parkinson's Law or the Pursuit of Progress",
-    "author": "C Northcote Parkinson",
-    "sfw": "yes"
+    "Time": "19:20",
+    "Quote_first": "I'd love to, but if I went horizontal, it would be all over. I have to stay awake for Sean's call. Grant checked the clock, which told him it was ",
+    "Quote_time_case": "7:20 PM",
+    "Quote_last": ". \"He's actually a bit late.\" ",
+    "Title": "The Root of All Evil?",
+    "Author": "Ray Keating",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:20",
+    "Quote_first": "Winston lit the burner and set a pan of water to boil. He had brought an envelope full of Victory Coffee and some saccharine tablets. The clock’s hands said ",
+    "Quote_time_case": "seven-twenty",
+    "Quote_last": ": it was nineteen-twenty really.",
+    "Title": "1984",
+    "Author": "George Orwell",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:20",
+    "Quote_first": "The clock read ",
+    "Quote_time_case": "seven-twenty",
+    "Quote_last": ", but I felt no hunger. You'd think I might have wanted to eat something after the day I'd had, but I cringed at the very thought of food. I was short of sleep, my gut was slashed, and my apartment was gutted. There was no room for appetite.",
+    "Title": "Hard-Boiled Wonderland and the End of the World",
+    "Author": "Haruki Murakami",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:20",
+    "Quote_first": "The pause, we finally concluded, was to allow the other important people to catch up, those who had arrived at 7:10 waiting for those who had arrived at ",
+    "Quote_time_case": "7:20",
+    "Quote_last": ".",
+    "Title": "Parkinson's Law or the Pursuit of Progress",
+    "Author": "C. Northcote Parkinson",
+    "Sfw": "yes"
   }
 ]

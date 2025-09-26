@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "07:50",
-    "quote_first": "At about ",
-    "quote_time_case": "ten minutes to eight",
-    "quote_last": ", Jim had squared the part of the work he had been doing - the window - so he decided not to start on the door or the skirting until after breakfast.",
-    "title": "The Ragged Trousered Philanthropists",
-    "author": "Robert Tressell",
-    "sfw": "yes"
+    "Time": "07:50",
+    "Quote_first": "DI Hogan rang the front doorbell at ",
+    "Quote_time_case": "ten minutes to eight",
+    "Quote_last": ". It was opened a few moments later by someone who was clean-shaven, smartly dressed and clearly expecting him.",
+    "Title": "Next in Line",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:50",
+    "Quote_first": "She and Dakers had said nothing of interest to each other while they had been working and had left the library at the same time and gone into breakfast together. That had been at about ",
+    "Quote_time_case": "ten minutes to eight",
+    "Quote_last": ".",
+    "Title": "Shroud for a Nightingale",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:50",
+    "Quote_first": "At about ",
+    "Quote_time_case": "ten minutes to eight",
+    "Quote_last": ", Jim had squared the part of the work he had been doing - the window - so he decided not to start on the door or the skirting until after breakfast.",
+    "Title": "The Ragged Trousered Philanthropists",
+    "Author": "Robert Tressell",
+    "Sfw": "yes"
   }
 ]

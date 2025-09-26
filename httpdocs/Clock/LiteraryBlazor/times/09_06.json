@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "09:06",
-    "quote_first": "",
-    "quote_time_case": "9:06am",
-    "quote_last": " lay in bed, staring at ceiling",
-    "title": "A Fraction of the Whole",
-    "author": "Steve Toltz",
-    "sfw": "yes"
+    "Time": "09:06",
+    "Quote_first": "It must be done, Madeleine; I must manage to speak to him before ten o'clock to-morrow morning, for my bride is coming.<br/>\"The Parisienne? She coming here!\"<br/>\"Yes, with her father, by the train which gets in at ",
+    "Quote_time_case": "six minutes past nine",
+    "Quote_last": " to-morrow.\"",
+    "Title": "The Ink-Stain",
+    "Author": "René Bazin",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:06",
+    "Quote_first": "Secretly, it's only ",
+    "Quote_time_case": "six minutes past nine",
+    "Quote_last": ". I set my huge clock (oversize so that I can see without my contacts in) nine minutes fast in the hope that somehow this deception will make me on time.",
+    "Title": "Milkrun",
+    "Author": "Sarah Miynowski",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:06",
+    "Quote_first": "",
+    "Quote_time_case": "9:06 am",
+    "Quote_last": " lay in bed, staring at ceiling.",
+    "Title": "A Fraction of the Whole",
+    "Author": "Steve Toltz",
+    "Sfw": "yes"
   }
 ]

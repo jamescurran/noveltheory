@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "15:04",
-    "quote_first": "He saw the clock in the town-hall tower standing at ",
-    "quote_time_case": "four minutes past three",
-    "quote_last": " on that hot and windless late-July afternoon.",
-    "title": "The Tommyknockers",
-    "author": "Stephen King",
-    "sfw": "yes"
+    "Time": "15:04",
+    "Quote_first": "He checked his watch: ",
+    "Quote_time_case": "3:04 P.M.",
+    "Quote_last": " He banged on the door again, but still no one responded. Surely they would not deny him entry when he was only a couple of minutes late?",
+    "Title": "Paths of Glory",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "15:04",
-    "quote_first": "Woken at ",
-    "quote_time_case": "1504",
-    "quote_last": " by Michelangelo hammering away with his chisel.",
-    "title": "101 Reykjavik",
-    "author": "Hallgrímur Helgason",
-    "sfw": "yes"
+    "Time": "15:04",
+    "Quote_first": "He saw the clock in the town-hall tower standing at ",
+    "Quote_time_case": "four minutes past three",
+    "Quote_last": " on that hot and windless late-July afternoon.",
+    "Title": "The Tommyknockers",
+    "Author": "Stephen King",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "15:04",
+    "Quote_first": "Woken at ",
+    "Quote_time_case": "1504",
+    "Quote_last": " by Michelangelo hammering away with his chisel.",
+    "Title": "101 Reykjavik",
+    "Author": "Hallgrímur Helgason",
+    "Sfw": "yes"
   }
 ]

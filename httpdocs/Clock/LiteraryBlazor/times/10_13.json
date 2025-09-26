@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "10:13",
-    "quote_first": "&ldquo;By the bye,&rdquo; said the first, &ldquo;I was able this morning to telegraph the very words of the order to my cousin at seventeen minutes past ten.&rdquo; &ldquo;And I sent it to the Daily Telegraph at ",
-    "quote_time_case": "thirteen minutes past ten",
-    "quote_last": ".&rdquo; &ldquo;Bravo, Mr. Blount!&rdquo; &ldquo;Very good, M. Jolivet.&quot;",
-    "title": "Michel Strogoff",
-    "author": "Jules Verne",
-    "sfw": "yes"
+    "Time": "10:13",
+    "Quote_first": "By the bye, said the first, \"I was able this morning to telegraph the very words of the order to my cousin at seventeen minutes past ten.\"<br/>\"And I sent it to the Daily Telegraph at ",
+    "Quote_time_case": "thirteen minutes past ten",
+    "Quote_last": ".\"<br/>\"Bravo, Mr. Blount!\"<br/>\"Very good, M. Jolivet.\"",
+    "Title": "Michel Strogoff",
+    "Author": "Jules Verne",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:13",
+    "Quote_first": "It's ",
+    "Quote_time_case": "ten-thirteen",
+    "Quote_last": ", announced Clancy. \"In two more minutes-\"<br/>\"Post time,\" I said.",
+    "Title": "The Anthem Sprinters",
+    "Author": "Ray Bradbury",
+    "Sfw": "yes"
   }
 ]

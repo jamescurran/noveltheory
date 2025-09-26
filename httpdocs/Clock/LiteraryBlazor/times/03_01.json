@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "03:01",
-    "quote_first": "It was now ",
-    "quote_time_case": "about three o'clock",
-    "quote_last": " in the morning and Francis Macomber, who had been asleep a little while after he had stopped thinking about the lion, wakened and then slept again.",
-    "title": "The Short Happy Life of Francis Macomber",
-    "author": "Ernest Hemingway",
-    "sfw": "yes"
+    "Time": "03:01",
+    "Quote_first": "At ",
+    "Quote_time_case": "3:01 a.m.",
+    "Quote_last": ", Thaddeus Funston stirred in his sleep and awakened. He sat up in bed and looked around the dark ward. The quiet breathing and occasional snores of thirty other sleeping patients filled the room. Funston turned to the window and stared out across the black hills that sheltered the deserted crafts building.",
+    "Title": "A Filbert is a Nut",
+    "Author": "Rick Raphael",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "03:01",
+    "Quote_first": "Yesterday, at ",
+    "Quote_time_case": "around three in the morning",
+    "Quote_last": ", I found my mother unresponsive on her bathroom floor. I’m a hero, they say, because I saved her from a lithium overdose. <br/> I’m not a hero. This is all my fault.",
+    "Title": "Blink and We'll Miss It",
+    "Author": "Ginny Kochis",
+    "Sfw": "no"
+  },
+  {
+    "Time": "03:01",
+    "Quote_first": "It was now ",
+    "Quote_time_case": "about three o'clock",
+    "Quote_last": " in the morning and Francis Macomber, who had been asleep a little while after he had stopped thinking about the lion, wakened and then slept again.",
+    "Title": "The Short Happy Life of Francis Macomber",
+    "Author": "Ernest Hemingway",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "03:01",
+    "Quote_first": "I’m not going to just lie here, she thought, and let my life be ruined! And when she heard, “God give you good morrow, my masters! ",
+    "Quote_time_case": "Past three o’clock",
+    "Quote_last": " and a fair morning!” she flung back the covers and got out of bed, turning to shake Nan.",
+    "Title": "Forever Amber",
+    "Author": "Kathleen Windsor",
+    "Sfw": "yes"
   }
 ]

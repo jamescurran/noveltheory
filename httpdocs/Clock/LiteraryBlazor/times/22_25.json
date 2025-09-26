@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "22:25",
-    "quote_first": "“The last phone call came at ",
-    "quote_time_case": "ten twenty-five p.m.",
-    "quote_last": " that night when I was listening to Erroll Garner’s Concert by the Sea and drinking Seagram’s VO. Handy, isn’t it, keeping a diary like this?”",
-    "title": "Blind Willow, Sleeping Woman",
-    "author": "Haruki Murakami",
-    "sfw": "yes"
+    "Time": "22:25",
+    "Quote_first": "Mrs. Bultitaft always puts on the hot milk at ten. At about ",
+    "Quote_time_case": "twenty-five minutes after",
+    "Quote_last": " we saw Sally carrying her mug up to her room.",
+    "Title": "Cover Her Face",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "22:25",
-    "quote_first": "",
-    "quote_time_case": "10:25pm.",
-    "quote_last": " Got new cassette in now. Right. Turn to &ldquo;Recording&hellip;&hellip;&hellip;&hellip;&hellip;&hellip; Aargh Newsnight is starting",
-    "title": "Bridget Jones's Diary",
-    "author": "Helen Fielding",
-    "sfw": "yes"
+    "Time": "22:25",
+    "Quote_first": "Dalgliesh reflected that Etienne could hardly have devised a more effective deterrent to visitors and for a moment he wondered whether to walk the half-mile rather than risk his suspension. Glancing at his watch, he saw that it was ",
+    "Quote_time_case": "10:25",
+    "Quote_last": ". He would arrive precisely on time.",
+    "Title": "Original Sin",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:25",
+    "Quote_first": "“The last phone call came at ",
+    "Quote_time_case": "ten twenty-five p.m.",
+    "Quote_last": " that night when I was listening to Erroll Garner’s Concert by the Sea and drinking Seagram’s VO. Handy, isn’t it, keeping a diary like this?”",
+    "Title": "Blind Willow, Sleeping Woman",
+    "Author": "Haruki Murakami",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:25",
+    "Quote_first": "",
+    "Quote_time_case": "10:25 p.m.",
+    "Quote_last": " Have got new cassette in now. Right. Turn to \"Recording.\"",
+    "Title": "Bridget Jones's Diary",
+    "Author": "Helen Fielding",
+    "Sfw": "yes"
   }
 ]

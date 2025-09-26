@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "02:27",
-    "quote_first": "The moon didn’t shine again until ",
-    "quote_time_case": "2.27am.",
-    "quote_last": " It was enough to show Wallander that he was positioned some distance below the tree.",
-    "title": "One Step Behind",
-    "author": "Henning Mankell",
-    "sfw": "yes"
+    "Time": "02:27",
+    "Quote_first": "The request was granted, but not until another form had been completed and signed. Dexter Hutchins put a collect call through to the Director of the CIA at ",
+    "Quote_time_case": "2:27",
+    "Quote_last": " that morning.",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:27",
+    "Quote_first": "The hands of all the four thousand electric clocks in all the Bloomsbury Centre's four thousand rooms marked\u00A0",
+    "Quote_time_case": "twenty-seven minutes past two",
+    "Quote_last": ".",
+    "Title": "Brave New World",
+    "Author": "Aldous Leonard Huxley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:27",
+    "Quote_first": "The moon didn’t shine again until ",
+    "Quote_time_case": "2.27 am",
+    "Quote_last": ". It was enough to show Wallander that he was positioned some distance below the tree.",
+    "Title": "One Step Behind",
+    "Author": "Henning Mankell",
+    "Sfw": "yes"
   }
 ]

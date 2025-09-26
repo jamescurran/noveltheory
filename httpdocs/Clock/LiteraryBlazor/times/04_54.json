@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "04:54",
-    "quote_first": "",
-    "quote_time_case": "Six minutes to five",
-    "quote_last": ". Six minutes to go. Suddenly I felt quite clearheaded. There was an unexpected light in the cell; the boundaries were drawn, the roles well defined. The time of doubt and questioning and uncertainty was over.",
-    "title": "Dawn: A Novel",
-    "author": "Elie Wiesel",
-    "sfw": "yes"
+    "Time": "04:54",
+    "Quote_first": "When the last lid had been placed back on he checked the clock on the wall: ",
+    "Quote_time_case": "six minutes to five",
+    "Quote_last": ". Just enough time to glance in the other box and see if he could expect the same again.",
+    "Title": "A Matter of Honor",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "04:54",
+    "Quote_first": "",
+    "Quote_time_case": "Six minutes to five",
+    "Quote_last": ". Six minutes to go. Suddenly I felt quite clearheaded. There was an unexpected light in the cell; the boundaries were drawn, the roles well defined. The time of doubt and questioning and uncertainty was over.",
+    "Title": "Dawn: A Novel",
+    "Author": "Elie Wiesel",
+    "Sfw": "yes"
   }
 ]

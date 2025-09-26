@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "12:03",
-    "quote_first": "At ",
-    "quote_time_case": "12.03",
-    "quote_last": " the sun has already punched its ticket. Sinking, it stains the cobbles and stucco of the platz in a violin-coloured throb of light that you would have to be a stone not to find poignant.",
-    "title": "The Yiddish Policemen's Union",
-    "author": "Michael Chabon",
-    "sfw": "yes"
+    "Time": "12:03",
+    "Quote_first": "It was now ",
+    "Quote_time_case": "three minutes after midday",
+    "Quote_last": ". The blinds had been earlier drawn down, seeming to disconnect time as well as shutting out the surly half-light of late morning.",
+    "Title": "The Murder Room",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "12:03",
+    "Quote_first": "At ",
+    "Quote_time_case": "12.03",
+    "Quote_last": " the sun has already punched its ticket. Sinking, it stains the cobbles and stucco of the platz in a violin-coloured throb of light that you would have to be a stone not to find poignant.",
+    "Title": "The Yiddish Policemen's Union",
+    "Author": "Michael Chabon",
+    "Sfw": "yes"
   }
 ]

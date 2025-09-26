@@ -1,11 +1,47 @@
-[
+﻿[
   {
-    "time": "23:53",
-    "quote_first": "It was ",
-    "quote_time_case": "7 minutes to midnight",
-    "quote_last": ". The dog was lying on the grass in the middle of the lawn in front of Mrs. Shears' house.",
-    "title": "The Curious Incident of the Dog in the Night-time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "23:53",
+    "Quote_first": "“It most certainly is, my darling. I’m just returning the vases.” She looked again at her watch. “I think you’ll find it’s ",
+    "Quote_time_case": "seven minutes to midnight",
+    "Quote_last": ", so I’ve kept my side of the bargain.”",
+    "Title": "This Was a Man",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:53",
+    "Quote_first": "It was ",
+    "Quote_time_case": "near midnight",
+    "Quote_last": ". <br/>Torvik took the doll which had been left on the couch in the study, after first having mended its broken foot.",
+    "Title": "The Hammer of God",
+    "Author": "Bo Giertz",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:53",
+    "Quote_first": "It was ",
+    "Quote_time_case": "near midnight",
+    "Quote_last": " when she left the Palace in a clothes-hamper borne by two porters, covered with her own soiled smocks and petticoats which were supposedly being carried to the laundress.",
+    "Title": "Forever Amber",
+    "Author": "Kathleen Windsor",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:53",
+    "Quote_first": "It was ",
+    "Quote_time_case": "nearing midnight",
+    "Quote_last": " and the Prime Minister was sitting alone in his office, reading a long memo that was slipping through his brain without leaving the slightest trace of meaning behind.",
+    "Title": "Harry Potter and the Half-Blood Prince",
+    "Author": "J.K. Rowling",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:53",
+    "Quote_first": "",
+    "Quote_time_case": "Midnight is approaching",
+    "Quote_last": ", and while the peak of activity has passed, the basal metabolism that maintains life continues undiminished, producing the basso continuo of the city's moan, a monotonous sound that neither rises or falls but is pregnant with foreboding.",
+    "Title": "After Dark",
+    "Author": "Haruki Murakami",
+    "Sfw": "yes"
   }
 ]

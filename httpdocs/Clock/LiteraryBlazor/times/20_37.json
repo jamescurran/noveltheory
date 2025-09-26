@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "20:37",
-    "quote_first": "",
-    "quote_time_case": "8:37 P.M.",
-    "quote_last": "<br>Braque sat in a Pepto-Bismol pink toilet stall in the otherwise empty women’s bathroom and opened the jar of green sweet pepper jelly. Even with the sound of AC/DC playing and the smell of cheap bleach rising to her face, the scent of the jelly overwhelmed her senses.",
-    "title": "Kitchens of the Great Midwest",
-    "author": "J. Ryan Stradal",
-    "sfw": "yes"
+    "Time": "20:37",
+    "Quote_first": "Pierce got to his feet and took his watch from his waistcoat, an incongruously clean gold object at the end of a soot-black chain. He snapped it open: it was ",
+    "Quote_time_case": "8:37",
+    "Quote_last": ".",
+    "Title": "The Great Train Robbery",
+    "Author": "Michael Crichton",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "20:37",
+    "Quote_first": "",
+    "Quote_time_case": "8:37 P.M.",
+    "Quote_last": "<br>Braque sat in a Pepto-Bismol pink toilet stall in the otherwise empty women’s bathroom and opened the jar of green sweet pepper jelly. Even with the sound of AC/DC playing and the smell of cheap bleach rising to her face, the scent of the jelly overwhelmed her senses.",
+    "Title": "Kitchens of the Great Midwest",
+    "Author": "J. Ryan Stradal",
+    "Sfw": "yes"
   }
 ]

@@ -1,29 +1,56 @@
-[
+﻿[
   {
-    "time": "09:55",
-    "quote_first": "They were to call for her at her house in the Taurida Gardens at ten o’clock, but it was already ",
-    "quote_time_case": "five minutes to ten",
-    "quote_last": ", and the girls were not yet dressed.<br>Natásha was going to her first grand ball. She had got up at eight that morning and had been in a fever of excitement and activity all day.",
-    "title": "War and Peace",
-    "author": "Leo Tostoy",
-    "sfw": "yes"
+    "Time": "09:55",
+    "Quote_first": "Leave your room at ",
+    "Quote_time_case": "five to ten",
+    "Quote_last": ", join the orchestra in the lobby, and then make your way to the front door, where you’ll find their coach parked.",
+    "Title": "A Matter of Honor",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "09:55",
-    "quote_first": "At ",
-    "quote_time_case": "five to ten",
-    "quote_last": " I&rsquo;m ready in the hall. Nathaniel&rsquo;s mother&rsquo;s house is nearby but apparently tricky to find, so the plan is to meet here and he&rsquo;ll walk me over. I check my reflection in the hall mirror and wince. The streak of bleach in my hair is as obvious as ever. Am I really going out in public like this?",
-    "title": "The Undomestic Goddess",
-    "author": "Sophie Kinsella",
-    "sfw": "yes"
+    "Time": "09:55",
+    "Quote_first": "Although every one of them knew that Dr. Oakshott wouldn’t be a minute early or a minute late, by ",
+    "Quote_time_case": "five to ten",
+    "Quote_last": " most eyes were staring across the quad waiting for the door of the headmaster’s house to open.",
+    "Title": "Only Time Will Tell",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "09:55",
-    "quote_first": "Good-morning, Lucien, good-morning, said Albert; &ldquo;your punctuality really alarms me. What do I say? punctuality! You, whom I expected last, you arrive at ",
-    "quote_time_case": "five minutes to ten",
-    "quote_last": ", when the time fixed was half-past! Has the ministry resigned?&quot;",
-    "title": "The Count of Monte Cristo",
-    "author": "Alexandre Dumas",
-    "sfw": "yes"
+    "Time": "09:55",
+    "Quote_first": "On Tuesday, 17 October, at ",
+    "Quote_time_case": "five minutes to ten precisely",
+    "Quote_last": ", Father Martin made his way from the small turret room he occupied at the south of the house, down the twisting stairs and along the corridor to Father Sebastian's study.",
+    "Title": "Death in Holy Orders",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:55",
+    "Quote_first": "They were to call for her at her house in the Taurida Gardens at ten o’clock, but it was already ",
+    "Quote_time_case": "five minutes to ten",
+    "Quote_last": ", and the girls were not yet dressed.<br>Natásha was going to her first grand ball. She had got up at eight that morning and had been in a fever of excitement and activity all day.",
+    "Title": "War and Peace",
+    "Author": "Leo Tolstoy",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:55",
+    "Quote_first": "At ",
+    "Quote_time_case": "five to ten",
+    "Quote_last": " I'm ready in the hall. Nathaniel's mother's house is nearby but apparently tricky to find, so the plan is to meet here and he'll walk me over. I check my reflection in the hall mirror and wince. The streak of bleach in my hair is as obvious as ever. Am I really going out in public like this?",
+    "Title": "The Undomestic Goddess",
+    "Author": "Sophie Kinsella",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:55",
+    "Quote_first": "Good-morning, Lucien, good-morning, said Albert; \"your punctuality really alarms me. What do I say? punctuality! You, whom I expected last, you arrive at ",
+    "Quote_time_case": "five minutes to ten",
+    "Quote_last": ", when the time fixed was half-past! Has the ministry resigned?\"",
+    "Title": "The Count of Monte Cristo",
+    "Author": "Alexandre Dumas",
+    "Sfw": "yes"
   }
 ]

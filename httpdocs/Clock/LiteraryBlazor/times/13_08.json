@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "13:08",
-    "quote_first": "“I stopped at Mom’s classroom for the last few minutes of lunch. I closed the door behind me and sat down at a desk opposite her. I glanced up at the clock on the wall. ",
-    "quote_time_case": "1:08",
-    "quote_last": ". I had six minutes. I didn’t want more.”",
-    "title": "Turtles All the Way Down",
-    "author": "John Green",
-    "sfw": "yes"
+    "Time": "13:08",
+    "Quote_first": "“I stopped at Mom’s classroom for the last few minutes of lunch. I closed the door behind me and sat down at a desk opposite her. I glanced up at the clock on the wall. ",
+    "Quote_time_case": "1:08",
+    "Quote_last": ". I had six minutes. I didn’t want more.”",
+    "Title": "Turtles All the Way Down",
+    "Author": "John Green",
+    "Sfw": "yes"
   },
   {
-    "time": "13:08",
-    "quote_first": "The numbers on the clock changed silently, advanced to ",
-    "quote_time_case": "1:08",
-    "quote_last": ".",
-    "title": "Replay",
-    "author": "Kim Grimwood",
-    "sfw": "yes"
+    "Time": "13:08",
+    "Quote_first": "The numbers on the clock changed silently, advanced to ",
+    "Quote_time_case": "1:08",
+    "Quote_last": ".",
+    "Title": "Replay",
+    "Author": "Kim Grimwood",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "13:08",
+    "Quote_first": "",
+    "Quote_time_case": "13:08 GMT",
+    "Quote_last": "<br/>Lamont and Jackie had joined the team in the canteen for lunch, where the babble of expectant chatter revealed how eager they all were to get on with the job.",
+    "Title": "Nothing Ventured",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "21:36",
-    "quote_first": "My backpack was already packed, and I&rsquo;d already gotten the other supplies together, like the altimeter and the granola bars and the Swiss army knife I&rsquo;d dug up in Central Park, so there was nothing else to do. Mom tucked me in at ",
-    "quote_time_case": "9:36",
-    "quote_last": ".",
-    "title": "Extremely Loud and Incredibly Close",
-    "author": "Jonathan Safran Foer",
-    "sfw": "yes"
+    "Time": "21:36",
+    "Quote_first": "It was ",
+    "Quote_time_case": "9:36",
+    "Quote_last": " and the traffic was now flowing smoothly. He walked over to the officer coordinating the shoot for the city’s motion picture and television office.",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:36",
+    "Quote_first": "My backpack was already packed, and I'd already gotten the other supplies together, like the altimeter and the granola bars and the Swiss army knife I'd dug up in Central Park, so there was nothing else to do. Mom tucked me in at ",
+    "Quote_time_case": "9:36",
+    "Quote_last": ".",
+    "Title": "Extremely Loud and Incredibly Close",
+    "Author": "Jonathan Safran Foer",
+    "Sfw": "yes"
   }
 ]

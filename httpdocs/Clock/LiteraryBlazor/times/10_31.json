@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "10:31",
-    "quote_first": "&ldquo;If you please. You went to bed at what time, Madame?&rdquo; &ldquo;",
-    "quote_time_case": "Just after half past ten.",
-    "quote_last": "&quot;",
-    "title": "Death on the Nile",
-    "author": "Agatha Christie",
-    "sfw": "yes"
+    "Time": "10:31",
+    "Quote_first": "Inspector Sanderson has told us that he examined the safe at ",
+    "Quote_time_case": "10.31 a.m.",
+    "Quote_last": " and found two good-sized drops of blood on the bottom.",
+    "Title": "The Red Thumb Mark",
+    "Author": "R. Austin Freeman",
+    "Sfw": "yes"
   }
 ]

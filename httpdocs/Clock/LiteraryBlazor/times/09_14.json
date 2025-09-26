@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "09:14",
-    "quote_first": "",
-    "quote_time_case": "9.14am",
-    "quote_last": " lay in bed, staring at wall.",
-    "title": "A Fraction of the Whole",
-    "author": "Steve Toltz",
-    "sfw": "yes"
+    "Time": "09:14",
+    "Quote_first": "When Virginia woke the next morning, she found a large envelope lying on the doormat. She didn’t want to know who’d delivered it, or when. She checked her watch, ",
+    "Quote_time_case": "9:14 a.m.",
+    "Quote_last": "",
+    "Title": "This Was a Man",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:14",
+    "Quote_first": "",
+    "Quote_time_case": "9:14 am",
+    "Quote_last": " lay in bed, staring at wall.",
+    "Title": "A Fraction of the Whole",
+    "Author": "Steve Toltz",
+    "Sfw": "yes"
   }
 ]

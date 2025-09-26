@@ -1,29 +1,38 @@
-[
+﻿[
   {
-    "time": "23:10",
-    "quote_first": "She backed down the driveway, checked for traffic, and turned toward the turnpike. ",
-    "quote_time_case": "Ten past eleven",
-    "quote_last": ". Plenty of time.<br>That’s what she thought then.",
-    "title": "If it Bleeds",
-    "author": "Stephen King",
-    "sfw": "yes"
+    "Time": "23:10",
+    "Quote_first": "So that was how I spent Christmas night from about ",
+    "Quote_time_case": "ten past eleven",
+    "Quote_last": " until nearly two in the morning, playing endless games of cards, listening to Wagner and Beethoven, hearing the crackle and hiss of burning logs as I kept up the fire, watching my cousin drink steadily until the whisky bottle was empty.",
+    "Title": "The Mistletoe Murder",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "23:10",
-    "quote_first": "Another Christmas day is nearly over. It&rsquo;s ",
-    "quote_time_case": "ten past eleven",
-    "quote_last": ". Richard declined with thanks my offer to make up a bed for him here in my study, and has driven off back to Cambridge, so I am able to make some notes on the day before going to bed myself.",
-    "title": "Deaf Sentence",
-    "author": "David Lodge",
-    "sfw": "yes"
+    "Time": "23:10",
+    "Quote_first": "She backed down the driveway, checked for traffic, and turned toward the turnpike. ",
+    "Quote_time_case": "Ten past eleven",
+    "Quote_last": ". Plenty of time.<br>That’s what she thought then.",
+    "Title": "If It Bleeds",
+    "Author": "Stephen King",
+    "Sfw": "yes"
   },
   {
-    "time": "23:10",
-    "quote_first": "He had not the strength to help himself, and at ",
-    "quote_time_case": "ten minutes past eleven",
-    "quote_last": " no one could have helped him, no one in the world",
-    "title": "Appointment in Samarra",
-    "author": "John O'Hara",
-    "sfw": "yes"
+    "Time": "23:10",
+    "Quote_first": "Another Christmas day is nearly over. It's ",
+    "Quote_time_case": "ten past eleven",
+    "Quote_last": ". Richard declined with thanks my offer to make up a bed for him here in my study, and has driven off back to Cambridge, so I am able to make some notes on the day before going to bed myself.",
+    "Title": "Deaf Sentence",
+    "Author": "David Lodge",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:10",
+    "Quote_first": "He had not the strength to help himself, and at ",
+    "Quote_time_case": "ten minutes past eleven",
+    "Quote_last": " no one could have helped him, no one in the world",
+    "Title": "Appointment in Samarra",
+    "Author": "John O'Hara",
+    "Sfw": "yes"
   }
 ]

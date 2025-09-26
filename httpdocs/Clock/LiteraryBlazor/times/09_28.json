@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "09:28",
-    "quote_first": "&ldquo;This clock right?&rdquo; he asked the butler in the hall. &ldquo;Yes, sir.&rdquo; The clock showed ",
-    "quote_time_case": "twenty-eight minutes past nine",
-    "quote_last": ". &ldquo;The clocks here have to be right, sir,&rdquo; the butler added with pride and a respectful humour, on the stairs.",
-    "title": "Lord Raingo",
-    "author": "Arnold Bennett",
-    "sfw": "yes"
+    "Time": "09:28",
+    "Quote_first": "The call had been made at ",
+    "Quote_time_case": "9:28",
+    "Quote_last": ". This was one more piece of evidence, and an important one. It proved what they had suspected from the first: that the killer was in St. Anselm's.",
+    "Title": "Death in Holy Orders",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "09:28",
-    "quote_first": "He entered No. 10 for the first time, he who had sat on the Government benches for eight years and who had known the Prime Minister from youth up. &ldquo;This clock right?&rdquo; he asked the butler in the hall. &ldquo;Yes, sir.&rdquo; The clock showed ",
-    "quote_time_case": "twenty-eight minutes past nine",
-    "quote_last": ". &ldquo;The clocks here have to be right, sir,&rdquo; the butler added with pride and a respectful humour, on the stairs.",
-    "title": "Lord Raingo",
-    "author": "Arnold Bennett",
-    "sfw": "yes"
+    "Time": "09:28",
+    "Quote_first": "This clock right? he asked the butler in the hall.<br/> \"Yes, sir.\" The clock showed ",
+    "Quote_time_case": "twenty-eight minutes past nine",
+    "Quote_last": ". \"The clocks here have to be right, sir,\" the butler added with pride and a respectful humour, on the stairs.",
+    "Title": "Lord Raingo",
+    "Author": "Arnold Bennett",
+    "Sfw": "yes"
   }
 ]

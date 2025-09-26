@@ -1,38 +1,56 @@
-[
+﻿[
   {
-    "time": "20:20",
-    "quote_first": "",
-    "quote_time_case": "Eight-twenty",
-    "quote_last": " the cards and puzzles go out&hellip; .",
-    "title": "One Flew Over the Cuckoo’s Nest",
-    "author": "Ken Kesey",
-    "sfw": "yes"
+    "Time": "20:20",
+    "Quote_first": "At each end of the forecourt the two great globes of light supported by bronze dolphins threw shining pools on the heaving surface of the water which as she watched shimmered like a great cloak of black satin, shaken, smoothed and gently billowed by an invisible hand. Mandy glanced at her watch: ",
+    "Quote_time_case": "8:20",
+    "Quote_last": ".",
+    "Title": "Original Sin",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "20:20",
-    "quote_first": "",
-    "quote_time_case": "8.20 p.m.",
-    "quote_last": " Play computer games",
-    "title": "The Curious Incident of the Dog in the Night-time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "20:20",
+    "Quote_first": "Again the boy knocked. Again there was no response. Gabriel watched and suffered with him until, at ",
+    "Quote_time_case": "twenty past eight",
+    "Quote_last": ", the boy finally gave up and turned away.",
+    "Title": "The Mistletoe Murder",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "20:20",
-    "quote_first": "At ",
-    "quote_time_case": "20.20",
-    "quote_last": " all ships had completed oiling. Hove to, they had had the utmost difficulty in keeping position in that great wind; but they were infinitely safer than in the open sea",
-    "title": "H.M.S. Ulysses",
-    "author": "Alistair MacLean",
-    "sfw": "yes"
+    "Time": "20:20",
+    "Quote_first": "",
+    "Quote_time_case": "Eight-twenty",
+    "Quote_last": " the cards and puzzles go out. . . .",
+    "Title": "One Flew Over the Cuckoo’s Nest",
+    "Author": "Ken Kesey",
+    "Sfw": "yes"
   },
   {
-    "time": "20:20",
-    "quote_first": "Knowing that the dinner was only for us six, we never dreamed it would be a full dress affair. I had no appetite. It was quite ",
-    "quote_time_case": "twenty minutes past eight",
-    "quote_last": " before we sat down to dinner.",
-    "title": "Diary of a Nobody",
-    "author": "George and Weedon Grossmith",
-    "sfw": "yes"
+    "Time": "20:20",
+    "Quote_first": "",
+    "Quote_time_case": "8.20 p.m.",
+    "Quote_last": " Play computer games",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "20:20",
+    "Quote_first": "At ",
+    "Quote_time_case": "20.20",
+    "Quote_last": " all ships had completed oiling. Hove to, they had had the utmost difficulty in keeping position in that great wind; but they were infinitely safer than in the open sea",
+    "Title": "H.M.S. Ulysses",
+    "Author": "Alistair MacLean",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "20:20",
+    "Quote_first": "Knowing that the dinner was only for us six, we never dreamed it would be a full dress affair. I had no appetite. It was quite ",
+    "Quote_time_case": "twenty minutes past eight",
+    "Quote_last": " before we sat down to dinner.",
+    "Title": "Diary of a Nobody",
+    "Author": "George and Weedon Grossmith",
+    "Sfw": "yes"
   }
 ]

@@ -1,29 +1,47 @@
-[
+﻿[
   {
-    "time": "23:45",
-    "quote_first": "Billy’s plan lasts until ",
-    "quote_time_case": "quarter to midnight",
-    "quote_last": ". He’s been watching some action movie in his underwear, and although the plot is simple—something about a guy seeking revenge on the men who killed his dog—Billy has lost the thread. He decides to call it a day.",
-    "title": "Billy Summers",
-    "author": "Stephen King",
-    "sfw": "yes"
+    "Time": "23:45",
+    "Quote_first": "It was a ",
+    "Quote_time_case": "quarter to twelve",
+    "Quote_last": " when the service was over. When he reached home, the bishop undressed and went to bed at once without even saying his prayers.",
+    "Title": "The Bishop",
+    "Author": "Anton Pavlovich Chekhov",
+    "Sfw": "yes"
   },
   {
-    "time": "23:45",
-    "quote_first": "The church clocks chimed ",
-    "quote_time_case": "three quarters past eleven",
-    "quote_last": ", as two figures emerged on London Bridge. One, which advanced with a swift and rapid step, was that of a woman who looked eagerly about her as though in quest of some expected object; the other figure was that of a man&hellip;",
-    "title": "Oliver Twist",
-    "author": "Charles Dickens",
-    "sfw": "yes"
+    "Time": "23:45",
+    "Quote_first": "It was ",
+    "Quote_time_case": "fifteen minutes to midnight",
+    "Quote_last": ", when the dead—according to Celia—threw off their coffin lids like so many blankets. Stop that, Matt told himself.",
+    "Title": "The House of the Scorpion",
+    "Author": "Nancy Farmer",
+    "Sfw": "yes"
   },
   {
-    "time": "23:45",
-    "quote_first": "We struck the tow-path at length, and that made us happy because prior to this we had not been sure whether we were walking towards the river or away from it, and when you are tired and want to go to bed, uncertainties like that worry you. We passed Shiplake as the clock was striking the ",
-    "quote_time_case": "quarter to twelve",
-    "quote_last": " and then George said thoughtfully: &lsquo;You don&rsquo;t happen to remember which of the islands it was, do you?&rsquo;",
-    "title": "Three Men in a Boat",
-    "author": "Jerome K. Jerome",
-    "sfw": "yes"
+    "Time": "23:45",
+    "Quote_first": "Billy’s plan lasts until ",
+    "Quote_time_case": "quarter to midnight",
+    "Quote_last": ". He’s been watching some action movie in his underwear, and although the plot is simple—something about a guy seeking revenge on the men who killed his dog—Billy has lost the thread. He decides to call it a day.",
+    "Title": "Billy Summers",
+    "Author": "Stephen King",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:45",
+    "Quote_first": "The church clocks chimed ",
+    "Quote_time_case": "three quarters past eleven",
+    "Quote_last": ", as two figures emerged on London Bridge. One, which advanced with a swift and rapid step, was that of a woman who looked eagerly about her as though in quest of some expected object; the other figure was that of a man...",
+    "Title": "Oliver Twist",
+    "Author": "Charles Dickens",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:45",
+    "Quote_first": "We struck the tow-path at length, and that made us happy because prior to this we had not been sure whether we were walking towards the river or away from it, and when you are tired and want to go to bed, uncertainties like that worry you. We passed Shiplake as the clock was striking the ",
+    "Quote_time_case": "quarter to twelve",
+    "Quote_last": " and then George said thoughtfully: \"You don't happen to remember which of the islands it was, do you?\"",
+    "Title": "Three Men in a Boat",
+    "Author": "Jerome K. Jerome",
+    "Sfw": "yes"
   }
 ]

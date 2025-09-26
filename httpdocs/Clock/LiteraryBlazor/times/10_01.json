@@ -1,20 +1,47 @@
-[
+﻿[
   {
-    "time": "10:01",
-    "quote_first": "",
-    "quote_time_case": "10:01 A.M.",
-    "quote_last": "<br>Goddamn cataclysmic devastation, pretty much.",
-    "title": "Kitchens of the Great Midwest",
-    "author": "J. Ryan Stradal",
-    "sfw": "yes"
+    "Time": "10:01",
+    "Quote_first": "“Right, go ahead,” said the Director crisply. “Report to me as soon as they’re ready but leave the final briefing to the last possible moment, and, Matt, I want no helicopters until ",
+    "Quote_time_case": "10:01",
+    "Quote_last": ". I don’t want there to be a chance of a leak of any sort; it’s our one hope of catching the assassin.”",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "10:01",
-    "quote_first": "At ",
-    "quote_time_case": "about ten o'clock",
-    "quote_last": " in the morning the sun threw a bright dust-laden bar through one of the side windows, and in and out of the beam flies shot like rushing stars.&lsquo;",
-    "title": "Of Mice And Men",
-    "author": "John Steinbeck",
-    "sfw": "yes"
+    "Time": "10:01",
+    "Quote_first": "He entered the lawyer’s glass domain at ",
+    "Quote_time_case": "one minute past ten",
+    "Quote_last": ", sat down opposite his client and smiled, before placing his Gladstone bag on the floor next to his chair.",
+    "Title": "Next in Line",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:01",
+    "Quote_first": "",
+    "Quote_time_case": "10:01 A.M.",
+    "Quote_last": "<br>Goddamn cataclysmic devastation, pretty much.",
+    "Title": "Kitchens of the Great Midwest",
+    "Author": "J. Ryan Stradal",
+    "Sfw": "no"
+  },
+  {
+    "Time": "10:01",
+    "Quote_first": "",
+    "Quote_time_case": "10:01 A.M.",
+    "Quote_last": "<br/>Dr. Abdoul Kirwani, ambassador of the Islamic Republic of Pakistan to the United States of America, sat rigidly facing the small desk in the Oval Office. When the call requesting a meeting had come from Johan Hansen's chief of staff the previous evening, he had hastily sent a secure telex to Islamabad to inquire if he needed any updating.<br/>He did. And it was a disaster.",
+    "Title": "Project Cyclops",
+    "Author": "Thomas Hoover",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:01",
+    "Quote_first": "At ",
+    "Quote_time_case": "about ten o'clock",
+    "Quote_last": " in the morning the sun threw a bright dust-laden bar through one of the side windows, and in and out of the beam flies shot like rushing stars.'",
+    "Title": "Of Mice And Men",
+    "Author": "John Steinbeck",
+    "Sfw": "yes"
   }
 ]

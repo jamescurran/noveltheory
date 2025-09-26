@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "18:40",
-    "quote_first": "Amy: What&rsquo;s that? I thought I saw someone pass the window. What time is it? Charles: Nearly ",
-    "quote_time_case": "twenty to seven",
-    "quote_last": ".",
-    "title": "The Family Reunion",
-    "author": "TS Eliot",
-    "sfw": "yes"
+    "Time": "18:40",
+    "Quote_first": "It was ",
+    "Quote_time_case": "six-forty",
+    "Quote_last": " on the same Tuesday before George Chandler-Powell had finished his list of private patients at St. Angela's Hospital. Pulling off his operating gown, he felt paradoxically both exhausted and restless.",
+    "Title": "The Private Patient",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "18:40",
-    "quote_first": "Having to change &lsquo;buses, I allowed plenty of time — in fact, too much; for we arrived at ",
-    "quote_time_case": "twenty minutes to seven",
-    "quote_last": ", and Franching, so the servant said, had only just gone up to dress.",
-    "title": "Diary of a Nobody",
-    "author": "George and Weedon Grossmith",
-    "sfw": "yes"
+    "Time": "18:40",
+    "Quote_first": "Having to change 'buses, I allowed plenty of time — in fact, too much; for we arrived at ",
+    "Quote_time_case": "twenty minutes to seven",
+    "Quote_last": ", and Franching, so the servant said, had only just gone up to dress.",
+    "Title": "Diary of a Nobody",
+    "Author": "George and Weedon Grossmith",
+    "Sfw": "yes"
   }
 ]

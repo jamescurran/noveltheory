@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "08:05",
-    "quote_first": "",
-    "quote_time_case": "8.05 a.m.",
-    "quote_last": " Pack school bag",
-    "title": "The Curious Incident Of The Dog In The Night-Time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "08:05",
+    "Quote_first": "",
+    "Quote_time_case": "8.05 a.m.",
+    "Quote_last": " Pack school bag",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:05",
+    "Quote_first": "Well, it’s ",
+    "Quote_time_case": "five-past eight",
+    "Quote_last": " now, I said to Drake. \"You’d better go straight off and organise a flashing party. There’s not a hope of a sortie tonight at sea, but we’d better be on the safe side.\"",
+    "Title": "Eight Hours from England",
+    "Author": "Anthony Quayle",
+    "Sfw": "yes"
   }
 ]

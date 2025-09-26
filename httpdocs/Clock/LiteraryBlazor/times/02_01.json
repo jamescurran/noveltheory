@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "02:01",
-    "quote_first": "I checked my watch. ",
-    "quote_time_case": "2.01am.",
-    "quote_last": " The cheeseburger Happy Meal was now only a distant memory. I cursed myself for not also ordering a breakfast sandwich for the morning.",
-    "title": "The Selected Works of T.S. Spivet",
-    "author": "Reif Larsen",
-    "sfw": "yes"
+    "Time": "02:01",
+    "Quote_first": "I checked my watch. ",
+    "Quote_time_case": "2.01 am.",
+    "Quote_last": " The cheeseburger Happy Meal was now only a distant memory. I cursed myself for not also ordering a breakfast sandwich for the morning.",
+    "Title": "The Selected Works of T.S. Spivet",
+    "Author": "Reif Larsen",
+    "Sfw": "yes"
   }
 ]

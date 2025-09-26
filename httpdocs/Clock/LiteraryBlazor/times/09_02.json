@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "09:02",
-    "quote_first": "",
-    "quote_time_case": "9:02am",
-    "quote_last": " lay in bed, staring at ceiling.",
-    "title": "A Fraction of the Whole",
-    "author": "Steve Toltz",
-    "sfw": "yes"
+    "Time": "09:02",
+    "Quote_first": "It was ",
+    "Quote_time_case": "two minutes past nine",
+    "Quote_last": ". Hanley nodded to the chief housing officer. \"Proceed,\" he said. The council officer approached the door of the house and knocked loudly.",
+    "Title": "No Comebacks",
+    "Author": "Frederick Forsyth",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:02",
+    "Quote_first": "We were rolling down an expressway, somewhere, but rain was clouding the view of the skyline so that I couldn't orient myself to where we were. The glowing numbers of the dashboard clock said that it was only ",
+    "Quote_time_case": "a few minutes after nine",
+    "Quote_last": ".",
+    "Title": "Fool Moon",
+    "Author": "Jim Butcher",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:02",
+    "Quote_first": "",
+    "Quote_time_case": "9:02 am",
+    "Quote_last": " lay in bed, staring at ceiling.",
+    "Title": "A Fraction of the Whole",
+    "Author": "Steve Toltz",
+    "Sfw": "yes"
   }
 ]

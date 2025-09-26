@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "22:20",
-    "quote_first": "When I closed my eyes, the scent of the wind wafted up toward me. A May wind, swelling up like a piece of fruit, with a rough outer skin, slimy flesh, dozens of seeds. The flesh split open in midair, spraying seeds like gentle buckshot into the bare skin of my arms, leaving behind a faint trace of pain.<br>“What time is it?” my cousin asked me. About eight inches shorter than me, he had to look up when he talked.<br>I glanced at my watch. “",
-    "quote_time_case": "Ten twenty",
-    "quote_last": ".”",
-    "title": "Blind Willow, Sleeping Woman",
-    "author": "Haruki Murakami",
-    "sfw": "yes"
+    "Time": "22:20",
+    "Quote_first": "The clock on the wall in the institute's bullpen ticked past ",
+    "Quote_time_case": "10:20 PM",
+    "Quote_last": ". Helen Pomeroy and Pastor Eric Meyer looked across her desk at each other. They had just discussed the bizarre events that had unfolded on this day.",
+    "Title": "Cathedral",
+    "Author": "Ray Keating",
+    "Sfw": "yes"
   },
   {
-    "time": "22:20",
-    "quote_first": "At ",
-    "quote_time_case": "10:20",
-    "quote_last": " she returned with a shopping bag from the supermarket. In the bag were three scrub brushes, one box of paperclips and a well-chilled six-pack of canned beer. So I had another beer. &ldquo;It was about sheep,&rdquo; I said. &ldquo;Didn&rsquo;t I tell you?&rdquo; she said.",
-    "title": "A Wild Sheep Chase",
-    "author": "Haruki Murakami",
-    "sfw": "yes"
+    "Time": "22:20",
+    "Quote_first": "A May wind, swelling up like a piece of fruit, with a rough outer skin, slimy flesh, dozens of seeds. The flesh split open in midair, spraying seeds like gentle buckshot into the bare skin of my arms, leaving behind a faint trace of pain.<br>“What time is it?” my cousin asked me. About eight inches shorter than me, he had to look up when he talked.<br>I glanced at my watch. “",
+    "Quote_time_case": "Ten twenty",
+    "Quote_last": ".”",
+    "Title": "Blind Willow, Sleeping Woman",
+    "Author": "Haruki Murakami",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:20",
+    "Quote_first": "At ",
+    "Quote_time_case": "10:20",
+    "Quote_last": " she returned with a shopping bag from the supermarket. In the bag were three scrub brushes, one box of paperclips and a well-chilled six-pack of canned beer. So I had another beer.<br/>\"It was about sheep,\" I said.<br/>\"Didn't I tell you?\" she said.",
+    "Title": "A Wild Sheep Chase",
+    "Author": "Haruki Murakami",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:20",
+    "Quote_first": "At about ten o’clock the first tiny snowflakes came loitering down and settled on Jill’s arm. Ten minutes later they were falling quite thickly. ",
+    "Quote_time_case": "In twenty minutes",
+    "Quote_last": " the ground was noticeably white.",
+    "Title": "The Silver Chair",
+    "Author": "C.S. Lewis",
+    "Sfw": "yes"
   }
 ]

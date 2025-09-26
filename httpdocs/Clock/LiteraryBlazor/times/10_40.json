@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "10:40",
-    "quote_first": "When fifteen minutes have passed and the bogus DPW truck hasn’t returned, Billy decides they have either moved on to another part of the city, maybe to check out the house on Evergreen Street, or have gone back to the McMansion to await further orders from Nick. He closes the curtain, shutting out the view, and looks at his watch. ",
-    "quote_time_case": "It’s twenty to eleven",
-    "quote_last": ". How time flies when you’re having fun, he thinks.",
-    "title": "Billy Summers",
-    "author": "Stephen King",
-    "sfw": "yes"
+    "Time": "10:40",
+    "Quote_first": "",
+    "Quote_time_case": "Ten-forty in the morning",
+    "Quote_last": " is hardly an appropriate time to begin imbibing, so I suggest you take it with you. I don't suppose you'll be staying long.",
+    "Title": "The Private Patient",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "10:40",
-    "quote_first": "",
-    "quote_time_case": "10:40",
-    "quote_last": ": Call from Katharina asking me whether I had really said what was in the News.",
-    "title": "The Lost Honour of Katharina Blum",
-    "author": "Heinrich Böll",
-    "sfw": "yes"
+    "Time": "10:40",
+    "Quote_first": "There, at ",
+    "Quote_time_case": "10:40",
+    "Quote_last": ", the plasma engines would ignite at full burn to start the rapid straight-line acceleration that would give them the ten-thousand-kilometers-an-hour speed needed to coast quickly along the Normal-Space tunnel linking the Gates.",
+    "Title": "The Shadow and Night",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:40",
+    "Quote_first": "When fifteen minutes have passed and the bogus DPW truck hasn’t returned, Billy decides they have either moved on to another part of the city, maybe to check out the house on Evergreen Street, or have gone back to the McMansion to await further orders from Nick. He closes the curtain, shutting out the view, and looks at his watch. ",
+    "Quote_time_case": "It’s twenty to eleven",
+    "Quote_last": ". How time flies when you’re having fun, he thinks.",
+    "Title": "Billy Summers",
+    "Author": "Stephen King",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:40",
+    "Quote_first": "",
+    "Quote_time_case": "10:40",
+    "Quote_last": ": Call from Katharina asking me whether I had really said what was in the News.",
+    "Title": "The Lost Honour of Katharina Blum",
+    "Author": "Heinrich Böll",
+    "Sfw": "yes"
   }
 ]

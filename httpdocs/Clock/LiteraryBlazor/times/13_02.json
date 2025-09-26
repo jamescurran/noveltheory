@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "13:02",
-    "quote_first": "At ",
-    "quote_time_case": "about one o'clock",
-    "quote_last": " the overseer arrived and told them he had no jobs for them",
-    "title": "A Clergyman's Daughter",
-    "author": "George Orwell",
-    "sfw": "yes"
+    "Time": "13:02",
+    "Quote_first": "At ",
+    "Quote_time_case": "13:02",
+    "Quote_last": ".51, his implant-enhanced senses seared red-alert, and Trystin stiffened, fingers reaching, implant clicking in. As his direct-feed commands flared through the station net, he could sense the shields dropping into place even before the faint vibrations through the station confirmed the electroneural signals.",
+    "Title": "The Parafaith War",
+    "Author": "L.E. Modesitt Jr.",
+    "Sfw": "yes"
   }
 ]

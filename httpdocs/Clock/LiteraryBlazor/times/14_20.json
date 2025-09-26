@@ -1,38 +1,47 @@
-[
+﻿[
   {
-    "time": "14:20",
-    "quote_first": "The having originated a precaution which was already in course of execution, was a great relief to Miss Pross. The necessity of composing her appearance so that it should attract no special notice in the streets, was another relief. She looked at her watch, and it was ",
-    "quote_time_case": "twenty minutes past two",
-    "quote_last": ". She had no time to lose, but must get ready at once.",
-    "title": "A tale of two cities",
-    "author": "Charles Dickens",
-    "sfw": "yes"
+    "Time": "14:20",
+    "Quote_first": "He checked his watch: ",
+    "Quote_time_case": "2:20 p.m.",
+    "Quote_last": " Kickoff at 3:00. Forty thousand fans were all heading in the same direction. The majority were wearing red-and-white scarves, although a large contingent wore blue-and-white.",
+    "Title": "Turn a Blind Eye",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "14:20",
-    "quote_first": "Inevitable, implacable, the rainstorm wept itself out. She saw Tom look at his watch. &lsquo;What time is it?&rsquo; &lsquo;",
-    "quote_time_case": "Twenty past two",
-    "quote_last": ". Want to go back to the hotel for a while?&rsquo; &lsquo;All right.&rsquo; They walked out of the gardens and down the rue de Vaugirard. This holiday, unlike those holidays long ago, would not end with her sleeping at home. Two nights from now I will be high over the Atlantic Ocean and on Saturday I will be walking around in the Other Place. I am going to America. I am starting my life over again. But as she said these words to herself, she found it hard to imagine what the new life would be like. And, again, she was afraid.",
-    "title": "The Doctor's Wife",
-    "author": "Brian Moore",
-    "sfw": "yes"
+    "Time": "14:20",
+    "Quote_first": "",
+    "Quote_time_case": "Twenty past two",
+    "Quote_last": ". Want to go back to the hotel for a while?<br/>\"All right.\"<br/>They walked out of the gardens and down the rue de Vaugirard. This holiday, unlike those holidays long ago, would not end with her sleeping at home. Two nights from now I will be high over the Atlantic Ocean and on Saturday I will be walking around in the Other Place. I am going to America. I am starting my life over again.",
+    "Title": "The Doctor's Wife",
+    "Author": "Brian Moore",
+    "Sfw": "yes"
   },
   {
-    "time": "14:20",
-    "quote_first": "She looked at her watch and it was ",
-    "quote_time_case": "twenty minutes past two",
-    "quote_last": ". She had no time to lose but must get ready at once.",
-    "title": "A Tale of Two Cities",
-    "author": "Charles Dickens",
-    "sfw": "yes"
+    "Time": "14:20",
+    "Quote_first": "She looked at her watch and it was ",
+    "Quote_time_case": "twenty minutes past two",
+    "Quote_last": ". She had no time to lose but must get ready at once.",
+    "Title": "A Tale of Two Cities",
+    "Author": "Charles Dickens",
+    "Sfw": "yes"
   },
   {
-    "time": "14:20",
-    "quote_first": "The watch found at the Weir was challenged by the jeweller as one he had wound and set for Edwin Drood, at ",
-    "quote_time_case": "twenty minutes past two",
-    "quote_last": " on that same afternoon; and it had run down, before being cast into the water; and it was the jeweller&rsquo;s positive opinion that it had never been re-wound.",
-    "title": "The Mystery of Edwin Drood",
-    "author": "Charles Dickens",
-    "sfw": "yes"
+    "Time": "14:20",
+    "Quote_first": "The watch found at the Weir was challenged by the jeweller as one he had wound and set for Edwin Drood, at ",
+    "Quote_time_case": "twenty minutes past two",
+    "Quote_last": " on that same afternoon; and it had run down, before being cast into the water; and it was the jeweller's positive opinion that it had never been re-wound.",
+    "Title": "The Mystery of Edwin Drood",
+    "Author": "Charles Dickens",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "14:20",
+    "Quote_first": "",
+    "Quote_time_case": "Twenty minutes after two",
+    "Quote_last": ", on my way to San Diego, listening to some weird, cacophanous music; no melodic line, no content.",
+    "Title": "Somewhere in Time (Bid Time Return)",
+    "Author": "Richard Matheson",
+    "Sfw": "yes"
   }
 ]

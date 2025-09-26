@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "02:55",
-    "quote_first": "&ldquo;It&rsquo;s the way the world will end, Harry. Recorded cocktail music nuclear-powered to play on for centuries after all life has been destroyed. Selections from &lsquo;No, No, Nanette,&rsquo; throughout eternity. That do you for ",
-    "quote_time_case": "2:55 a.m.",
-    "quote_last": "?&quot;",
-    "title": "The Night People",
-    "author": "Jack Finney",
-    "sfw": "yes"
+    "Time": "02:55",
+    "Quote_first": "The dashboard clock showed ",
+    "Quote_time_case": "five minutes to three",
+    "Quote_last": ", later than Theo had expected. The road, narrow and deserted, opened palely before them, then slid under the wheels like a strip of torn and soiled linen.",
+    "Title": "The Children of Men",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "02:55",
-    "quote_first": "Time to go: ",
-    "quote_time_case": "2.55am.",
-    "quote_last": " Two-handed, Cec lifted his peak cap from the chair.",
-    "title": "Downriver",
-    "author": "Iain Sinclair",
-    "sfw": "yes"
+    "Time": "02:55",
+    "Quote_first": "It's the way the world will end, Harry. Recorded cocktail music nuclear-powered to play on for centuries after all life has been destroyed. Selections from 'No, No, Nanette,' throughout eternity. That do you for ",
+    "Quote_time_case": "2:55 a.m.",
+    "Quote_last": "?",
+    "Title": "The Night People",
+    "Author": "Jack Finney",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:55",
+    "Quote_first": "Time to go: ",
+    "Quote_time_case": "2.55 am",
+    "Quote_last": ". Two-handed, Cec lifted his peak cap from the chair.",
+    "Title": "Downriver",
+    "Author": "Iain Sinclair",
+    "Sfw": "yes"
   }
 ]

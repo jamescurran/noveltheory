@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "10:50",
-    "quote_first": "",
-    "quote_time_case": "10.50 a.m.",
-    "quote_last": " Art class with Mrs Peters",
-    "title": "The Curious Incident of the Dog in the Night-time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "10:50",
+    "Quote_first": "The Rt. Hon. the Lord Barrington of Bristol Docklands was to arrive at St. Paul’s Cathedral at ",
+    "Quote_time_case": "10:50",
+    "Quote_last": " on the morning of April 10th, 1992.",
+    "Title": "This Was a Man",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "10:50",
-    "quote_first": "As he walked back to the flight office, airmen were forming a line to await the arrival of the NAAFI van with morning tea and cakes. Lambert looked at his watch; it was ",
-    "quote_time_case": "ten to eleven",
-    "quote_last": ".",
-    "title": "Bomber",
-    "author": "Len Deighton",
-    "sfw": "yes"
+    "Time": "10:50",
+    "Quote_first": "",
+    "Quote_time_case": "10.50 a.m.",
+    "Quote_last": " Art class with Mrs. Peters",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:50",
+    "Quote_first": "As he walked back to the flight office, airmen were forming a line to await the arrival of the NAAFI van with morning tea and cakes. Lambert looked at his watch; it was ",
+    "Quote_time_case": "ten to eleven",
+    "Quote_last": ".",
+    "Title": "Bomber",
+    "Author": "Len Deighton",
+    "Sfw": "yes"
   }
 ]

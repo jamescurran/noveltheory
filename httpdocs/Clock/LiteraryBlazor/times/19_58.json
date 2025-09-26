@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "19:58",
-    "quote_first": "Robert Langdon stole an anxious glance at his wristwatch: ",
-    "quote_time_case": "7.58pm.",
-    "quote_last": " The smiling face of Mickey Mouse did little to cheer him up.",
-    "title": "The Lost Symbol",
-    "author": "Dan Brown",
-    "sfw": "yes"
+    "Time": "19:58",
+    "Quote_first": "He had to catch the conspirators alive, get them to testify against the Senator. The Director checked his watch with the clock on the Old Post Office Tower over the Washington Field Office. It was ",
+    "Quote_time_case": "7:58",
+    "Quote_last": ".",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:58",
+    "Quote_first": "He leaped into his car, revving it quickly through the gears, shot along to Sloane Square, through Eaton Square, up past St. George’s Hospital, around Hyde Park Corner into Park Lane, and arrived at ",
+    "Quote_time_case": "7:58 P.M.",
+    "Quote_last": "",
+    "Title": "Not a Penny More, Not a Penny Less",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "19:58",
+    "Quote_first": "Robert Langdon stole an anxious glance at his wristwatch: ",
+    "Quote_time_case": "7.58 pm",
+    "Quote_last": ". The smiling face of Mickey Mouse did little to cheer him up.",
+    "Title": "The Lost Symbol",
+    "Author": "Dan Brown",
+    "Sfw": "yes"
   }
 ]

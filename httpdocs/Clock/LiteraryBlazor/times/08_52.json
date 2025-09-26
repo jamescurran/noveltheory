@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "08:52",
-    "quote_first": "Message one. Tuesday, ",
-    "quote_time_case": "8.52am.",
-    "quote_last": " Is anybody there? Hello?",
-    "title": "Extremely Loud and Incredibly Close",
-    "author": "Jonathan Safran Foer",
-    "sfw": "yes"
+    "Time": "08:52",
+    "Quote_first": "Message one. Tuesday, ",
+    "Quote_time_case": "8.52 am",
+    "Quote_last": ". Is anybody there? Hello?",
+    "Title": "Extremely Loud and Incredibly Close",
+    "Author": "Jonathan Safran Foer",
+    "Sfw": "yes"
   }
 ]

@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "10:12",
-    "quote_first": "“I&rsquo;ll take the coffee tray out,” I suggest humbly. As I pick it up I glance again at my watch. ",
-    "quote_time_case": "Ten twelve",
-    "quote_last": ". I wonder if they&rsquo;ve started the meeting.",
-    "title": "The Undomestic Goddess",
-    "author": "Sophie Kinsella",
-    "sfw": "yes"
+    "Time": "10:12",
+    "Quote_first": "This disappeared and the watch showed ",
+    "Quote_time_case": "10:12",
+    "Quote_last": ". The President rehearsed the opening line of her speech for the last time. She’d gone over the final draft with Edward that morning, and she was satisfied with it.",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "10:12",
-    "quote_first": "He stood up once, early on, to lock his office door, and then he was reading the last page, and it was exactly ",
-    "quote_time_case": "10:12 a.m.",
-    "quote_last": ", and the sun beating on his office windows was a different sun from the one he&rsquo;d always known.",
-    "title": "Freedom",
-    "author": "Jonathan Franzen",
-    "sfw": "yes"
+    "Time": "10:12",
+    "Quote_first": "George checked his watch: ",
+    "Quote_time_case": "10:12",
+    "Quote_last": ". Although their progress had been slower than he had anticipated, he still believed that if they could reach the summit by midday, they would have enough time to return to the North Col before sunset.",
+    "Title": "Paths of Glory",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:12",
+    "Quote_first": "“I'll take the coffee tray out,” I suggest humbly. As I pick it up I glance again at my watch. ",
+    "Quote_time_case": "Ten twelve",
+    "Quote_last": ". I wonder if they've started the meeting.",
+    "Title": "The Undomestic Goddess",
+    "Author": "Sophie Kinsella",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:12",
+    "Quote_first": "He stood up once, early on, to lock his office door, and then he was reading the last page, and it was exactly ",
+    "Quote_time_case": "10:12 a.m.",
+    "Quote_last": ", and the sun beating on his office windows was a different sun from the one he'd always known.",
+    "Title": "Freedom",
+    "Author": "Jonathan Franzen",
+    "Sfw": "yes"
   }
 ]

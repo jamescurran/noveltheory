@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "12:40",
-    "quote_first": "“I have received your name from the Skilled Women’s Agency together with their<br>recommendation. I understand they know you personally. I shall be glad to pay you the salary you ask and shall expect you to take up your duties on August 8th. The train is the ",
-    "quote_time_case": "12:40",
-    "quote_last": " from Paddington and you will be met at Oakbridge station. I enclose five pound notes for expenses.&ldquo;",
-    "title": "And Then There Were None",
-    "author": "Agatha Christie",
-    "sfw": "yes"
+    "Time": "12:40",
+    "Quote_first": "When it came to work, Anne was always on time, and at ",
+    "Quote_time_case": "12:40 P.M.",
+    "Quote_last": " she appeared from the Piccadilly end of the street.",
+    "Title": "Not a Penny More, Not a Penny Less",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "12:40",
-    "quote_first": "A little ormolu clock in the outer corridor indicated ",
-    "quote_time_case": "twenty minutes to one",
-    "quote_last": ". The car was due at one-fifteen. Thirty-five minutes: oh, to escape for only that brief period!",
-    "title": "Extremely Entertaining Short Stories (The Octave of Jealousy)",
-    "author": "Stacy Aumonier",
-    "sfw": "yes"
+    "Time": "12:40",
+    "Quote_first": "“I have received your name from the Skilled Women’s Agency together with their recommendation. I understand they know you personally. I shall be glad to pay you the salary you ask and shall expect you to take up your duties on August 8th. The train is the ",
+    "Quote_time_case": "12:40",
+    "Quote_last": " from Paddington and you will be met at Oakbridge station. I enclose five pound notes for expenses.\"",
+    "Title": "And Then There Were None",
+    "Author": "Agatha Christie",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "12:40",
+    "Quote_first": "A little ormolu clock in the outer corridor indicated ",
+    "Quote_time_case": "twenty minutes to one",
+    "Quote_last": ". The car was due at one-fifteen. Thirty-five minutes: oh, to escape for only that brief period!",
+    "Title": "Extremely Entertaining Short Stories (The Octave of Jealousy)",
+    "Author": "Stacy Aumonier",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "12:35",
-    "quote_first": "As surely as Apthorpe was marked for early promotion, Trimmer was marked for ignominy. That morning he had appeared at the precise time stated in orders. Everyone else had been waiting five minutes and Colour Sergeant Cork called out the marker just as Trimmer appeared. So it was ",
-    "quote_time_case": "twelve-thirty-five",
-    "quote_last": " when they were dismissed.",
-    "title": "Men At Arms",
-    "author": "Evelyn Waugh",
-    "sfw": "yes"
+    "Time": "12:35",
+    "Quote_first": "“Unfortunately you missed the early morning plane for Rome. However, we managed to book you onto the ",
+    "Quote_time_case": "twelve thirty-five",
+    "Quote_last": " flight, and the airline has upgraded you to business class. A limousine will be waiting outside to take you back to the airport.”<br/>“Of course it will,” said Beth.<br/>“I beg your pardon, madam?”",
+    "Title": "Hidden in Plain Sight",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "12:35",
+    "Quote_first": "As surely as Apthorpe was marked for early promotion, Trimmer was marked for ignominy. That morning he had appeared at the precise time stated in orders. Everyone else had been waiting five minutes and Colour Sergeant Cork called out the marker just as Trimmer appeared. So it was ",
+    "Quote_time_case": "twelve-thirty-five",
+    "Quote_last": " when they were dismissed.",
+    "Title": "Men at Arms",
+    "Author": "Evelyn Waugh",
+    "Sfw": "yes"
   }
 ]

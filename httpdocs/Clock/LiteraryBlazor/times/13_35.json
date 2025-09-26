@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "13:35",
-    "quote_first": "",
-    "quote_time_case": "1:35 P.M.",
-    "quote_last": "<br>Katelyn stood in the hallway, her hands on her hips, enjoying the hell out of the moment. “So I see how it is,” she said. “Your cousin can visit during finals week but my sister can’t.”",
-    "title": "Kitchens of the Great Midwest",
-    "author": "J. Ryan Stradal",
-    "sfw": "yes"
+    "Time": "13:35",
+    "Quote_first": "Fletcher checked his watch again. It was ",
+    "Quote_time_case": "1:35 P.M.",
+    "Quote_last": " He sighed and asked the receptionist if he could use the washroom.",
+    "Title": "Sons of Fortune",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "13:35",
+    "Quote_first": "",
+    "Quote_time_case": "1:35 P.M.",
+    "Quote_last": "<br>Katelyn stood in the hallway, her hands on her hips, enjoying the hell out of the moment. “So I see how it is,” she said. “Your cousin can visit during finals week but my sister can’t.”",
+    "Title": "Kitchens of the Great Midwest",
+    "Author": "J. Ryan Stradal",
+    "Sfw": "no"
   }
 ]

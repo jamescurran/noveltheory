@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "18:22",
-    "quote_first": "Clock overturned when he fell forward. That&rsquo;ll give us the time of the crime. ",
-    "quote_time_case": "Twenty-two minutes past six",
-    "quote_last": ".",
-    "title": "The Murder at the Vicarage",
-    "author": "Agatha Christie",
-    "sfw": "yes"
+    "Time": "18:22",
+    "Quote_first": "",
+    "Quote_time_case": "18:22 GMT",
+    "Quote_last": "<br/>\"The firearms squad is in place, sir,\" said a lone voice over the intercom, sounding like a crack of thunder, after a couple of hours of silence.",
+    "Title": "Nothing Ventured",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:22",
+    "Quote_first": "It was ",
+    "Quote_time_case": "six twenty-two",
+    "Quote_last": ", Commander. I happened to glance at the clock. <br/> He held open the door wide. It seemed less an invitation to leave than a command.",
+    "Title": "The Murder Room",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:22",
+    "Quote_first": "Clock overturned when he fell forward. That'll give us the time of the crime. ",
+    "Quote_time_case": "Twenty-two minutes past six",
+    "Quote_last": ".",
+    "Title": "The Murder at the Vicarage",
+    "Author": "Agatha Christie",
+    "Sfw": "yes"
   }
 ]

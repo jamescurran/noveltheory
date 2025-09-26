@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "18:58",
-    "quote_first": "&ldquo;Walk fast,&rdquo; says Perry, &ldquo;it&rsquo;s ",
-    "quote_time_case": "two minutes to seven",
-    "quote_last": ", and I got to be home by—' &quot;Oh, shut up,&rdquo; says I. &ldquo;I had an appointment as chief performer at an inquest at seven, and I&rsquo;m not kicking about not keeping it.&quot;",
-    "title": "Roads of Destiny",
-    "author": "O. Henry",
-    "sfw": "yes"
+    "Time": "18:58",
+    "Quote_first": "Exactly where he’d seen the two figures, the time at which they continued up the mountain, and the fact that they appeared to be in no difficulty as they disappeared into the mist. When he’d finished, he checked his watch: ",
+    "Quote_time_case": "6:58 P.M.",
+    "Quote_last": "",
+    "Title": "Paths of Glory",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:58",
+    "Quote_first": "She didn’t emerge again until 6:32 p.m. She was dressed in her civilian clothes, and headed in the direction of Summers’s flat, stopping on the way to pick up one of his suits from the dry cleaner’s. At ",
+    "Quote_time_case": "6:58",
+    "Quote_last": " she let herself into the house.",
+    "Title": "Turn a Blind Eye",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:58",
+    "Quote_first": "Walk fast, says Perry, \"it's ",
+    "Quote_time_case": "two minutes to seven",
+    "Quote_last": ", and I got to be home by—\"<br/>\"Oh, shut up,\" says I. \"I had an appointment as chief performer at an inquest at seven, and I'm not kicking about not keeping it.\"",
+    "Title": "Roads of Destiny",
+    "Author": "O. Henry",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:58",
+    "Quote_first": "Today was Tuesday, the fifteenth of August; the sun had risen at eleven minutes past five this morning and would set at ",
+    "Quote_time_case": "two minutes before seven",
+    "Quote_last": " this evening.",
+    "Title": "The Hot Rock",
+    "Author": "Donald E Westlake",
+    "Sfw": "yes"
   }
 ]

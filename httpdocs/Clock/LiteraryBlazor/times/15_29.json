@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "15:29",
-    "quote_first": "&ldquo;Good heavens!&rdquo; she said, &ldquo;it&rsquo;s ",
-    "quote_time_case": "nearly half-past three",
-    "quote_last": ". I must fly. Don&rsquo;t forget about the funeral service,&rdquo; she added, as she put on her coat. &ldquo;The tapers, the black coffin in the middle of the aisle, the nuns in their white-winged coifs, the gloomy chanting, and the poor cowering creature without any teeth, her face all caved in like an old woman&rsquo;s, wondering whether she wasn&rsquo;t really and in fact dead - wondering whether she wasn&rsquo;t already in hell. Goodbye.&quot;",
-    "title": "Nuns at Luncheon",
-    "author": "Aldous Huxley",
-    "sfw": "yes"
+    "Time": "15:29",
+    "Quote_first": "Wednesday ",
+    "Quote_time_case": "3:29 P.M.",
+    "Quote_last": "<br/> \"Michael, you look marvelous. It's so good to see you again. I really mean that. The years have treated you well.\" Eva Borodin leaned back against the gray fabric of the Saab's headrest and appraised him.",
+    "Title": "Project Daedalus",
+    "Author": "Thomas Hoover",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "15:29",
+    "Quote_first": "",
+    "Quote_time_case": "3:29 P.M.",
+    "Quote_last": "<br/>Events were getting serious enough that the operation had been moved down to the Situation Room, in the White House basement.",
+    "Title": "Project Cyclops",
+    "Author": "Thomas Hoover",
+    "Sfw": "yes"
   }
 ]

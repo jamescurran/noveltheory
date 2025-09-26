@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "09:18",
-    "quote_first": "",
-    "quote_time_case": "9.18am",
-    "quote_last": " sat in bed, staring out window.",
-    "title": "A Fraction of the Whole",
-    "author": "Steve Toltz",
-    "sfw": "yes"
+    "Time": "09:18",
+    "Quote_first": "I've been fishin' this here \"hole\" for something like forty years, off and on, and I've found out that these here sunfish get through breakfast at exactly ",
+    "Quote_time_case": "eighteen minutes past nine",
+    "Quote_last": ".",
+    "Title": "Quill's Window",
+    "Author": "George Barr McCutcheon",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:18",
+    "Quote_first": "",
+    "Quote_time_case": "9:18 am",
+    "Quote_last": " sat in bed, staring out window.",
+    "Title": "A Fraction of the Whole",
+    "Author": "Steve Toltz",
+    "Sfw": "yes"
   }
 ]

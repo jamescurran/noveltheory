@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "22:55",
-    "quote_first": "&ldquo;It is eleven o'clock! ",
-    "quote_time_case": "Eleven o'clock, all but five minutes!",
-    "quote_last": "&rdquo; &ldquo;But which eleven o'clock?&rdquo; &ldquo;The eleven o'clock that is to decide life or death!&hellip;He told me so just before he went&hellip;.He is terrible&hellip;.He is quite mad: he tore off his mask and his yellow eyes shot flames!&hellip;&quot;",
-    "title": "The Phantom of the Opera",
-    "author": "Gaston Leroux",
-    "sfw": "yes"
+    "Time": "22:55",
+    "Quote_first": "All she could tell me was that she'd gone to sleep shortly after listening to the Dvorak String Quartet at ",
+    "Quote_time_case": "ten fifty-five",
+    "Quote_last": " - they had twin beds - and didn't stir until her husband woke her with news of the murder.",
+    "Title": "The Murder of Santa Claus",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:55",
+    "Quote_first": "At ",
+    "Quote_time_case": "10:55",
+    "Quote_last": " they would enter the Farholme Gate, emerging a mere ten and a half minutes later at Bannermere Gate. Forty light-years away.",
+    "Title": "The Shadow and Night",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:55",
+    "Quote_first": "It is eleven o'clock! ",
+    "Quote_time_case": "Eleven o'clock, all but five minutes!",
+    "Quote_last": "<br/>\"But which eleven o'clock?\"<br/>\"The eleven o'clock that is to decide life or death!...He told me so just before he went....He is terrible....He is quite mad: he tore off his mask and his yellow eyes shot flames!...\"",
+    "Title": "The Phantom of the Opera",
+    "Author": "Gaston Leroux",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:55",
+    "Quote_first": "Mr. Justice Wargrave said:<br>“It is now ",
+    "Quote_time_case": "five minutes to eleven",
+    "Quote_last": ". I think we should summon Miss Brent to join our conclave.”",
+    "Title": "And Then There Were None",
+    "Author": "Agatha Christie",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "00:32",
-    "quote_first": "",
-    "quote_time_case": "Thirty-two minutes past midnight",
-    "quote_last": "; the way things were going I could be at it all night. Before beginning a completely new search of the dial I had a thought: maybe this safe didn&rsquo;t open on zero as older models did, but on a factory-set number.",
-    "title": "Ixtapa",
-    "author": "Everette Howard Hunt",
-    "sfw": "yes"
+    "Time": "00:32",
+    "Quote_first": "Meticulously he noted the time by the wall clock over the fireplace and made a record in his book. \"",
+    "Quote_time_case": "12:32",
+    "Quote_last": " Mr. Courtney-Brigs reports fallen tree across the Winchester Road path.\"",
+    "Title": "Shroud for a Nightingale",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "00:32",
+    "Quote_first": "",
+    "Quote_time_case": "Thirty-two minutes past midnight",
+    "Quote_last": "; the way things were going I could be at it all night. Before beginning a completely new search of the dial I had a thought: maybe this safe didn't open on zero as older models did, but on a factory-set number.",
+    "Title": "Ixtapa",
+    "Author": "Everette Howard Hunt",
+    "Sfw": "yes"
   }
 ]

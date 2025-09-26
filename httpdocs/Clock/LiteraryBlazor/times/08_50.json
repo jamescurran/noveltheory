@@ -1,38 +1,56 @@
-[
+﻿[
   {
-    "time": "08:50",
-    "quote_first": "“He rang up his servant, dressed in haste, and went out onto the steps, completely forgetting the dream and only worried at being late. As he drove up to the Karenins’ entrance he looked at his watch and saw it was ",
-    "quote_time_case": "ten minutes to nine",
-    "quote_last": ".”",
-    "title": "Anna Karenina",
-    "author": "Leo Tolstoy",
-    "sfw": "yes"
+    "Time": "08:50",
+    "Quote_first": "At ",
+    "Quote_time_case": "ten minutes to nine",
+    "Quote_last": " the mail van stopped outside Sprogg's Cottage on the outskirts of Chevisham to deliver a single letter.",
+    "Title": "Death of an Expert Witness",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "08:50",
-    "quote_first": "At ",
-    "quote_time_case": "ten to nine",
-    "quote_last": " the clerks began to arrive.When they had hung up their coats and hates they came to the fireplace and stood warming themselves. If there was no fire, they stood there all the same",
-    "title": "The Chestnut Tree",
-    "author": "V.S. Pritchett",
-    "sfw": "yes"
+    "Time": "08:50",
+    "Quote_first": "He knew it was central to the pope's visit. When it arrived at ",
+    "Quote_time_case": "8:50 AM",
+    "Quote_last": " on Tuesday morning, Carolan's secretary handed it to him. The bishop asked her to close the door as she left his office.",
+    "Title": "Warrior Monk",
+    "Author": "Ray Keating",
+    "Sfw": "yes"
   },
   {
-    "time": "08:50",
-    "quote_first": "It was ",
-    "quote_time_case": "8:50",
-    "quote_last": " in the morning and Bernie and I were alone on an Astoria side street, not far from a sandwich shop that sold a sopressatta sub called &ldquo;The Bypass&rdquo;. I used to eat that sandwich weekly, wash it down with espresso soda, smoke a cigarette, go for a jog. Now I was too near the joke to order the sandwich, and my son&rsquo;s preschool in the throes of doctrinal schism.",
-    "title": "The Ask",
-    "author": "Sam Lipsyte",
-    "sfw": "yes"
+    "Time": "08:50",
+    "Quote_first": "He rang up his servant, dressed in haste, and went out onto the steps, completely forgetting the dream and only worried at being late. As he drove up to the Karenins’ entrance he looked at his watch and saw it was ",
+    "Quote_time_case": "ten minutes to nine",
+    "Quote_last": ".",
+    "Title": "Anna Karenina",
+    "Author": "Leo Tolstoy",
+    "Sfw": "yes"
   },
   {
-    "time": "08:50",
-    "quote_first": "Punctually at ",
-    "quote_time_case": "ten minutes to nine",
-    "quote_last": ", a quarter hour after early mass, the boy stood in his Sunday uniform outside his father&rsquo;s door.",
-    "title": "The Radetzky March",
-    "author": "Joseph Roth",
-    "sfw": "yes"
+    "Time": "08:50",
+    "Quote_first": "At ",
+    "Quote_time_case": "ten to nine",
+    "Quote_last": " the clerks began to arrive. When they had hung up their coats and hats they came to the fireplace and stood warming themselves. If there was no fire, they stood there all the same",
+    "Title": "The Chestnut Tree",
+    "Author": "V.S. Pritchett",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:50",
+    "Quote_first": "It was ",
+    "Quote_time_case": "8:50",
+    "Quote_last": " in the morning and Bernie and I were alone on an Astoria side street, not far from a sandwich shop that sold a sopressatta sub called \"The Bypass\". I used to eat that sandwich weekly, wash it down with espresso soda, smoke a cigarette, go for a jog. Now I was too near the joke to order the sandwich, and my son's preschool in the throes of doctrinal schism.",
+    "Title": "The Ask",
+    "Author": "Sam Lipsyte",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:50",
+    "Quote_first": "Punctually at ",
+    "Quote_time_case": "ten minutes to nine",
+    "Quote_last": ", a quarter hour after early mass, the boy stood in his Sunday uniform outside his father's door.",
+    "Title": "The Radetzky March",
+    "Author": "Joseph Roth",
+    "Sfw": "yes"
   }
 ]

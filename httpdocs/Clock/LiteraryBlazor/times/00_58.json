@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "00:58",
-    "quote_first": "It was downright shameless on his part to come visiting them, especially at night, ",
-    "quote_time_case": "almost at one in the morning",
-    "quote_last": ", after all that had happened.",
-    "title": "The Idiot",
-    "author": "Fyodor Dostoyevsky",
-    "sfw": "yes"
+    "Time": "00:58",
+    "Quote_first": "It was downright shameless on his part to come visiting them, especially at night, ",
+    "Quote_time_case": "almost at one in the morning",
+    "Quote_last": ", after all that had happened.",
+    "Title": "The Idiot",
+    "Author": "Fyodor Dostoyevsky",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "00:58",
+    "Quote_first": "",
+    "Quote_time_case": "00:58 CET",
+    "Quote_last": "<br/>\"Everything's in place. Now all we have to do is. . .\"<br/>William didn't move a muscle until the voice faded away. More words, but they were scattered in the wind. He raised the tarpaulin an inch, and his eyes settled on a group of four men standing only a few yards from the lifeboat.",
+    "Title": "Nothing Ventured",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   }
 ]

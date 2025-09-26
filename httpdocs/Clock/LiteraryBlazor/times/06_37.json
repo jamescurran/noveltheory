@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "06:37",
-    "quote_first": "The dashboard clock said ",
-    "quote_time_case": "6.37am",
-    "quote_last": " Town frowned, and checked his wristwatch, which blinked that it was 1.58pm. Great, he thought. I was either up on that tree for eight hours, or for minus a minute.",
-    "title": "American Gods",
-    "author": "Neil Gaiman",
-    "sfw": "yes"
+    "Time": "06:37",
+    "Quote_first": "",
+    "Quote_time_case": "06:37 GMT",
+    "Quote_last": "<br/>Jackie didn't need a wake-up call that morning. She was already on her way to Waterloo station by the time William was speeding down the M4.",
+    "Title": "Nothing Ventured",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "06:37",
+    "Quote_first": "The dashboard clock said ",
+    "Quote_time_case": "6.37 am",
+    "Quote_last": ". Town frowned, and checked his wristwatch, which blinked that it was 1.58 pm. Great, he thought. I was either up on that tree for eight hours, or for minus a minute.",
+    "Title": "American Gods",
+    "Author": "Neil Gaiman",
+    "Sfw": "yes"
   }
 ]

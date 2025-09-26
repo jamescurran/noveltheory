@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "06:43",
-    "quote_first": "To London on the ",
-    "quote_time_case": "6.43am.",
-    "quote_last": " Jessica is back from her holiday. Things are looking up, she called me Chris, instead of Minister, when we talked on the phone this afternoon.",
-    "title": "A View From the Foothills",
-    "author": "Chris Mullin",
-    "sfw": "yes"
+    "Time": "06:43",
+    "Quote_first": "Perhaps the insistent metallic sound was just part of his dream. He reluctantly turned over and blinked at the little phosphorescent green hands on the bedside clock: ",
+    "Quote_time_case": "6:43 a.m.",
+    "Quote_last": "",
+    "Title": "Be Careful What You Wish For",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "06:43",
+    "Quote_first": "At ",
+    "Quote_time_case": "6:43",
+    "Quote_last": " the driver pulled off the highway and followed the signs for La Guardia. No one spoke until the car came to a halt at the curb opposite the Marine Air terminal entrance.",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "06:43",
+    "Quote_first": "After throwing the lather on his face, he shaved too quickly, mowing down the stubble on his chin. Damn it, three nicks; the aftershave lotion stung viciously: ",
+    "Quote_time_case": "6:43",
+    "Quote_last": ".",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "no"
+  },
+  {
+    "Time": "06:43",
+    "Quote_first": "To London on the ",
+    "Quote_time_case": "6.43 am",
+    "Quote_last": ". Jessica is back from her holiday. Things are looking up, she called me Chris, instead of Minister, when we talked on the phone this afternoon.",
+    "Title": "A View From the Foothills",
+    "Author": "Chris Mullin",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "16:39",
-    "quote_first": "Harlem enjoys lazy Sabbath mornings, although the pace picks up again in the afternoon, after church. My watch read ",
-    "quote_time_case": "4:39 p.m.",
-    "quote_last": ", and I realized that I hadn&rsquo;t eaten all day. I bought two slices of pizza from a sidewalk vendor on 122nd and Lenox Avenue and washed it down with a grape Snapple.",
-    "title": "Blood Red Blues",
-    "author": "Teddy Hayes",
-    "sfw": "yes"
+    "Time": "16:39",
+    "Quote_first": "He looked at the clock on his desk: ",
+    "Quote_time_case": "4:39",
+    "Quote_last": ". “Get me the checkpoint at Khalis,” he instructed the young Lieutenant.",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:39",
+    "Quote_first": "Harlem enjoys lazy Sabbath mornings, although the pace picks up again in the afternoon, after church. My watch read ",
+    "Quote_time_case": "4:39 p.m.",
+    "Quote_last": ", and I realized that I hadn't eaten all day. I bought two slices of pizza from a sidewalk vendor on 122nd and Lenox Avenue and washed it down with a grape Snapple.",
+    "Title": "Blood Red Blues",
+    "Author": "Teddy Hayes",
+    "Sfw": "yes"
   }
 ]

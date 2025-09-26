@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "11:01",
-    "quote_first": "O'Neil rises and takes the tray. He has finished the tea, but the muffins are still here in a wicker basket covered with a blue napkin. The clock above the stove says that it is ",
-    "quote_time_case": "just past eleven",
-    "quote_last": ", and guests will be arriving at the house now.",
-    "title": "Mary and O'Neil",
-    "author": "Justin Cronin",
-    "sfw": "yes"
+    "Time": "11:01",
+    "Quote_first": "On went the hands of the clock. At one minute to eleven all was peaceful and orderly. At eleven the masters departed for the usual brief interval. At ",
+    "Quote_time_case": "one minute past eleven",
+    "Quote_last": " all was war and tumult!",
+    "Title": "Jack of Both Sides: The Story of a School War",
+    "Author": "Florence Coombe",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:01",
+    "Quote_first": "O'Neil rises and takes the tray. He has finished the tea, but the muffins are still here in a wicker basket covered with a blue napkin. The clock above the stove says that it is ",
+    "Quote_time_case": "just past eleven",
+    "Quote_last": ", and guests will be arriving at the house now.",
+    "Title": "Mary and O'Neil",
+    "Author": "Justin Cronin",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "11:01",
+    "Quote_first": "It was only ",
+    "Quote_time_case": "just past eleven",
+    "Quote_last": ". The stillness of the big room, only broken by the singing that floated up from below, made her yawn. The bronzes, the albums, and the pictures on the walls, representing a ship at sea, cows in a meadow, and views of the Rhine, were so absolutely stale that her eyes simply glided over them without observing them.",
+    "Title": "The Party and Other Stories",
+    "Author": "Anton Pavlovich Chekhov",
+    "Sfw": "yes"
   }
 ]

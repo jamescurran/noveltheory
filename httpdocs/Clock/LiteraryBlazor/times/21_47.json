@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "21:47",
-    "quote_first": "For Hunter, who was trained to note times exactly, the final emergency started at ",
-    "quote_time_case": "thirteen minutes to ten",
-    "quote_last": ".",
-    "title": "Elegy for a Revolutionary",
-    "author": "CJ Driver",
-    "sfw": "yes"
+    "Time": "21:47",
+    "Quote_first": "“She’s dead,” he confirmed. “It must have been very sudden and with the minimum of pain.” He checked his watch; the time was ",
+    "Quote_time_case": "9:47",
+    "Quote_last": ". He covered his patient with a blanket and called for an ambulance.",
+    "Title": "Old Love",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:47",
+    "Quote_first": "Right. . . ",
+    "Quote_time_case": "nine forty-seven",
+    "Quote_last": " and nine forty-eight. They died at the same time.<br/>\"That's not the same time, Harry.\"<br/>I waved a hand, impatient.",
+    "Title": "Blood Rites",
+    "Author": "Jim Butcher",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:47",
+    "Quote_first": "For Hunter, who was trained to note times exactly, the final emergency started at ",
+    "Quote_time_case": "thirteen minutes to ten",
+    "Quote_last": ".",
+    "Title": "Elegy for a Revolutionary",
+    "Author": "C.J. Driver",
+    "Sfw": "yes"
   }
 ]

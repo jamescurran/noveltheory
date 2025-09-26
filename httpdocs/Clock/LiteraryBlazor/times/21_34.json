@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "21:34",
-    "quote_first": "Thanks; expect me ",
-    "quote_time_case": "9.34 p.m.",
-    "quote_last": " 26th'; which produced, three hours later, a reply: &lsquo;Delighted; please bring a No. 3 Rippingille stove&rsquo; - a perplexing and ominous direction, which somehow chilled me in spite of its subject matter.",
-    "title": "The Riddle of the Sands",
-    "author": "Erskine Childers",
-    "sfw": "yes"
+    "Time": "21:34",
+    "Quote_first": "Thanks; expect me ",
+    "Quote_time_case": "9.34 p.m.",
+    "Quote_last": " 26th; which produced, three hours later, a reply: \"Delighted; please bring a No. 3 Rippingille stove\" - a perplexing and ominous direction, which somehow chilled me in spite of its subject matter.",
+    "Title": "The Riddle of the Sands",
+    "Author": "Erskine Childers",
+    "Sfw": "yes"
   }
 ]

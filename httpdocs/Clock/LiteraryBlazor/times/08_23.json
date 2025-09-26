@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "08:23",
-    "quote_first": "And then Wedderburn looked at his watch. &ldquo;",
-    "quote_time_case": "Twenty-three minutes past eight",
-    "quote_last": ". I am going up by the quarter to twelve train, so that there is plenty of time. I think I shall wear my alpaca jacket - it is quite warm enough - and my grey felt hat and brown shoes. I suppose”",
-    "title": "The Flowering of The Strange Orchid",
-    "author": "HG Wells",
-    "sfw": "yes"
+    "Time": "08:23",
+    "Quote_first": "He looked across at his son. ‘You been booking in all those names, the way I taught you?’<br/>‘Sure have, Dad. Mr Parnell, 7.47; Mr Parker, 8.09; Mr Tudor-Jones, 8.11; Mr Alexander, ",
+    "Quote_time_case": "8.23",
+    "Quote_last": ".’",
+    "Title": "The Grass is Always Greener",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "08:23",
-    "quote_first": "At ",
-    "quote_time_case": "8:23",
-    "quote_last": " there seemed every chance of a lasting alliance starting between Florin and Guilder. At 8:24 the two nations were very close to war.",
-    "title": "The Princess Bride",
-    "author": "William Goldman",
-    "sfw": "yes"
+    "Time": "08:23",
+    "Quote_first": "And then Wedderburn looked at his watch. \"",
+    "Quote_time_case": "Twenty-three minutes past eight",
+    "Quote_last": ". I am going up by the quarter to twelve train, so that there is plenty of time. I think I shall wear my alpaca jacket - it is quite warm enough - and my grey felt hat and brown shoes.”",
+    "Title": "The Flowering of The Strange Orchid",
+    "Author": "H.G. Wells",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:23",
+    "Quote_first": "It comprised all that was required of the servant, from eight in the morning, exactly at which hour Phileas Fogg rose, till half-past eleven, when he left the house for the Reform Club - all the details of service, the tea and toast at ",
+    "Quote_time_case": "twenty-three minutes past eight",
+    "Quote_last": ", the shaving-water at thirty-seven minutes past nine, and the toilet at twenty minutes before ten.",
+    "Title": "Around the World in Eighty Days",
+    "Author": "Jules Verne",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:23",
+    "Quote_first": "At ",
+    "Quote_time_case": "8:23",
+    "Quote_last": " there seemed every chance of a lasting alliance starting between Florin and Guilder. At 8:24 the two nations were very close to war.",
+    "Title": "The Princess Bride",
+    "Author": "William Goldman",
+    "Sfw": "yes"
   }
 ]

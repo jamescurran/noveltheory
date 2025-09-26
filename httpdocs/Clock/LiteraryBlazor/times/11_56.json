@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "11:56",
-    "quote_first": "A few minutes' light ",
-    "quote_time_case": "around noon",
-    "quote_last": " is all that you need to discover the error, and re-set the clock – provide that you bother to go up and make the observation.",
-    "title": "Odalisque: The Baroque Cycle #3",
-    "author": "Neal Stephenson",
-    "sfw": "yes"
+    "Time": "11:56",
+    "Quote_first": "Aaron checked his watch on the run: ",
+    "Quote_time_case": "four minutes to twelve",
+    "Quote_last": ". He prayed that Harry would be late. Harry was never late.",
+    "Title": "Cometh the Hour",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "11:56",
-    "quote_first": "I wondered what the time is?&lsquo; said the latter after a pause&rsquo;. &lsquo;I don&rsquo;t know exactly&rsquo;, replied Easton, &lsquo;but it ",
-    "quote_time_case": "can&rsquo;t be far-off twelve",
-    "quote_last": ".'",
-    "title": "The Ragged Trousered Philanthropists",
-    "author": "Robert Tressell",
-    "sfw": "yes"
+    "Time": "11:56",
+    "Quote_first": "16th December 1985, ",
+    "Quote_time_case": "11:56 a.m.",
+    "Quote_last": "<br/>[UNIT 4B, KING'S MILLS. (MUM IS MAKING ME SIT IN THE OFFICE BECAUSE SHE DOESN'T TRUST ME TO BE IN THE HOUSE ON MY OWN.)]<br/>\"Doctor, doctor, everyone thinks I'm a liar.\"<br/>\"I find that hard to believe.\"",
+    "Title": "The Book of Lies",
+    "Author": "Mary Horlock",
+    "Sfw": "yes"
   }
 ]

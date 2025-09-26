@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "16:43",
-    "quote_first": "The only car in the gravel parking lot to the west is Marian the Librarian’s Subaru, humped with snow. ",
-    "quote_time_case": "4:43 p.m.",
-    "quote_last": "",
-    "title": "Cloud Cuckoo Land",
-    "author": "Anthony Doerr",
-    "sfw": "yes"
+    "Time": "16:43",
+    "Quote_first": "Susan had delivered two boys, Nat at 4:37 and Peter at ",
+    "Quote_time_case": "4:43",
+    "Quote_last": " that afternoon. For the next hour, the parents took turns cuddling them, until Dr. Greenwood suggested that perhaps mother and babies should be allowed to rest.",
+    "Title": "Sons of Fortune",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:43",
+    "Quote_first": "The only car in the gravel parking lot to the west is Marian the Librarian’s Subaru, humped with snow. ",
+    "Quote_time_case": "4:43 p.m.",
+    "Quote_last": "",
+    "Title": "Cloud Cuckoo Land",
+    "Author": "Anthony Doerr",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:43",
+    "Quote_first": "The deputies huddled in the lee of the Land Cruiser while Cork briefed them. Oren Esterville had called the sheriff's office at ",
+    "Quote_time_case": "4:43 P.M.",
+    "Quote_last": " to report his wife missing.",
+    "Title": "Corpus Delicti",
+    "Author": "William Kent Krueger",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "17:33",
-    "quote_first": "At ",
-    "quote_time_case": "5:33 p.m.",
-    "quote_last": " there is a blast of two deep, resonant notes a major third apart. On another day there is the same blast at 12:54 p.m. On another, exactly 8:00 a.m.",
-    "title": "Varieties of Disturbance",
-    "author": "Lydia Davis",
-    "sfw": "yes"
+    "Time": "17:33",
+    "Quote_first": "He and Lady Ursula were back at number sixty-two by ",
+    "Quote_time_case": "five thirty-three",
+    "Quote_last": ". He could remember the time exactly because he had looked at the car clock.",
+    "Title": "A Taste for Death",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "17:33",
+    "Quote_first": "It was ",
+    "Quote_time_case": "five thirty-three",
+    "Quote_last": " when we left. Is it six o'clock now? Six thirty? And Mark's still in his cage and I'm scared to drive very fast. . . what if we don't get there in time?",
+    "Title": "Among the Brave",
+    "Author": "Margaret Peterson Haddix",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "17:33",
+    "Quote_first": "At ",
+    "Quote_time_case": "5:33 p.m.",
+    "Quote_last": " there is a blast of two deep, resonant notes a major third apart. On another day there is the same blast at 12:54 p.m. On another, exactly 8:00 a.m.",
+    "Title": "Varieties of Disturbance",
+    "Author": "Lydia Davis",
+    "Sfw": "yes"
   }
 ]

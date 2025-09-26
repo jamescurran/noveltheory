@@ -1,20 +1,29 @@
-[
+﻿[
   {
-    "time": "12:59",
-    "quote_first": "",
-    "quote_time_case": "12:59 P.M.",
-    "quote_last": "<br>After missing both her morning workout and her first lunch, Braque felt her blood sugar falling off a goddamn cliff, and she could smell the turkey grilling even half a block from the Stucco Palace.",
-    "title": "Kitchens of the Great Midwest",
-    "author": "J. Ryan Stradal",
-    "sfw": "yes"
+    "Time": "12:59",
+    "Quote_first": "We need the Holy Spirit. It's almost Advent. We await. Please help. Amen. <br/> Stephen checked the time. It was ",
+    "Quote_time_case": "12:59 PM",
+    "Quote_last": ".",
+    "Title": "An Advent for Religious Liberty",
+    "Author": "Ray Keating",
+    "Sfw": "yes"
   },
   {
-    "time": "12:59",
-    "quote_first": "And I had been looking at my watch since the train had started at ",
-    "quote_time_case": "12.59pm",
-    "quote_last": "",
-    "title": "The Curious Incident of the Dog in the Night-Time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "12:59",
+    "Quote_first": "",
+    "Quote_time_case": "12:59 P.M.",
+    "Quote_last": "<br>After missing both her morning workout and her first lunch, Braque felt her blood sugar falling off a goddamn cliff, and she could smell the turkey grilling even half a block from the Stucco Palace.",
+    "Title": "Kitchens of the Great Midwest",
+    "Author": "J. Ryan Stradal",
+    "Sfw": "no"
+  },
+  {
+    "Time": "12:59",
+    "Quote_first": "And I had been looking at my watch since the train had started at ",
+    "Quote_time_case": "12.59 p.m.",
+    "Quote_last": "",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
   }
 ]

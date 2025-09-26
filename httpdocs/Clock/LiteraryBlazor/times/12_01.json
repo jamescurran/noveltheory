@@ -1,29 +1,29 @@
-[
+﻿[
   {
-    "time": "12:01",
-    "quote_first": "And on all sides there were the clocks. Conrad noticed them immediately, at every street corner, over every archway, three quarters of the way up the sides of buildings, covering every conceivable angle of approach. Most of them were too high off the ground to be reached by anything less than a fireman&rsquo;s ladder and still retained their hands. All registered the same time: ",
-    "quote_time_case": "12:01",
-    "quote_last": ". Conrad looked at his wristwatch, noted that it was just 2:45. ‘‘They were driven by a master dock’’ Stacey told him. ‘‘When that stopped, they all ceased at the same moment. One minute after midnight, thirty-seven years ago.’’",
-    "title": "Chronopolis",
-    "author": "J.G. Ballard",
-    "sfw": "yes"
+    "Time": "12:01",
+    "Quote_first": "“Madam President …” Florentyna had to think quickly to prevent anyone noticing her instinctive response to the words. “It’s ",
+    "Quote_time_case": "one minute past midday",
+    "Quote_last": ".”",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "12:01",
-    "quote_first": "It was the twelfth of December, the twelfth month. A was twelve. The electric clock/radio by his bedside table said ",
-    "quote_time_case": "12:01",
-    "quote_last": ".",
-    "title": "Boy A",
-    "author": "Jonathan Trigell",
-    "sfw": "yes"
+    "Time": "12:01",
+    "Quote_first": "At ",
+    "Quote_time_case": "one minute past twelve",
+    "Quote_last": ", Percy stood to attention, slowly raised the Union Jack up the flagpole and delivered the exact words required by the Territories Settlement Act of 1762: “I claim this sovereign territory in the name of Her Majesty Queen Elizabeth II, to whom I swear my allegiance.”",
+    "Title": "The Undiplomatic Diplomat",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "12:01",
-    "quote_first": "It was the twelfth of December, the twelfth month. A was twelve. The electric clock/radio by his bedside table said ",
-    "quote_time_case": "12:01",
-    "quote_last": ". A was waiting for it to read 12:12, he hoped there would be some sense of cosmic rightness when it did.",
-    "title": "Boy A",
-    "author": "Jonathan Trigell",
-    "sfw": "yes"
+    "Time": "12:01",
+    "Quote_first": "It was the twelfth of December, the twelfth month. A was twelve. The electric clock/radio by his bedside table said ",
+    "Quote_time_case": "12:01",
+    "Quote_last": ".",
+    "Title": "Boy A",
+    "Author": "Jonathan Trigell",
+    "Sfw": "yes"
   }
 ]

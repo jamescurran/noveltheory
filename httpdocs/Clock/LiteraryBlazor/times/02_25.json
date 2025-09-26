@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "02:25",
-    "quote_first": "You see it is time: ",
-    "quote_time_case": "2.25am.",
-    "quote_last": " You get out of bed.",
-    "title": "Nineteen Eighty-Three: The Red Riding Quartet, Book Four",
-    "author": "David Peace",
-    "sfw": "yes"
+    "Time": "02:25",
+    "Quote_first": "It's ",
+    "Quote_time_case": "2:25 in the morning",
+    "Quote_last": ", and Sean is calling. Stephen quietly slipped out of bed, and exited the bedroom. With Sean, it could be a family matter, a threat to the country, or countless things in between.",
+    "Title": "The Traitor",
+    "Author": "Ray Keating",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "02:25",
+    "Quote_first": "You see it is time: ",
+    "Quote_time_case": "2.25 am",
+    "Quote_last": ". You get out of bed.",
+    "Title": "Nineteen Eighty-Three: The Red Riding Quartet, Book Four",
+    "Author": "David Peace",
+    "Sfw": "yes"
   }
 ]

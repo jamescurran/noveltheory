@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "09:52",
-    "quote_first": "&ldquo;She caught the ",
-    "quote_time_case": "9:52",
-    "quote_last": " to Victoria. I kept well clear of her on the train and picked her up as she went through the barrier. Then she took a taxi to Hammersmith.&rdquo; &ldquo;A taxi?&rdquo; Smiley interjected. &ldquo;She must be out of her mind.&quot;",
-    "title": "Call for the Dead",
-    "author": "John le Carre",
-    "sfw": "yes"
+    "Time": "09:52",
+    "Quote_first": "She caught the ",
+    "Quote_time_case": "9:52",
+    "Quote_last": " to Victoria. I kept well clear of her on the train and picked her up as she went through the barrier.",
+    "Title": "Call for the Dead",
+    "Author": "John le Carré",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:52",
+    "Quote_first": "With that in mind, Emma left the Manor House at 9:25 that morning, and was driven through the gates of Barrington’s shipyard at exactly ",
+    "Quote_time_case": "eight minutes to ten",
+    "Quote_last": ".",
+    "Title": "The Sins of the Father",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "23:18",
-    "quote_first": "It is ",
-    "quote_time_case": "11.18",
-    "quote_last": ". A row of bungalows in a round with a clump of larch tree in the middle.",
-    "title": "Trumpet",
-    "author": "Jackie Kay",
-    "sfw": "yes"
+    "Time": "23:18",
+    "Quote_first": "Vero smiled. “I t-take that as approval. So let me summarize. On its present trajectory and speed, the Blade of Night will pass behind the moon between 11:13 and 11:22 p.m. Jerusalem time on the night of the seventeenth of February. That’s four days away. It will be sufficiently close that the moon will fully cover the disk of the earth at ",
+    "Quote_time_case": "11:18",
+    "Quote_last": ". That’s vital.”",
+    "Title": "The Infinite Day",
+    "Author": "Chris Walley",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "23:18",
+    "Quote_first": "It is ",
+    "Quote_time_case": "11.18",
+    "Quote_last": ". A row of bungalows in a round with a clump of larch tree in the middle.",
+    "Title": "Trumpet",
+    "Author": "Jackie Kay",
+    "Sfw": "yes"
   }
 ]

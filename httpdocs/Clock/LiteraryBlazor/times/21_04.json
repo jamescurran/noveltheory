@@ -1,11 +1,29 @@
-[
+﻿[
   {
-    "time": "21:04",
-    "quote_first": "At ",
-    "quote_time_case": "9.04pm",
-    "quote_last": " trilobites swim onto the scene, followed more or less immediately by the shapely creatures of the Burgess Shale.",
-    "title": "A Short History of Nearly Everything",
-    "author": "Bill Bryson",
-    "sfw": "yes"
+    "Time": "21:04",
+    "Quote_first": "In the light of a narrow-beam lantern, Pierce checked his watch. It was ",
+    "Quote_time_case": "9:04",
+    "Quote_last": ". That gave them an hour to find the key before Barlow provided his diversion to cover their escape.",
+    "Title": "The Great Train Robbery",
+    "Author": "Michael Crichton",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:04",
+    "Quote_first": "",
+    "Quote_time_case": "9:04 P.M.",
+    "Quote_last": "<br/>\"How does an ETA of 0200 hours sound to you?\" Dimitri Spiros was using an unsecured radio, but he had no choice. \"That'll give us about twenty-nine hours. Enough time to get everything together.\"",
+    "Title": "Project Cyclops",
+    "Author": "Thomas Hoover",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:04",
+    "Quote_first": "At ",
+    "Quote_time_case": "9.04 pm",
+    "Quote_last": " trilobites swim onto the scene, followed more or less immediately by the shapely creatures of the Burgess Shale.",
+    "Title": "A Short History of Nearly Everything",
+    "Author": "Bill Bryson",
+    "Sfw": "yes"
   }
 ]

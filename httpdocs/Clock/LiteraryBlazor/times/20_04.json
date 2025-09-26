@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "20:04",
-    "quote_first": "On Saturday. November 12. 1955, the Hill Valley Courthouses clock tower was struck by lightning,<br>which poured 1.21 gigawatts of energy into the structure.  Time stood still at ",
-    "quote_time_case": "10:04",
-    "quote_last": " on the clocks face from that day on,",
-    "title": "Back to the Future: Race through Time",
-    "author": "Marc Sumerak",
-    "sfw": "yes"
+    "Time": "20:04",
+    "Quote_first": "Doublepark and hope no traffic cop’s around. Stroll nonchalantly towards house—bet she’s still in the tub. Check watch: ",
+    "Quote_time_case": "8:04",
+    "Quote_last": ". Perfect. Ring doorbell.",
+    "Title": "Shall We Tell the President?",
+    "Author": "Jeffrey Archer",
+    "Sfw": "no"
   },
   {
-    "time": "20:04",
-    "quote_first": "The earth seems to cast its darkness upward into the air. The farm country is somber at night. He is grateful when the lights of Lankaster merge with his dim beams. He stops at a diner who&rsquo;s clock says ",
-    "quote_time_case": "8.04",
-    "quote_last": ".",
-    "title": "Rabbit, Run",
-    "author": "John Updike",
-    "sfw": "yes"
+    "Time": "20:04",
+    "Quote_first": "The earth seems to cast its darkness upward into the air. The farm country is somber at night. He is grateful when the lights of Lankaster merge with his dim beams. He stops at a diner who's clock says ",
+    "Quote_time_case": "8.04",
+    "Quote_last": ".",
+    "Title": "Rabbit, Run",
+    "Author": "John Updike",
+    "Sfw": "yes"
   }
 ]

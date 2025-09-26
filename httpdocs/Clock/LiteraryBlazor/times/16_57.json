@@ -1,20 +1,47 @@
-[
+﻿[
   {
-    "time": "16:57",
-    "quote_first": "It was ",
-    "quote_time_case": "nearly five",
-    "quote_last": " in the evening when the cook came aboard. He did not have the cabbages.",
-    "title": "A Single Pebble",
-    "author": "John Hershey",
-    "sfw": "yes"
+    "Time": "16:57",
+    "Quote_first": "“",
+    "Quote_time_case": "Three minutes to five",
+    "Quote_last": ".”<br/>“Please hold on, Mr. Vaughan, there’s someone on the other line. I’ll only be a moment.” Kaufman placed the black receiver on his desk, picked up the red one and dialed a number.",
+    "Title": "Mightier Than the Sword",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
   },
   {
-    "time": "16:57",
-    "quote_first": "Then at ",
-    "quote_time_case": "three minutes to five",
-    "quote_last": " — Pendel had somehow never doubted that Osnard would be punctual — along comes a brown Ford hatchback with an Avis sticker on the back window and pulls into the space reserved for customers.",
-    "title": "The Tailor of Panama",
-    "author": "John Le Carré",
-    "sfw": "yes"
+    "Time": "16:57",
+    "Quote_first": "Tom O'Sullivan and Phillip Taylor were kibitzing at the counter of Nikki's Hot Dog Stand as they placed their order ",
+    "Quote_time_case": "shortly before 5:00 p.m.",
+    "Quote_last": "",
+    "Title": "The Ambition",
+    "Author": "Lee Strobel",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:57",
+    "Quote_first": "It was ",
+    "Quote_time_case": "nearly five",
+    "Quote_last": " in the evening when the cook came aboard. He did not have the cabbages.",
+    "Title": "A Single Pebble",
+    "Author": "John Hershey",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:57",
+    "Quote_first": "After an hour, they caught one gold-and-brown-striped fish that was kind of small, and they put him back. Prager swore it was a baby walleye; Eva seemed fairly sure it wasn’t. <br>After another hour of drowning worms and losing them in little nibbles, it was ",
+    "Quote_time_case": "almost 5:00 p.m.",
+    "Quote_last": ", and supposedly the best time to catch walleye was in the evening; clearly, they were just too eager and had started too early.",
+    "Title": "Kitchens of the Great Midwest",
+    "Author": "J. Ryan Stradal",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:57",
+    "Quote_first": "Then at ",
+    "Quote_time_case": "three minutes to five",
+    "Quote_last": " — Pendel had somehow never doubted that Osnard would be punctual — along comes a brown Ford hatchback with an Avis sticker on the back window and pulls into the space reserved for customers.",
+    "Title": "The Tailor of Panama",
+    "Author": "John le Carré",
+    "Sfw": "yes"
   }
 ]

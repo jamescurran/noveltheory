@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "09:12",
-    "quote_first": "",
-    "quote_time_case": "9.12am",
-    "quote_last": " lay in bed, staring at wall.",
-    "title": "A Fraction of the Whole",
-    "author": "Steve Toltz",
-    "sfw": "yes"
+    "Time": "09:12",
+    "Quote_first": "As the Jefferson Memorial came into sight Dexter checked his watch yet again. It was ",
+    "Quote_time_case": "9:12",
+    "Quote_last": ". “Easily enough time,” he remarked. Less than a minute later, they were caught in a traffic jam.",
+    "Title": "Honor Among Thieves",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:12",
+    "Quote_first": "On a Wednesday morning, then, at ",
+    "Quote_time_case": "twelve minutes past nine",
+    "Quote_last": " EDT, the Pleiades hung poised, high over the Chancellery of Solar System Enterprises, Incorporated.",
+    "Title": "The Galaxy Primes",
+    "Author": "E.E. Smith",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:12",
+    "Quote_first": "The massive iron door didn’t swing open until ",
+    "Quote_time_case": "twelve minutes past nine",
+    "Quote_last": ". Harry leaped up as a prison guard stood to one side and allowed a tall, elegant man with silver gray hair to enter.",
+    "Title": "The Sins of the Father",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:12",
+    "Quote_first": "",
+    "Quote_time_case": "9:12 am",
+    "Quote_last": " lay in bed, staring at wall.",
+    "Title": "A Fraction of the Whole",
+    "Author": "Steve Toltz",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "07:03",
-    "quote_first": "",
-    "quote_time_case": "7:03am",
-    "quote_last": " General Tanz woke up as though aroused by a mental alarm-clock.",
-    "title": "The Night of the Generals",
-    "author": "Hans Hellmut Kirst",
-    "sfw": "yes"
+    "Time": "07:03",
+    "Quote_first": "",
+    "Quote_time_case": "7:03 a.m.",
+    "Quote_last": " Return to bed in sulk over weight. Head-state bad. Sleeping or getting up equally out of question. Think about Daniel.",
+    "Title": "Bridget Jones's Diary",
+    "Author": "Helen Fielding",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:03",
+    "Quote_first": "There was trouble with the track. No one could give any idea when it would be put right. The train arriving at ",
+    "Quote_time_case": "three minutes past seven",
+    "Quote_last": " had been the last one in. Were all the gods of travel conspiring to thwart him?",
+    "Title": "The Murder Room",
+    "Author": "P.D. James",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:03",
+    "Quote_first": "And hitherto it had decreed that someone should begin to wash and tidy me up at exactly ",
+    "Quote_time_case": "three minutes after 7 am",
+    "Quote_last": ".",
+    "Title": "The Day of the Triffids",
+    "Author": "John Wyndham",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "07:03",
+    "Quote_first": "",
+    "Quote_time_case": "7:03 am",
+    "Quote_last": " General Tanz woke up as though aroused by a mental alarm-clock.",
+    "Title": "The Night of the Generals",
+    "Author": "Hans Hellmut Kirst",
+    "Sfw": "yes"
   }
 ]

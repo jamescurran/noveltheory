@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "21:05",
-    "quote_first": "",
-    "quote_time_case": "Nine-five",
-    "quote_last": ". A voice spoke from the study ceiling: &ldquo;Mrs. McClellan, which poem would you like this evening?&rdquo;. The house was silent. The voice said at last, &ldquo;Since you express no preference, I shall select a poem at random.&quot;",
-    "title": "There will come soft rains",
-    "author": "Ray Bradbury",
-    "sfw": "yes"
+    "Time": "21:05",
+    "Quote_first": "",
+    "Quote_time_case": "Nine-five",
+    "Quote_last": ". A voice spoke from the study ceiling: \"Mrs. McClellan, which poem would you like this evening?\". The house was silent. The voice said at last, \"Since you express no preference, I shall select a poem at random.\"",
+    "Title": "There Will Come Soft Rains",
+    "Author": "Ray Bradbury",
+    "Sfw": "yes"
   }
 ]

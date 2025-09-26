@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "10:02",
-    "quote_first": "It was ",
-    "quote_time_case": "two minutes after ten",
-    "quote_last": "; she was not satisfied with her clothes, her face, her apartment. She heated the coffee again and sat down in the chair by the window. Can&rsquo;t do anything more now, she thought, no sense trying to improve anything the last minute.",
-    "title": "The Daemon Lover",
-    "author": "Shirley Jackson",
-    "sfw": "yes"
+    "Time": "10:02",
+    "Quote_first": "",
+    "Quote_time_case": "10:02",
+    "Quote_last": ", her eyes rested for a split second on every person who came in.",
+    "Title": "The Sins of the Father",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:02",
+    "Quote_first": "It was ",
+    "Quote_time_case": "two minutes after ten",
+    "Quote_last": "; she was not satisfied with her clothes, her face, her apartment. She heated the coffee again and sat down in the chair by the window. Can't do anything more now, she thought, no sense trying to improve anything the last minute.",
+    "Title": "The Daemon Lover",
+    "Author": "Shirley Jackson",
+    "Sfw": "yes"
   }
 ]

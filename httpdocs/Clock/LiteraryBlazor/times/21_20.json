@@ -1,29 +1,47 @@
-[
+﻿[
   {
-    "time": "21:20",
-    "quote_first": "Grant knew animals often performed such mating rituals for hours at a time. They went without food, they paid attention to nothing else&hellip; .  He glanced at his watch. ",
-    "quote_time_case": "Nine-twenty",
-    "quote_last": ".",
-    "title": "Jurassic Park",
-    "author": "Michael Crichton",
-    "sfw": "yes"
+    "Time": "21:20",
+    "Quote_first": "At ",
+    "Quote_time_case": "9.20",
+    "Quote_last": " he switched off the set and, for a few minutes, sat immobile with the tray still on his lap. He thought that he must look like one of those modern paintings, Man with a Tray, a stiff figure immobilized in an ordinary setting made unordinary, even sinister.",
+    "Title": "Devices and Desires",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "21:20",
-    "quote_first": "“The whole party had dined well. They were satisfied with themselves and with life. The hands of the clock pointed to ",
-    "quote_time_case": "twenty minutes past nine",
-    "quote_last": ". There was a silence - a comfortable replete silence.”",
-    "title": "And Then There Were None",
-    "author": "Agatha Christie",
-    "sfw": "yes"
+    "Time": "21:20",
+    "Quote_first": "Grant knew animals often performed such mating rituals for hours at a time. They went without food, they paid attention to nothing else. . . .  He glanced at his watch. ",
+    "Quote_time_case": "Nine-twenty",
+    "Quote_last": ".",
+    "Title": "Jurassic Park",
+    "Author": "Michael Crichton",
+    "Sfw": "yes"
   },
   {
-    "time": "21:20",
-    "quote_first": "",
-    "quote_time_case": "9.20 p.m.",
-    "quote_last": " Have juice and a snack",
-    "title": "The Curious Incident of the Dog in the Night-time",
-    "author": "Mark Haddon",
-    "sfw": "yes"
+    "Time": "21:20",
+    "Quote_first": "The whole party had dined well. They were satisfied with themselves and with life. The hands of the clock pointed to ",
+    "Quote_time_case": "twenty minutes past nine",
+    "Quote_last": ". There was a silence - a comfortable replete silence.",
+    "Title": "And Then There Were None",
+    "Author": "Agatha Christie",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:20",
+    "Quote_first": "",
+    "Quote_time_case": "9.20 p.m.",
+    "Quote_last": " Have juice and a snack",
+    "Title": "The Curious Incident of the Dog in the Night-Time",
+    "Author": "Mark Haddon",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "21:20",
+    "Quote_first": "At ",
+    "Quote_time_case": "twenty minutes past nine",
+    "Quote_last": ", the Duke of Dunstable, who had dined off a tray in his room, was still there, waiting for his coffee and liqueur.",
+    "Title": "Uncle Fred in the Springtime",
+    "Author": "P.G. Wodehouse",
+    "Sfw": "yes"
   }
 ]

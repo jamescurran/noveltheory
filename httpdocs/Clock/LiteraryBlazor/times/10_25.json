@@ -1,20 +1,38 @@
-[
+﻿[
   {
-    "time": "10:25",
-    "quote_first": "",
-    "quote_time_case": "10:25",
-    "quote_last": ": Phone call from Lüding, very worked up, urging me to return at once and get in touch with Alois, who was equally worked up.",
-    "title": "The Lost Honour of Katharina Blum",
-    "author": "Heinrich Böll",
-    "sfw": "yes"
+    "Time": "10:25",
+    "Quote_first": "Dalgliesh reflected that Etienne could hardly have devised a more effective deterrent to visitors and for a moment he wondered whether to walk the half-mile rather than risk his suspension. Glancing at his watch, he saw that it was ",
+    "Quote_time_case": "10:25",
+    "Quote_last": ". He would arrive precisely on time.",
+    "Title": "Original Sin",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "10:25",
-    "quote_first": "One meal is enough now, topped up with a glucose shot. Sleep is still &lsquo;black&rsquo;, completely unrefreshing. Last night I took a 16 mm. film of the first three hours, screened it this morning at the lab. The first true-horror movie. I looked like a half-animated corpse. Woke ",
-    "quote_time_case": "10:25",
-    "quote_last": ". To sleep 3:45.",
-    "title": "The Voices of Time",
-    "author": "JG Ballard",
-    "sfw": "yes"
+    "Time": "10:25",
+    "Quote_first": "As four armed and armored FBI teams surrounded the warehouse at ",
+    "Quote_time_case": "10:25 AM",
+    "Quote_last": ", the only person missing was Ned Jennings.",
+    "Title": "An Advent for Religious Liberty",
+    "Author": "Ray Keating",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:25",
+    "Quote_first": "",
+    "Quote_time_case": "10:25",
+    "Quote_last": ": Phone call from Lüding, very worked up, urging me to return at once and get in touch with Alois, who was equally worked up.",
+    "Title": "The Lost Honour of Katharina Blum",
+    "Author": "Heinrich Böll",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "10:25",
+    "Quote_first": "One meal is enough now, topped up with a glucose shot. Sleep is still 'black', completely unrefreshing. Last night I took a 16 mm. film of the first three hours, screened it this morning at the lab. The first true-horror movie. I looked like a half-animated corpse. Woke ",
+    "Quote_time_case": "10:25",
+    "Quote_last": ". To sleep 3:45.",
+    "Title": "The Voices of Time",
+    "Author": "J.G. Ballard",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "22:44",
-    "quote_first": "Alec pricked up his ears. &ldquo;When was that?&rdquo; &ldquo;Oh, yesterday evening.&rdquo; &ldquo;What time?&rdquo; &ldquo;",
-    "quote_time_case": "About a quarter to eleven.",
-    "quote_last": " I was playing bridge.&quot;",
-    "title": "Dead in the Water",
-    "author": "Carola Dunn",
-    "sfw": "yes"
+    "Time": "22:44",
+    "Quote_first": "Alec pricked up his ears. \"When was that?\"<br/>\"Oh, yesterday evening.\"<br/>\"What time?\"<br/>\"",
+    "Quote_time_case": "About a quarter to eleven",
+    "Quote_last": ". I was playing bridge.\"",
+    "Title": "Dead in the Water",
+    "Author": "Carola Dunn",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "22:44",
+    "Quote_first": "At the words, “One thousand pounds to the person who unmasks Lady Whistledown,” the clock read ",
+    "Quote_time_case": "forty-four minutes past ten",
+    "Quote_last": ".",
+    "Title": "Romancing Mr. Bridgerton",
+    "Author": "Julia Quinn",
+    "Sfw": "yes"
   }
 ]

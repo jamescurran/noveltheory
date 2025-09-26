@@ -1,11 +1,38 @@
-[
+﻿[
   {
-    "time": "18:12",
-    "quote_first": "At ",
-    "quote_time_case": "06:12",
-    "quote_last": " Noreen brings another whole tray that’s dinner, we can have dinner at five something or six something or even seven something, Ma says.",
-    "title": "Room",
-    "author": "Emma Donoghue",
-    "sfw": "yes"
+    "Time": "18:12",
+    "Quote_first": "Bill Russell left the office at ",
+    "Quote_time_case": "6:12",
+    "Quote_last": " that evening, and never entered the building again.",
+    "Title": "Sons of Fortune",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:12",
+    "Quote_first": "He checked his watch: ",
+    "Quote_time_case": "6:12 p.m.",
+    "Quote_last": " He left the dining room and went downstairs to the wine cellar. A single bulb lit a room that had once stored filing cabinets full of archives. Since Giles’s arrival, they had been replaced by wine racks.",
+    "Title": "The Sins of the Father",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:12",
+    "Quote_first": "Wednesday ",
+    "Quote_time_case": "6:12 P.M.",
+    "Quote_last": "<br/>The dusk was settling majestically over Tokyo, after a rare smogless day. The view was particularly inspiring from the fifty-fifth-floor penthouse of the granite-clad Mino Industries building.",
+    "Title": "Project Daedalus",
+    "Author": "Thomas Hoover",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:12",
+    "Quote_first": "At ",
+    "Quote_time_case": "06:12",
+    "Quote_last": " Noreen brings another whole tray that’s dinner, we can have dinner at five something or six something or even seven something, Ma says.",
+    "Title": "Room",
+    "Author": "Emma Donoghue",
+    "Sfw": "yes"
   }
 ]

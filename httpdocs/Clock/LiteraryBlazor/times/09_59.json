@@ -1,11 +1,74 @@
-[
+﻿[
   {
-    "time": "09:59",
-    "quote_first": "",
-    "quote_time_case": "One minute to ten.",
-    "quote_last": " With a heavy heart Bert watched the clock. His legs were still aching very badly. He could not see the hands of the clock moving, but they were creeping on all the same.",
-    "title": "The Ragged Trouserred Philanthropists",
-    "author": "Robert Tressell",
-    "sfw": "yes"
+    "Time": "09:59",
+    "Quote_first": "Colonel Scott-Hopkins knocked on the door of number 44 Eaton Square at ",
+    "Quote_time_case": "one minute to ten",
+    "Quote_last": ". A few moments later, the front door was opened by a giant of a man who dwarfed the commanding officer of the SAS.",
+    "Title": "Be Careful What You Wish For",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:59",
+    "Quote_first": "Alex would like to have told him, just once, “Sorry, old boy, can’t make it. I’ve got a far more important appointment at that time,” but he knew he would be standing outside 44 Eaton Square at ",
+    "Quote_time_case": "one minute to ten",
+    "Quote_last": " the following morning.",
+    "Title": "Be Careful What You Wish For",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:59",
+    "Quote_first": "Alex was standing outside the principal’s office at ",
+    "Quote_time_case": "one minute to ten",
+    "Quote_last": ", having already been to the market at four that morning, and done an hour’s work on the stall before Bernie took over at eight.",
+    "Title": "Heads You Win",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:59",
+    "Quote_first": "Fletcher had looked around when Don Culver, the chief of police, and Detective Petrowski had taken their seats in the front row, directly behind the state’s attorney’s table. At ",
+    "Quote_time_case": "one minute to ten",
+    "Quote_last": ", only thirteen seats remained unoccupied.",
+    "Title": "Sons of Fortune",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:59",
+    "Quote_first": "Harry took his place at a desk in the front row, and just ",
+    "Quote_time_case": "moments before the clock struck ten",
+    "Quote_last": ", several masters in long black gowns and mortarboards swept in and placed examination papers on the desks in front of each candidate.",
+    "Title": "Only Time Will Tell",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:59",
+    "Quote_first": "THE FRONT DOORBELL rang at ",
+    "Quote_time_case": "one minute to ten",
+    "Quote_last": ", and Karl answered it.",
+    "Title": "Best Kept Secret",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:59",
+    "Quote_first": "I should have known, said Maddy. It was typical for the church to be nearly empty at 9:50 and full at ",
+    "Quote_time_case": "9:59",
+    "Quote_last": ".",
+    "Title": "Blood Stained",
+    "Author": "Gayl Siegel",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "09:59",
+    "Quote_first": "",
+    "Quote_time_case": "One minute to ten",
+    "Quote_last": ". With a heavy heart Bert watched the clock. His legs were still aching very badly. He could not see the hands of the clock moving, but they were creeping on all the same.",
+    "Title": "The Ragged Trousered Philanthropists",
+    "Author": "Robert Tressell",
+    "Sfw": "yes"
   }
 ]

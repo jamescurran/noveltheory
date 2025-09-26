@@ -1,11 +1,11 @@
-[
+﻿[
   {
-    "time": "12:14",
-    "quote_first": "She left London on the ",
-    "quote_time_case": "twelve-fourteen",
-    "quote_last": " from Paddington, arriving at Bristol (where she had to change) at two-fifty.",
-    "title": "The Plymouth Express",
-    "author": "Agatha Christie",
-    "sfw": "yes"
+    "Time": "12:14",
+    "Quote_first": "She left London on the ",
+    "Quote_time_case": "twelve-fourteen",
+    "Quote_last": " from Paddington, arriving at Bristol (where she had to change) at two-fifty.",
+    "Title": "The Plymouth Express",
+    "Author": "Agatha Christie",
+    "Sfw": "yes"
   }
 ]

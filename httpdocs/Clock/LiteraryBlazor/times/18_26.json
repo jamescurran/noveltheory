@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "18:26",
-    "quote_first": "It is ",
-    "quote_time_case": "around half past six",
-    "quote_last": " in the evening. Dusk is gathering in the living room, an early dusk due to the fog which has rolled in from the Sound and is like a white curtain drawn down outside the windows.",
-    "title": "Long Day's Journey Into Night",
-    "author": "Eugene O'Neill",
-    "sfw": "yes"
+    "Time": "18:26",
+    "Quote_first": "I checked the time on my mobile phone - ",
+    "Quote_time_case": "18:26 p.m.",
+    "Quote_last": " <br/> \"Do you want to grab a pizza?\" Cara asked as she walked in twenty minutes later. I looked up at her. She shook her head smiling, questioning.",
+    "Title": "Play With Me",
+    "Author": "Ananth",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "18:26",
+    "Quote_first": "It is ",
+    "Quote_time_case": "around half past six",
+    "Quote_last": " in the evening. Dusk is gathering in the living room, an early dusk due to the fog which has rolled in from the Sound and is like a white curtain drawn down outside the windows.",
+    "Title": "Long Day's Journey Into Night",
+    "Author": "Eugene O'Neill",
+    "Sfw": "yes"
   }
 ]

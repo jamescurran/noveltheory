@@ -1,20 +1,20 @@
-[
+﻿[
   {
-    "time": "12:33",
-    "quote_first": "Stephen Maxie looked him straight in the eye and said almost casually: “It was ",
-    "quote_time_case": "thirty-three minutes past twelve",
-    "quote_last": " by my watch.",
-    "title": "Cover Her Face",
-    "author": "PD James",
-    "sfw": "yes"
+    "Time": "12:33",
+    "Quote_first": "Stephen Maxie looked him straight in the eye and said almost casually: “It was ",
+    "Quote_time_case": "thirty-three minutes past twelve",
+    "Quote_last": " by my watch.\"",
+    "Title": "Cover Her Face",
+    "Author": "P.D. James",
+    "Sfw": "yes"
   },
   {
-    "time": "12:33",
-    "quote_first": "It&rsquo;s ",
-    "quote_time_case": "12.33",
-    "quote_last": " now and I could do it, the station is just down that side road there.",
-    "title": "Five Red Herrings",
-    "author": "Dorothy L. Sayers",
-    "sfw": "yes"
+    "Time": "12:33",
+    "Quote_first": "It's ",
+    "Quote_time_case": "12.33",
+    "Quote_last": " now and I could do it, the station is just down that side road there.",
+    "Title": "Five Red Herrings",
+    "Author": "Dorothy L. Sayers",
+    "Sfw": "yes"
   }
 ]

@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "08:54",
-    "quote_first": "It was Mrs. Poppets that woke me up next morning. She said: “Do you know that it’s ",
-    "quote_time_case": "nearly nine o’clock",
-    "quote_last": ", sir?” “Nine o’ what?” I cried, starting up. “Nine o’clock,” she replied, through the keyhole. “I thought you was a- oversleeping yourselves.”",
-    "title": "Three Men in a Boat",
-    "author": "Jerome K Jerome",
-    "sfw": "yes"
+    "Time": "08:54",
+    "Quote_first": "He had to fork out almost a pound on a taxi to make sure he arrived at the police station at ",
+    "Quote_time_case": "8:54 a.m.",
+    "Quote_last": " A young constable took him straight through to Detective Sergeant Warwick’s office, and not an interview room.",
+    "Title": "Heads You Win",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "08:54",
+    "Quote_first": "Are you aware that at ",
+    "Quote_time_case": "08.54",
+    "Quote_last": " Carthedian standard time yesterday, a report was received from Captain J.L. Gafeska of the cargo ship Axious that the occupants of charter ship KS55NZ/4 were found dead aboard said charter ship?",
+    "Title": "Doctor Who: The Dalek Generation",
+    "Author": "Nicholas Briggs",
+    "Sfw": "yes"
   }
 ]

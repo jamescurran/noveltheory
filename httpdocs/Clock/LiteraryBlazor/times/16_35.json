@@ -1,11 +1,20 @@
-[
+﻿[
   {
-    "time": "16:35",
-    "quote_first": "The Voice shut itself off with a click, and then reopened conversation by announcing the arrival at Platform 9 of the ",
-    "quote_time_case": "4.35",
-    "quote_last": " from Birmingham and Wolverhampton.",
-    "title": "4.50 from Paddington",
-    "author": "Agatha Christie",
-    "sfw": "yes"
+    "Time": "16:35",
+    "Quote_first": "“The plane you require does not leave Sheremetyevo Airport until ",
+    "Quote_time_case": "four thirty-five",
+    "Quote_last": ". In any case, I have already booked two seats on it for you.”<br/>“Two?” inquired Romanov.<br/>“You will obviously need an expert to accompany you, unless you know considerably more about icons than you do about banking,” Poskonov added.",
+    "Title": "A Matter of Honor",
+    "Author": "Jeffrey Archer",
+    "Sfw": "yes"
+  },
+  {
+    "Time": "16:35",
+    "Quote_first": "The Voice shut itself off with a click, and then reopened conversation by announcing the arrival at Platform 9 of the ",
+    "Quote_time_case": "4.35",
+    "Quote_last": " from Birmingham and Wolverhampton.",
+    "Title": "4.50 from Paddington",
+    "Author": "Agatha Christie",
+    "Sfw": "yes"
   }
 ]
